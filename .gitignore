@@ -1,7 +1,14 @@
-# papers, proposal and the report sources are kept local, not published
-papers/
+# report sources and the proposal are kept local, not published
 report/
 *.docx
+
+# papers: only the ones the replication relies on are committed
+papers/*
+!papers/ejor2014.pdf
+!papers/ejor2017.pdf
+!papers/IEEE-RTS1996.pdf
+!papers/bouffard2005.pdf
+!papers/bouffard2005b.pdf
 
 # local backups of previous runs
 code/backup_*/

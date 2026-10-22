@@ -1,0 +1,10 @@
+Set parameter Username
+Set parameter LicenseID to value 2766417
+Academic license - for non-commercial use only - expires 2027-01-15
+  Activating project at `C:\Users\eduardosalaz\MESIO\OSME\project\code`
+Pessimistic cap refinement (worst-case cost of the cap that minimizes the worst case)
+  case                       pen |    ImpD-o    ImpD-p |        grid cap    grid-p |     refined cap     ref-p     ref-o | evals      s
+  Fig2a rho=0.35           0.425 |   1484.07   1625.22 |  383.0 /  297.0   1592.57 |  398.3 /  308.9   1535.79   1535.78 |    27     31
+  Fig2a rho=0.35           0.450 |   1298.27   1509.90 |  405.5 /  314.5   1451.11 |  398.3 /  308.9   1401.68   1401.68 |    45     47
+  Fig3 rho=0.75 congested  0.300 |   3602.86   3712.47 |    0.0 /  373.7   3708.25 |  373.7 /  169.3   3631.01   3631.01 |    60     53
+Wrote C:\Users\eduardosalaz\MESIO\OSME\project\code\results\pessimistic_refined.csv

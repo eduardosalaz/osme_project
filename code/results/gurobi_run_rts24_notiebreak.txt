@@ -1,0 +1,3894 @@
+# Gurobi log of gurobi_run_rts24_notiebreak.txt, started 2026-10-20 23:20:28
+
+# == Fig2a rho=0.35, penetration 0.2, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [249.4, 249.4] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:35 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:35 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x6310b8c3
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [2e+00, 1e+03]
+  RHS range        [2e-01, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5416    5.0797804e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5416 iterations and 0.19 seconds (0.28 work units)
+Optimal objective  5.079780429e+03
+
+User-callback calls 34, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [249.4, 249.4] MW, forecast [225.3, 174.7] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:38 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:38 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x0f058d47
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [2e+00, 1e+03]
+  RHS range        [2e-01, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.07s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 5.079780e+03, 4667 iterations, 0.13 seconds (0.18 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 5079.78043    0    8          - 5079.78043      -     -    0s
+     0     0 5079.78043    0    8          - 5079.78043      -     -    0s
+     0     2 5079.78043    0    8          - 5079.78043      -     -    0s
+*   64    44               9    5079.7804295 5079.78043  0.00%   196    0s
+
+Explored 83 nodes (18622 simplex iterations) in 0.82 seconds (1.07 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 5079.78 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 5.079780429471e+03, best bound 5.079780429471e+03, gap 0.0000%
+
+User-callback calls 162, time in user-callback 0.00 sec
+
+# == Fig2a rho=0.35, penetration 0.225, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [280.6, 280.6] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:41 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:41 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x0be3ebcd
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [2e+00, 1e+03]
+  RHS range        [2e+00, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5190    4.5739123e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5190 iterations and 0.18 seconds (0.27 work units)
+Optimal objective  4.573912345e+03
+
+User-callback calls 35, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [280.6, 280.6] MW, forecast [253.5, 196.5] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:42 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:42 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x5af85aa5
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [2e+00, 1e+03]
+  RHS range        [2e+00, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.08s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 4.573912e+03, 4629 iterations, 0.12 seconds (0.17 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 4573.91234    0    7          - 4573.91234      -     -    0s
+     0     0 4573.91234    0    7          - 4573.91234      -     -    0s
+     0     2 4573.91234    0    7          - 4573.91234      -     -    0s
+*  127    63              13    4573.9123446 4573.91234  0.00%   119    0s
+
+Explored 134 nodes (20745 simplex iterations) in 0.95 seconds (1.24 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 4573.91 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 4.573912344575e+03, best bound 4.573912344575e+03, gap 0.0000%
+
+User-callback calls 176, time in user-callback 0.00 sec
+
+# == Fig2a rho=0.35, penetration 0.25, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [311.7, 311.7] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:43 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:43 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x355843a9
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [8e-02, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5350    4.0741233e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5350 iterations and 0.18 seconds (0.25 work units)
+Optimal objective  4.074123346e+03
+
+User-callback calls 35, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [311.7, 311.7] MW, forecast [281.6, 218.4] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:44 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:44 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x391af58f
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [8e-02, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.08s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 4.074123e+03, 4666 iterations, 0.13 seconds (0.18 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 4074.12335    0    7          - 4074.12335      -     -    0s
+     0     0 4074.12335    0    7          - 4074.12335      -     -    0s
+     0     2 4074.12335    0    7          - 4074.12335      -     -    0s
+*   87    47              11    4074.6238105 4074.12335  0.01%   181    0s
+*  190     0              28    4074.1233461 4074.12335  0.00%  91.7    1s
+
+Explored 191 nodes (22082 simplex iterations) in 1.10 seconds (1.42 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 4074.12 4074.62 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 4.074123346148e+03, best bound 4.074123346148e+03, gap 0.0000%
+
+User-callback calls 181, time in user-callback 0.00 sec
+
+# == Fig2a rho=0.35, penetration 0.275, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [342.9, 342.9] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:46 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:46 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x22b8cb9c
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [1e+00, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5058    3.5839402e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5058 iterations and 0.15 seconds (0.24 work units)
+Optimal objective  3.583940235e+03
+
+User-callback calls 34, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [342.9, 342.9] MW, forecast [309.8, 240.2] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:46 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:46 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x4d6d0c9c
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [1e+00, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.07s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 3.583940e+03, 4735 iterations, 0.15 seconds (0.19 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 3583.94024    0    7          - 3583.94024      -     -    0s
+     0     0 3583.94024    0    7          - 3583.94024      -     -    0s
+     0     2 3583.94024    0    7          - 3583.94024      -     -    0s
+*  105    63              13    3585.3420565 3583.94024  0.04%   126    0s
+*  110    63              13    3585.2085274 3583.94024  0.04%   122    0s
+
+Explored 215 nodes (18987 simplex iterations) in 0.96 seconds (1.20 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 3585.21 3585.34 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 3.585208527428e+03, best bound 3.585208527428e+03, gap 0.0000%
+
+User-callback calls 187, time in user-callback 0.00 sec
+
+# == Fig2a rho=0.35, penetration 0.3, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [374.1, 374.1] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:48 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:48 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x92e26924
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [1e+00, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5001    3.1009034e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5001 iterations and 0.15 seconds (0.22 work units)
+Optimal objective  3.100903373e+03
+
+User-callback calls 34, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [374.1, 374.1] MW, forecast [338.0, 262.0] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:49 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:49 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xc23f6179
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [1e+00, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.08s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 3.100903e+03, 4534 iterations, 0.12 seconds (0.17 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 3100.90337    0    8          - 3100.90337      -     -    0s
+     0     0 3100.90337    0    8          - 3100.90337      -     -    0s
+     0     2 3100.90337    0    8          - 3100.90337      -     -    0s
+*  206   111              18    3123.9163681 3100.90337  0.74%   100    0s
+*  365    96              15    3102.5299119 3100.93172  0.05%  63.3    1s
+
+Explored 502 nodes (28106 simplex iterations) in 1.28 seconds (1.70 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 3102.53 3123.92 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 3.102529911913e+03, best bound 3.102529911913e+03, gap 0.0000%
+
+User-callback calls 206, time in user-callback 0.00 sec
+
+# == Fig2a rho=0.35, penetration 0.325, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [405.3, 405.3] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:51 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:51 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0xf1083d95
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [2e+00, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.04s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5233    2.6211889e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5233 iterations and 0.21 seconds (0.29 work units)
+Optimal objective  2.621188863e+03
+
+User-callback calls 35, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [405.3, 405.3] MW, forecast [366.1, 283.9] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:51 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:51 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xc283cd8b
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [2e+00, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.08s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 2.621189e+03, 4567 iterations, 0.12 seconds (0.18 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2621.18886    0    7          - 2621.18886      -     -    0s
+     0     0 2621.18886    0    7          - 2621.18886      -     -    0s
+     0     2 2621.18886    0    7          - 2621.18886      -     -    0s
+*  298   105              23    2802.1056978 2621.18886  6.46%  67.6    0s
+*  394   110              14    2625.3848706 2621.18886  0.16%  57.8    1s
+
+Explored 605 nodes (27811 simplex iterations) in 1.23 seconds (1.53 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 2625.38 2802.11 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 2.625384870617e+03, best bound 2.625384870617e+03, gap 0.0000%
+
+User-callback calls 214, time in user-callback 0.00 sec
+
+# == Fig2a rho=0.35, penetration 0.35, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [436.4, 436.4] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:53 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:53 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x09bbcd44
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [3e+00, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5085    2.1463492e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5085 iterations and 0.14 seconds (0.25 work units)
+Optimal objective  2.146349221e+03
+
+User-callback calls 34, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [436.4, 436.4] MW, forecast [394.3, 305.7] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:54 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:54 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x539b08fc
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [3e+00, 1e+03]
+
+Presolve removed 2041 rows and 2007 columns
+Presolve time: 0.07s
+Presolved: 14383 rows, 14727 columns, 52187 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14727 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 2.146349e+03, 4720 iterations, 0.12 seconds (0.19 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2146.34922    0    8          - 2146.34922      -     -    0s
+     0     0 2146.34922    0    8          - 2146.34922      -     -    0s
+     0     2 2146.34922    0    8          - 2146.34922      -     -    0s
+* 1885   239              25    2191.7672254 2168.22501  1.07%  65.9    3s
+
+Explored 2291 nodes (134856 simplex iterations) in 3.48 seconds (4.24 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 2191.77 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 2.191767225435e+03, best bound 2.191767225435e+03, gap 0.0000%
+
+User-callback calls 297, time in user-callback 0.00 sec
+
+# == Fig2a rho=0.35, penetration 0.375, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [467.6, 467.6] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:58 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:58 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0xf7ed6d7b
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [3e+00, 5e+02]
+
+Presolve removed 3527 rows and 3727 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12572 columns, 52104 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5178    1.6773264e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5178 iterations and 0.16 seconds (0.24 work units)
+Optimal objective  1.677326386e+03
+
+User-callback calls 35, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [467.6, 467.6] MW, forecast [422.4, 327.6] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:58 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:20:58 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xb29d1edc
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [3e+00, 1e+03]
+
+Presolve removed 2041 rows and 2006 columns
+Presolve time: 0.07s
+Presolved: 14383 rows, 14728 columns, 52188 nonzeros
+Presolved model has 144 SOS constraint(s)
+Variable types: 14728 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 1.677326e+03, 4522 iterations, 0.12 seconds (0.15 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1677.32639    0    8          - 1677.32639      -     -    0s
+     0     0 1677.32639    0    8          - 1677.32639      -     -    0s
+     0     2 1677.32639    0    8          - 1677.32639      -     -    0s
+* 1978   303              21    1893.0515685 1739.23925  8.13%  77.7    3s
+
+Explored 2597 nodes (174305 simplex iterations) in 3.85 seconds (4.66 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 1893.05 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 1.893051568453e+03, best bound 1.893051568453e+03, gap 0.0000%
+
+User-callback calls 311, time in user-callback 0.00 sec
+
+# == Fig2a rho=0.35, penetration 0.4, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [498.8, 498.8] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:03 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:03 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x2c75535a
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [4e+00, 5e+02]
+
+Presolve removed 3527 rows and 3727 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12572 columns, 52104 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    4748    1.2887102e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 4748 iterations and 0.14 seconds (0.20 work units)
+Optimal objective  1.288710186e+03
+
+User-callback calls 34, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [498.8, 498.8] MW, forecast [450.6, 349.4] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:04 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:04 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x00b173a2
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [4e+00, 1e+03]
+
+Presolve removed 2041 rows and 2006 columns
+Presolve time: 0.08s
+Presolved: 14383 rows, 14728 columns, 52188 nonzeros
+Presolved model has 144 SOS constraint(s)
+Variable types: 14728 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 1.288710e+03, 4392 iterations, 0.12 seconds (0.14 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1288.71019    0    8          - 1288.71019      -     -    0s
+     0     0 1288.71019    0    8          - 1288.71019      -     -    0s
+     0     2 1288.71019    0    8          - 1288.71019      -     -    0s
+* 2035   261              24    1699.4850096 1358.70592  20.1%  59.3    3s
+
+Explored 2777 nodes (146375 simplex iterations) in 4.16 seconds (4.84 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 1699.49 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 1.699485009573e+03, best bound 1.699485009573e+03, gap 0.0000%
+
+User-callback calls 328, time in user-callback 0.00 sec
+
+# == Fig2a rho=0.35, penetration 0.425, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [530.0, 530.0] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:09 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:09 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0xe2cf2397
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [5e+00, 1e+03]
+  RHS range        [7e-01, 5e+02]
+
+Presolve removed 3527 rows and 3727 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12572 columns, 52104 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    4658    1.0192915e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 4658 iterations and 0.13 seconds (0.18 work units)
+Optimal objective  1.019291480e+03
+
+User-callback calls 35, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [530.0, 530.0] MW, forecast [478.8, 371.2] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:09 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:09 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x13652429
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [5e+00, 1e+03]
+  RHS range        [7e-01, 1e+03]
+
+Presolve removed 2041 rows and 2006 columns
+Presolve time: 0.08s
+Presolved: 14383 rows, 14728 columns, 52188 nonzeros
+Presolved model has 144 SOS constraint(s)
+Variable types: 14728 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 1.019291e+03, 4200 iterations, 0.11 seconds (0.15 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1019.29148    0    8          - 1019.29148      -     -    0s
+     0     0 1019.29148    0    8          - 1019.29148      -     -    0s
+     0     2 1019.29148    0    8          - 1019.29148      -     -    0s
+* 1875   296              31    1535.6286299 1064.09383  30.7%  74.1    3s
+* 2093   241              28    1484.0741707 1101.34929  25.8%  70.5    4s
+
+Explored 2763 nodes (167559 simplex iterations) in 4.73 seconds (5.73 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 1484.07 1535.63 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 1.484074170749e+03, best bound 1.484074170749e+03, gap 0.0000%
+
+User-callback calls 344, time in user-callback 0.00 sec
+
+# == Fig2a rho=0.35, penetration 0.45, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [561.1, 561.1] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:15 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:15 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x57140415
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [5e+00, 1e+03]
+  RHS range        [8e-01, 6e+02]
+
+Presolve removed 3527 rows and 3727 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12572 columns, 52104 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    4844    8.3779240e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 4844 iterations and 0.14 seconds (0.20 work units)
+Optimal objective  8.377924035e+02
+
+User-callback calls 34, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [561.1, 561.1] MW, forecast [506.9, 393.1] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:15 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:15 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x4a52650d
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e-02, 4e+01]
+  Bounds range     [5e+00, 1e+03]
+  RHS range        [8e-01, 1e+03]
+
+Presolve removed 2041 rows and 2006 columns
+Presolve time: 0.08s
+Presolved: 14383 rows, 14728 columns, 52188 nonzeros
+Presolved model has 144 SOS constraint(s)
+Variable types: 14728 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 8.377924e+02, 4221 iterations, 0.12 seconds (0.14 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  837.79240    0    6          -  837.79240      -     -    0s
+     0     0  837.79240    0    6          -  837.79240      -     -    0s
+     0     2  837.79240    0    6          -  837.79240      -     -    0s
+* 1432   259              26    1298.2726564  861.73574  33.6%  70.3    2s
+
+Explored 2421 nodes (134708 simplex iterations) in 4.05 seconds (4.87 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 1298.27 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 1.298272656395e+03, best bound 1.298272656395e+03, gap 0.0000%
+
+User-callback calls 315, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.2, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [249.1, 249.1] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:20 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:20 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x989df035
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [2e+00, 1e+03]
+  RHS range        [6e-01, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5272    5.0940298e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5272 iterations and 0.17 seconds (0.26 work units)
+Optimal objective  5.094029826e+03
+
+User-callback calls 34, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [249.1, 249.1] MW, forecast [224.8, 175.2] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:20 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:20 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x764e94f3
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [2e+00, 1e+03]
+  RHS range        [6e-01, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.08s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 5.094030e+03, 4625 iterations, 0.12 seconds (0.15 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 5094.02983    0    8          - 5094.02983      -     -    0s
+     0     0 5094.02983    0    8          - 5094.02983      -     -    0s
+     0     2 5094.02983    0    8          - 5094.02983      -     -    0s
+*  126    69              10    5094.0298260 5094.02983  0.00%   150    0s
+
+Explored 144 nodes (24121 simplex iterations) in 0.93 seconds (1.30 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 5094.03 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 5.094029825987e+03, best bound 5.094029825987e+03, gap 0.0000%
+
+User-callback calls 175, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.225, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [280.3, 280.3] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:22 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:22 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0xa7b972f5
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [2e+00, 1e+03]
+  RHS range        [1e+00, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5194    4.5936323e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5194 iterations and 0.18 seconds (0.30 work units)
+Optimal objective  4.593632340e+03
+
+User-callback calls 34, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [280.3, 280.3] MW, forecast [252.9, 197.1] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:23 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:23 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xbba561ad
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [2e+00, 1e+03]
+  RHS range        [1e+00, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.08s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 4.593632e+03, 4647 iterations, 0.13 seconds (0.20 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 4593.63234    0    8          - 4593.63234      -     -    0s
+     0     0 4593.63234    0    8          - 4593.63234      -     -    0s
+     0     2 4593.63234    0    8          - 4593.63234      -     -    0s
+*  273    78               9    4593.7626179 4593.63234  0.00%  79.9    1s
+
+Explored 362 nodes (27571 simplex iterations) in 1.08 seconds (1.60 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 4593.76 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 4.593762617946e+03, best bound 4.593762617946e+03, gap 0.0000%
+
+User-callback calls 196, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.25, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [311.4, 311.4] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:24 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:24 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x78a0f6a6
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [2e+00, 1e+03]
+  RHS range        [6e-01, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5531    4.1019931e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5531 iterations and 0.18 seconds (0.26 work units)
+Optimal objective  4.101993060e+03
+
+User-callback calls 34, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [311.4, 311.4] MW, forecast [281.1, 218.9] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:25 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:25 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x6dc8b5c2
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [2e+00, 1e+03]
+  RHS range        [6e-01, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.07s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 4.101993e+03, 4768 iterations, 0.15 seconds (0.19 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 4101.99306    0    8          - 4101.99306      -     -    0s
+     0     0 4101.99306    0    8          - 4101.99306      -     -    0s
+     0     2 4101.99306    0    8          - 4101.99306      -     -    0s
+*   92    70              10    4102.6459875 4101.99306  0.02%   175    0s
+*  259    14              14    4102.0643447 4101.99306  0.00%  68.6    1s
+
+Explored 279 nodes (22551 simplex iterations) in 1.10 seconds (1.58 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 4102.06 4102.65 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 4.102064344655e+03, best bound 4.102064344655e+03, gap 0.0000%
+
+User-callback calls 174, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.275, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [342.6, 342.6] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:27 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:27 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x149f8787
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [2e+00, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5219    3.6192515e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5219 iterations and 0.16 seconds (0.25 work units)
+Optimal objective  3.619251515e+03
+
+User-callback calls 34, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [342.6, 342.6] MW, forecast [309.2, 240.8] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:27 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:27 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xf9a9cf58
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [2e+00, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.07s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 3.619252e+03, 4779 iterations, 0.13 seconds (0.20 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 3619.25152    0    9          - 3619.25152      -     -    0s
+     0     0 3619.25152    0    9          - 3619.25152      -     -    0s
+     0     2 3619.25152    0    9          - 3619.25152      -     -    0s
+*  492   135              11    3622.8515658 3619.37168  0.10%  93.1    1s
+
+Explored 692 nodes (53223 simplex iterations) in 1.87 seconds (2.47 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 3622.85 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 3.622851565779e+03, best bound 3.622851565779e+03, gap 0.0000%
+
+User-callback calls 228, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.3, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [373.7, 373.7] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:30 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:30 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0xc4958a3c
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [3e+00, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5282    3.1405805e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5282 iterations and 0.18 seconds (0.29 work units)
+Optimal objective  3.140580489e+03
+
+User-callback calls 34, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [373.7, 373.7] MW, forecast [337.3, 262.7] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:30 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:30 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x3e5fc4b9
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [3e+00, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.08s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 3.140580e+03, 4502 iterations, 0.12 seconds (0.17 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 3140.58049    0    9          - 3140.58049      -     -    0s
+     0     0 3140.58049    0    9          - 3140.58049      -     -    0s
+     0     2 3140.58049    0    9          - 3140.58049      -     -    0s
+*  309   128              27    3169.3412750 3140.58049  0.91%  84.5    1s
+*  711   104              15    3150.6632058 3140.76071  0.31%  48.3    1s
+
+Explored 896 nodes (39873 simplex iterations) in 2.03 seconds (2.50 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 3150.66 3169.34 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 3.150663205796e+03, best bound 3.150663205796e+03, gap 0.0000%
+
+User-callback calls 250, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.325, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [404.9, 404.9] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:33 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:33 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0xe5cabe2a
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [3e-02, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5310    2.6664630e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5310 iterations and 0.18 seconds (0.27 work units)
+Optimal objective  2.666462974e+03
+
+User-callback calls 33, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [404.9, 404.9] MW, forecast [365.4, 284.6] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:34 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:34 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x99d72e1e
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [3e-02, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.08s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 2.666463e+03, 4612 iterations, 0.13 seconds (0.19 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2666.46297    0    9          - 2666.46297      -     -    0s
+     0     0 2666.46297    0    9          - 2666.46297      -     -    0s
+     0     2 2666.46297    0    9          - 2666.46297      -     -    0s
+* 1513   220              24    2862.5923362 2682.78436  6.28%  61.0    2s
+* 1895   242              24    2689.6605498 2689.51935  0.01%  56.7    2s
+
+Explored 2141 nodes (112978 simplex iterations) in 3.00 seconds (3.68 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 2689.66 2862.59 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 2.689660549801e+03, best bound 2.689660549801e+03, gap 0.0000%
+
+User-callback calls 281, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.35, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [436.0, 436.0] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:38 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:38 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x180fe0a2
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [2e+00, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5359    2.2012401e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5359 iterations and 0.19 seconds (0.29 work units)
+Optimal objective  2.201240107e+03
+
+User-callback calls 34, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [436.0, 436.0] MW, forecast [393.5, 306.5] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:38 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:38 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x169db91a
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [2e+00, 1e+03]
+
+Presolve removed 2041 rows and 2007 columns
+Presolve time: 0.08s
+Presolved: 14383 rows, 14727 columns, 52187 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14727 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 2.201240e+03, 4903 iterations, 0.13 seconds (0.18 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2201.24011    0    8          - 2201.24011      -     -    0s
+     0     0 2201.24011    0    8          - 2201.24011      -     -    0s
+     0     2 2201.24011    0    8          - 2201.24011      -     -    0s
+* 1367   197              31    5313.0907733 2225.61557  58.1%  61.1    2s
+* 1971   283              23    2334.7523957 2236.56448  4.21%  54.7    3s
+
+Explored 2959 nodes (126516 simplex iterations) in 3.87 seconds (4.61 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 2334.75 5313.09 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 2.334752395700e+03, best bound 2.334752395700e+03, gap 0.0000%
+
+User-callback calls 305, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.375, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [467.1, 467.1] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:43 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:43 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x9931f456
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [4e-01, 5e+02]
+
+Presolve removed 3527 rows and 3727 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12572 columns, 52104 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5316    1.7628054e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5316 iterations and 0.18 seconds (0.27 work units)
+Optimal objective  1.762805367e+03
+
+User-callback calls 34, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [467.1, 467.1] MW, forecast [421.6, 328.4] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:43 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:43 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xf35027fb
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [4e-01, 1e+03]
+
+Presolve removed 2041 rows and 2006 columns
+Presolve time: 0.08s
+Presolved: 14383 rows, 14728 columns, 52188 nonzeros
+Presolved model has 144 SOS constraint(s)
+Variable types: 14728 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 1.762805e+03, 5090 iterations, 0.16 seconds (0.21 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1762.80537    0    9          - 1762.80537      -     -    0s
+     0     0 1762.80537    0    9          - 1762.80537      -     -    0s
+     0     2 1762.80537    0    9          - 1762.80537      -     -    0s
+* 2254   244              25    2057.9039813 1820.55226  11.5%  89.6    4s
+
+Explored 2869 nodes (224774 simplex iterations) in 4.98 seconds (5.98 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 2057.9 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 2.057903981316e+03, best bound 2.057903981316e+03, gap 0.0000%
+
+User-callback calls 351, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.4, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [498.3, 498.3] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:49 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:49 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x5622faed
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [3e+00, 5e+02]
+
+Presolve removed 3527 rows and 3727 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12572 columns, 52104 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5144    1.3839361e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5144 iterations and 0.18 seconds (0.26 work units)
+Optimal objective  1.383936143e+03
+
+User-callback calls 34, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [498.3, 498.3] MW, forecast [449.7, 350.3] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:50 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:50 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x95e22619
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [3e+00, 1e+03]
+
+Presolve removed 2041 rows and 2006 columns
+Presolve time: 0.08s
+Presolved: 14383 rows, 14728 columns, 52188 nonzeros
+Presolved model has 144 SOS constraint(s)
+Variable types: 14728 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 1.383936e+03, 4776 iterations, 0.14 seconds (0.19 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1383.93614    0    9          - 1383.93614      -     -    0s
+     0     0 1383.93614    0    9          - 1383.93614      -     -    0s
+     0     2 1383.93614    0    9          - 1383.93614      -     -    0s
+* 1916   287              23    1877.1874539 1428.49016  23.9%  75.5    3s
+
+Explored 2817 nodes (170232 simplex iterations) in 4.65 seconds (5.49 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 1877.19 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 1.877187453903e+03, best bound 1.877187453903e+03, gap 0.0000%
+
+User-callback calls 334, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.425, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [529.4, 529.4] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:55 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:55 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x3953e939
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [1e-01, 5e+02]
+
+Presolve removed 3527 rows and 3727 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12572 columns, 52104 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5099    1.1343934e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5099 iterations and 0.16 seconds (0.23 work units)
+Optimal objective  1.134393431e+03
+
+User-callback calls 35, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [529.4, 529.4] MW, forecast [477.8, 372.2] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:56 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:21:56 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xce7f239c
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [1e-01, 1e+03]
+
+Presolve removed 2041 rows and 2006 columns
+Presolve time: 0.09s
+Presolved: 14383 rows, 14728 columns, 52188 nonzeros
+Presolved model has 144 SOS constraint(s)
+Variable types: 14728 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 1.134393e+03, 4670 iterations, 0.12 seconds (0.16 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1134.39343    0    9          - 1134.39343      -     -    0s
+     0     0 1134.39343    0    9          - 1134.39343      -     -    0s
+     0     2 1134.39343    0    9          - 1134.39343      -     -    0s
+  2911   410 1625.90214   25    7          - 1219.66221      -  79.5    5s
+* 4350   350              25    3454.5656588 1369.52574  60.4%  74.2    6s
+* 4511   323              38    2013.2171135 1477.42739  26.6%  73.9    6s
+* 4708   323              26    1757.5056078 1606.68849  8.58%  72.3    6s
+
+Explored 5089 nodes (346869 simplex iterations) in 7.18 seconds (8.74 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 3: 1757.51 2013.22 3454.57 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 1.757505607764e+03, best bound 1.757505607764e+03, gap 0.0000%
+
+User-callback calls 400, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.45, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [560.6, 560.6] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:04 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:04 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x2a57c89b
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [3e+00, 6e+02]
+
+Presolve removed 3527 rows and 3727 columns
+Presolve time: 0.03s
+Presolved: 12533 rows, 12572 columns, 52104 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5180    9.7736041e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 5180 iterations and 0.17 seconds (0.23 work units)
+Optimal objective  9.773604131e+02
+
+User-callback calls 34, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [560.6, 560.6] MW, forecast [505.9, 394.1] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:04 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:04 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xe11a16c0
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [3e+00, 1e+03]
+
+Presolve removed 2041 rows and 2006 columns
+Presolve time: 0.08s
+Presolved: 14383 rows, 14728 columns, 52188 nonzeros
+Presolved model has 144 SOS constraint(s)
+Variable types: 14728 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 9.773604e+02, 4614 iterations, 0.12 seconds (0.16 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  977.36041    0    9          -  977.36041      -     -    0s
+     0     0  977.36041    0    9          -  977.36041      -     -    0s
+     0     2  977.36041    0    9          -  977.36041      -     -    0s
+* 2430   299              34    1886.9092051 1051.99259  44.2%  91.1    4s
+  2638   225 1839.92660   30    3 1886.90921 1090.57559  42.2%  87.8    5s
+* 2995    20              24    1668.4818888 1135.43501  31.9%  80.2    5s
+
+Explored 3178 nodes (245814 simplex iterations) in 5.31 seconds (7.45 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 1668.48 1886.91 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 1.668481888766e+03, best bound 1.668481888766e+03, gap 0.0000%
+
+User-callback calls 333, time in user-callback 0.01 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.1, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [124.6, 124.6] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:10 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:10 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0xdc6fd3f7
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [1e+00, 1e+03]
+  RHS range        [3e-01, 4e+02]
+
+Presolve removed 3529 rows and 3728 columns
+Presolve time: 0.03s
+Presolved: 12531 rows, 12571 columns, 52098 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    6439    7.4039286e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 6439 iterations and 0.28 seconds (0.52 work units)
+Optimal objective  7.403928593e+03
+
+User-callback calls 35, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [124.6, 124.6] MW, forecast [112.4, 87.6] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:11 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:11 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x76f787f9
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [1e+00, 1e+03]
+  RHS range        [3e-01, 1e+03]
+
+Presolve removed 2043 rows and 2010 columns
+Presolve time: 0.07s
+Presolved: 14381 rows, 14724 columns, 52180 nonzeros
+Presolved model has 142 SOS constraint(s)
+Variable types: 14724 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 7.403929e+03, 6248 iterations, 0.28 seconds (0.37 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 7403.92859    0   11          - 7403.92859      -     -    0s
+     0     0 7403.92859    0   11          - 7403.92859      -     -    0s
+     0     2 7403.92859    0   11          - 7403.92859      -     -    0s
+*  135    69              14    7403.9710348 7403.92859  0.00%   294    1s
+
+Explored 217 nodes (46181 simplex iterations) in 1.85 seconds (2.47 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 7403.97 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 7.403971034770e+03, best bound 7.403971034770e+03, gap 0.0000%
+
+User-callback calls 231, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.125, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [155.7, 155.7] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:13 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:13 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x40348e26
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [1e+00, 1e+03]
+  RHS range        [8e-02, 4e+02]
+
+Presolve removed 3528 rows and 3727 columns
+Presolve time: 0.03s
+Presolved: 12532 rows, 12572 columns, 52100 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    6254    6.8269876e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 6254 iterations and 0.32 seconds (0.53 work units)
+Optimal objective  6.826987573e+03
+
+User-callback calls 35, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [155.7, 155.7] MW, forecast [140.5, 109.5] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:14 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:14 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xdbb50eec
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [1e+00, 1e+03]
+  RHS range        [8e-02, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.08s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 6.826988e+03, 5739 iterations, 0.26 seconds (0.40 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 6826.98757    0   11          - 6826.98757      -     -    0s
+     0     0 6826.98757    0   11          - 6826.98757      -     -    0s
+     0     2 6826.98757    0   11          - 6826.98757      -     -    0s
+*  591   191              10    6827.5278973 6827.06085  0.01%   190    3s
+
+Explored 748 nodes (121019 simplex iterations) in 3.23 seconds (5.23 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 6827.53 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 6.827527897307e+03, best bound 6.827527897307e+03, gap 0.0000%
+
+User-callback calls 283, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.15, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [186.9, 186.9] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:18 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:18 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x320aec97
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [1e+00, 1e+03]
+  RHS range        [3e-01, 4e+02]
+
+Presolve removed 3528 rows and 3727 columns
+Presolve time: 0.02s
+Presolved: 12532 rows, 12572 columns, 52100 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    6260    6.2617963e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 6260 iterations and 0.31 seconds (0.55 work units)
+Optimal objective  6.261796272e+03
+
+User-callback calls 33, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [186.9, 186.9] MW, forecast [168.6, 131.4] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:19 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:19 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xb1e64376
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [1e+00, 1e+03]
+  RHS range        [3e-01, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.06s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 6.261796e+03, 5554 iterations, 0.27 seconds (0.41 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 6261.79627    0   11          - 6261.79627      -     -    0s
+     0     0 6261.79627    0   11          - 6261.79627      -     -    0s
+     0     2 6261.79627    0   11          - 6261.79627      -     -    0s
+*  460   162              15    6269.9756172 6261.86072  0.13%   163    2s
+
+Explored 705 nodes (86858 simplex iterations) in 2.84 seconds (4.70 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 6269.98 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 6.269975617242e+03, best bound 6.269975617242e+03, gap 0.0000%
+
+User-callback calls 270, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.175, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [218.0, 218.0] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:22 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:22 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0xe5d13fda
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [2e+00, 1e+03]
+  RHS range        [3e-01, 4e+02]
+
+Presolve removed 3528 rows and 3727 columns
+Presolve time: 0.02s
+Presolved: 12532 rows, 12572 columns, 52100 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    6139    5.7118523e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 6139 iterations and 0.31 seconds (0.54 work units)
+Optimal objective  5.711852321e+03
+
+User-callback calls 33, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [218.0, 218.0] MW, forecast [196.7, 153.3] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:23 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:23 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x6062a26f
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [2e+00, 1e+03]
+  RHS range        [3e-01, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.06s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 5.711852e+03, 5802 iterations, 0.26 seconds (0.45 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 5711.85232    0   12          - 5711.85232      -     -    0s
+     0     0 5711.85232    0   12          - 5711.85232      -     -    0s
+     0     2 5711.85232    0   12          - 5711.85232      -     -    0s
+  1259   247 infeasible   25               - 5718.11917      -   143    5s
+* 1300   247              16    5726.6211278 5718.11917  0.15%   143    5s
+
+Explored 1577 nodes (195206 simplex iterations) in 5.15 seconds (8.74 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 5726.62 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 5.726621127751e+03, best bound 5.726621127751e+03, gap 0.0000%
+
+User-callback calls 295, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.2, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [249.1, 249.1] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:29 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:29 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x7cdc6527
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [2e+00, 1e+03]
+  RHS range        [6e-01, 4e+02]
+
+Presolve removed 3528 rows and 3727 columns
+Presolve time: 0.03s
+Presolved: 12532 rows, 12572 columns, 52100 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    6154    5.1739052e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 6154 iterations and 0.30 seconds (0.52 work units)
+Optimal objective  5.173905192e+03
+
+User-callback calls 34, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [249.1, 249.1] MW, forecast [224.8, 175.2] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:29 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:29 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x7d9e3f5b
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [2e+00, 1e+03]
+  RHS range        [6e-01, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.07s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 5.173905e+03, 5308 iterations, 0.20 seconds (0.30 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 5173.90519    0   12          - 5173.90519      -     -    0s
+     0     0 5173.90519    0   12          - 5173.90519      -     -    0s
+     0     2 5173.90519    0   12          - 5173.90519      -     -    0s
+*  867   278              21    5192.0577619 5173.96767  0.35%   166    4s
+*  965   170              22    5191.5815418 5176.83088  0.28%   159    4s
+
+Explored 1252 nodes (160072 simplex iterations) in 4.84 seconds (7.08 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 5191.58 5192.06 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 5.191581541800e+03, best bound 5.191581541800e+03, gap 0.0000%
+
+User-callback calls 314, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.225, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [280.3, 280.3] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:35 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:35 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x6ad7feb3
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [2e+00, 1e+03]
+  RHS range        [1e+00, 4e+02]
+
+Presolve removed 3528 rows and 3727 columns
+Presolve time: 0.03s
+Presolved: 12532 rows, 12572 columns, 52100 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5496    4.6518511e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5496 iterations and 0.26 seconds (0.39 work units)
+Optimal objective  4.651851062e+03
+
+User-callback calls 33, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [280.3, 280.3] MW, forecast [252.9, 197.1] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:35 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:35 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xe0e49566
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [2e+00, 1e+03]
+  RHS range        [1e+00, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.07s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 4.651851e+03, 5016 iterations, 0.19 seconds (0.27 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 4651.85106    0   10          - 4651.85106      -     -    0s
+     0     0 4651.85106    0   10          - 4651.85106      -     -    0s
+     0     2 4651.85106    0   10          - 4651.85106      -     -    0s
+*  651   240              17    4793.0436760 4655.37127  2.87%   138    2s
+*  869   276              31    4772.0805426 4658.85794  2.37%   126    3s
+* 1062   274              30    4677.1137921 4662.88353  0.30%   114    3s
+* 1121   205              26    4675.2247170 4663.07747  0.26%   113    3s
+
+Explored 1420 nodes (134667 simplex iterations) in 3.72 seconds (6.09 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 4: 4675.22 4677.11 4772.08 4793.04 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 4.675224717013e+03, best bound 4.675224717013e+03, gap 0.0000%
+
+User-callback calls 287, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.25, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [311.4, 311.4] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:40 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:40 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0xca3614c4
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [2e+00, 1e+03]
+  RHS range        [6e-01, 4e+02]
+
+Presolve removed 3528 rows and 3727 columns
+Presolve time: 0.03s
+Presolved: 12532 rows, 12572 columns, 52100 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5308    4.1415452e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5308 iterations and 0.23 seconds (0.38 work units)
+Optimal objective  4.141545169e+03
+
+User-callback calls 33, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [311.4, 311.4] MW, forecast [281.1, 218.9] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:40 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:40 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x2a22bf18
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [2e+00, 1e+03]
+  RHS range        [6e-01, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.06s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 4.141545e+03, 5219 iterations, 0.19 seconds (0.31 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 4141.54517    0    9          - 4141.54517      -     -    0s
+     0     0 4141.54517    0    9          - 4141.54517      -     -    0s
+     0     2 4141.54517    0    9          - 4141.54517      -     -    0s
+  2064   365 4201.80790   15    4          - 4154.79100      -   110    5s
+* 2135   365              26    4221.1431464 4156.16238  1.54%   109    5s
+* 3161   223              33    4211.2833479 4182.96435  0.67%  90.2    6s
+
+Explored 3428 nodes (291773 simplex iterations) in 6.44 seconds (10.71 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 4211.28 4221.14 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 4.211283347914e+03, best bound 4.211283347914e+03, gap 0.0000%
+
+User-callback calls 354, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.275, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [342.6, 342.6] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:47 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:47 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x66b927b7
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [2e+00, 4e+02]
+
+Presolve removed 3528 rows and 3727 columns
+Presolve time: 0.03s
+Presolved: 12532 rows, 12572 columns, 52100 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5059    3.6393474e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5059 iterations and 0.21 seconds (0.37 work units)
+Optimal objective  3.639347359e+03
+
+User-callback calls 33, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [342.6, 342.6] MW, forecast [309.2, 240.8] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:48 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:48 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x525c4101
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [2e+00, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.06s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 3.639347e+03, 5099 iterations, 0.18 seconds (0.29 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 3639.34736    0    9          - 3639.34736      -     -    0s
+     0     0 3639.34736    0    9          - 3639.34736      -     -    0s
+     0     2 3639.34736    0    9          - 3639.34736      -     -    0s
+*  975   274              28    3913.0077492 3646.54134  6.81%   130    3s
+* 1426   337              34    3888.2164568 3646.71238  6.21%   112    4s
+  2045   418 3872.42695   29    1 3888.21646 3660.78101  5.85%  95.2    5s
+
+Explored 4489 nodes (321548 simplex iterations) in 8.02 seconds (13.70 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 3888.22 3913.01 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 3.888216456805e+03, best bound 3.888216456805e+03, gap 0.0000%
+
+User-callback calls 386, time in user-callback 0.01 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.3, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [373.7, 373.7] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:57 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:57 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x695a823d
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [3e+00, 4e+02]
+
+Presolve removed 3528 rows and 3727 columns
+Presolve time: 0.02s
+Presolved: 12532 rows, 12572 columns, 52100 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    4958    3.1484381e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 4958 iterations and 0.19 seconds (0.33 work units)
+Optimal objective  3.148438123e+03
+
+User-callback calls 34, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [373.7, 373.7] MW, forecast [337.3, 262.7] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:57 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:22:57 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x6e5e0c93
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [3e+00, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.06s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 3.148438e+03, 5062 iterations, 0.18 seconds (0.29 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 3148.43812    0    9          - 3148.43812      -     -    0s
+     0     0 3148.43812    0    9          - 3148.43812      -     -    0s
+     0     2 3148.43812    0    9          - 3148.43812      -     -    0s
+* 1300   301              44    3708.2447833 3155.45656  14.9%   100    3s
+  2041   391 infeasible   13      3708.24478 3161.11709  14.8%  90.3    5s
+* 4907    68              23    3602.8571743 3287.01262  8.77%  71.6    8s
+
+Explored 5043 nodes (362032 simplex iterations) in 8.61 seconds (15.46 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 3602.86 3708.24 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 3.602857174337e+03, best bound 3.602857174337e+03, gap 0.0000%
+
+User-callback calls 403, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.325, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [404.9, 404.9] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:23:06 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:23:06 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x0b2192cc
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [3e-02, 4e+02]
+
+Presolve removed 3528 rows and 3727 columns
+Presolve time: 0.03s
+Presolved: 12532 rows, 12572 columns, 52100 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5143    2.6751650e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5143 iterations and 0.17 seconds (0.31 work units)
+Optimal objective  2.675165041e+03
+
+User-callback calls 33, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [404.9, 404.9] MW, forecast [365.4, 284.6] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:23:07 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:23:07 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x27ee6ad4
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [3e-02, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.07s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 2.675165e+03, 4730 iterations, 0.16 seconds (0.25 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2675.16504    0   10          - 2675.16504      -     -    0s
+     0     0 2675.16504    0   10          - 2675.16504      -     -    0s
+     0     2 2675.16504    0   10          - 2675.16504      -     -    0s
+  1949   324 infeasible   25               - 2705.70744      -   103    5s
+* 3316   446              41    3607.5971443 2720.65178  24.6%   108    7s
+* 5284   111              30    3236.2509522 2763.40807  14.6%  89.3    9s
+  5542     0 infeasible   24      3236.25095 2908.08888  10.1%  87.2   10s
+
+Explored 5681 nodes (489254 simplex iterations) in 10.05 seconds (15.79 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 3236.25 3607.6 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 3.236250952155e+03, best bound 3.236250952155e+03, gap 0.0000%
+
+User-callback calls 423, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.35, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [436.0, 436.0] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:23:18 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:23:18 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x1e4f3ce2
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [2e+00, 4e+02]
+
+Presolve removed 3528 rows and 3727 columns
+Presolve time: 0.03s
+Presolved: 12532 rows, 12572 columns, 52100 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5102    2.2179469e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5102 iterations and 0.19 seconds (0.31 work units)
+Optimal objective  2.217946889e+03
+
+User-callback calls 34, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [436.0, 436.0] MW, forecast [393.5, 306.5] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:23:18 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:23:18 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xd114c228
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [3e+00, 1e+03]
+  RHS range        [2e+00, 1e+03]
+
+Presolve removed 2041 rows and 2007 columns
+Presolve time: 0.08s
+Presolved: 14383 rows, 14727 columns, 52187 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14727 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 2.217947e+03, 5090 iterations, 0.20 seconds (0.24 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2217.94689    0   10          - 2217.94689      -     -    0s
+     0     0 2217.94689    0   10          - 2217.94689      -     -    0s
+     0     2 2217.94689    0   10          - 2217.94689      -     -    0s
+  1642   269 infeasible   29               - 2243.26819      -  96.8    5s
+* 1831   272              43    3537.4384738 2243.26819  36.6%  94.2    5s
+* 4819    94              28    3219.0242461 2668.60439  17.1%  69.1    8s
+* 4967     0              24    3028.1095173 2742.85120  9.42%  68.2    8s
+* 4970     0              24    2904.4364509 2742.85120  5.56%  68.2    8s
+
+Explored 5025 nodes (344281 simplex iterations) in 8.53 seconds (12.97 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 4: 2904.44 3028.11 3219.02 3537.44 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 2.904436450862e+03, best bound 2.904436450862e+03, gap 0.0000%
+
+User-callback calls 424, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.375, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [467.1, 467.1] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:23:27 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:23:27 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0xc0710827
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [4e-01, 5e+02]
+
+Presolve removed 3528 rows and 3728 columns
+Presolve time: 0.03s
+Presolved: 12532 rows, 12571 columns, 52099 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5089    1.7696860e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5089 iterations and 0.16 seconds (0.30 work units)
+Optimal objective  1.769685990e+03
+
+User-callback calls 34, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [467.1, 467.1] MW, forecast [421.6, 328.4] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:23:28 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:23:28 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x6a9187bd
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [4e-01, 1e+03]
+
+Presolve removed 2041 rows and 2006 columns
+Presolve time: 0.06s
+Presolved: 14383 rows, 14728 columns, 52188 nonzeros
+Presolved model has 144 SOS constraint(s)
+Variable types: 14728 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 1.769686e+03, 5032 iterations, 0.12 seconds (0.21 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1769.68599    0    9          - 1769.68599      -     -    0s
+     0     0 1769.68599    0    9          - 1769.68599      -     -    0s
+     0     2 1769.68599    0    9          - 1769.68599      -     -    0s
+* 1656   317              26    4351.8691899 1819.97539  58.2%   118    4s
+* 1874   275              32    3479.8206936 1842.07432  47.1%   112    4s
+  2042   271 infeasible   12      3479.82069 1864.93354  46.4%   108    5s
+* 2932   158              24    2885.4142287 1955.39119  32.2%  96.1    6s
+* 3248    12              30    2817.6039328 2145.37505  23.9%  90.7    6s
+* 3255    12              32    2803.4191036 2145.37505  23.5%  90.6    6s
+* 3295    12              26    2601.7882583 2145.37505  17.5%  89.9    6s
+
+Explored 3373 nodes (302221 simplex iterations) in 6.80 seconds (10.16 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 6: 2601.79 2803.42 2817.6 ... 4351.87
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 2.601788258349e+03, best bound 2.601788258349e+03, gap 0.0000%
+
+User-callback calls 364, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.4, no tie-breaking
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [498.3, 498.3] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:23:35 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:23:35 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x7e49b991
+Model has 9636 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [3e+00, 5e+02]
+
+Presolve removed 3528 rows and 3728 columns
+Presolve time: 0.03s
+Presolved: 12532 rows, 12571 columns, 52099 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    4659    1.3888982e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 4659 iterations and 0.24 seconds (0.28 work units)
+Optimal objective  1.388898246e+03
+
+User-callback calls 35, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [498.3, 498.3] MW, forecast [449.7, 350.3] MW
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:23:36 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Tue Oct 20 23:23:36 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_run_rts24_notiebreak.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xed39843c
+Model has 9636 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-02, 3e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [3e+00, 1e+03]
+
+Presolve removed 2041 rows and 2006 columns
+Presolve time: 0.08s
+Presolved: 14383 rows, 14728 columns, 52188 nonzeros
+Presolved model has 144 SOS constraint(s)
+Variable types: 14728 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 1.388898e+03, 4963 iterations, 0.14 seconds (0.21 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1388.89825    0    9          - 1388.89825      -     -    0s
+     0     0 1388.89825    0    9          - 1388.89825      -     -    0s
+     0     2 1388.89825    0    9          - 1388.89825      -     -    0s
+  1940   281 infeasible   17               - 1434.26897      -   125    5s
+* 2267   286              29    4712.8289427 1461.60708  69.0%   122    5s
+* 2903   272              37    3526.3998323 1523.45040  56.8%   112    6s
+* 3433   121              31    3430.7422822 1807.02006  47.3%   106    7s
+* 3582   121              25    2778.7290394 1857.83362  33.1%   104    7s
+* 3611    46              25    2354.7958434 1857.83362  21.1%   104    7s
+
+Explored 3788 nodes (382975 simplex iterations) in 7.72 seconds (10.85 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 5: 2354.8 2778.73 3430.74 ... 4712.83
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 2.354795843416e+03, best bound 2.354795843416e+03, gap 0.0000%
+
+User-callback calls 412, time in user-callback 0.00 sec

@@ -1,0 +1,1 @@
+# Gurobi log of gurobi_diag_bump.txt, started 2026-10-20 23:24:14

@@ -1,0 +1,34 @@
+Set parameter Username
+Set parameter LicenseID to value 2766417
+Academic license - for non-commercial use only - expires 2027-01-15
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+  Activating project at `C:\Users\eduardosalaz\MESIO\OSME\project\code`
+ConvD  expected system cost 2317.05
+StochD expected system cost 1588.90
+ImpD   expected system cost 1847.21
+
+Table 7: wind penetration 38%, rho = 0.35            ours  (paper)
+Unit                                               1                 6                11                12
+ConvD  expected profit ($)            455.1 ( 379.8)    442.2 ( 359.7)    801.5 ( 724.9)    465.2 ( 389.1)
+StochD expected profit ($)             44.6 (  45.6)     46.3 (  48.4)     94.6 (  99.7)     62.3 (  64.9)
+StochD average losses ($)             -25.1 ( -17.4)    -14.7 ( -10.9)    -26.6 ( -17.6)    -16.6 ( -11.5)
+StochD probability profit < 0          0.81 (  0.81)     0.74 (  0.71)     0.74 (  0.71)     0.75 (  0.75)
+ImpD   expected profit ($)             18.5 ( 170.2)    178.7 ( 263.7)    355.9 ( 531.6)    234.8 ( 178.7)
+
+All units, expected profit ($) | StochD P(loss)
+  unit  1  ConvD     455.1  StochD      44.6  ImpD      18.5  | 0.81
+  unit  2  ConvD     454.8  StochD      43.4  ImpD      18.3  | 0.81
+  unit  3  ConvD     751.1  StochD      11.7  ImpD       6.1  | 0.00
+  unit  4  ConvD    1917.3  StochD      21.7  ImpD       8.1  | 0.00
+  unit  5  ConvD     631.6  StochD       4.1  ImpD       0.6  | 0.00
+  unit  6  ConvD     442.2  StochD      46.3  ImpD     178.7  | 0.74
+  unit  7  ConvD     441.5  StochD      47.3  ImpD     177.5  | 0.74
+  unit  8  ConvD    3967.6  StochD    3712.5  ImpD    4033.4  | 0.00
+  unit  9  ConvD    3967.6  StochD    3712.5  ImpD    4033.4  | 0.00
+  unit 10  ConvD    2975.7  StochD    2784.4  ImpD    3025.1  | 0.00
+  unit 11  ConvD     801.5  StochD      94.6  ImpD     355.9  | 0.74
+  unit 12  ConvD     465.2  StochD      62.3  ImpD     234.8  | 0.75

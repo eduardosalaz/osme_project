@@ -1,0 +1,23 @@
+23:15:44 START run_rts24
+run_rts24 exit 0 248 s
+23:19:52 START plots
+plots exit 0 30 s
+23:20:22 START run_rts24_notiebreak
+run_rts24_notiebreak exit 0 202 s
+23:23:44 START table7
+table7 exit 0 21 s
+23:24:05 START diag_bump
+diag_bump exit 0 26 s
+23:24:31 START price_bounds
+price_bounds exit 0 246 s
+23:28:37 START refine_breaks
+refine_breaks exit 0 253 s
+23:32:50 START robustness
+robustness exit 0 870 s
+23:47:20 START run_pessimistic
+run_pessimistic exit 0 1295 s
+00:08:55 START refine_pessimistic
+refine_pessimistic exit 0 158 s
+00:11:33 START plots_pessimistic
+plots_pessimistic exit 0 26 s
+ALL DONE

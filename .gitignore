@@ -1,0 +1,11 @@
+# papers, proposal and the report sources are kept local, not published
+papers/
+report/
+*.docx
+
+# local backups of previous runs
+code/backup_*/
+
+# Julia
+*.jl.cov
+*.jl.mem

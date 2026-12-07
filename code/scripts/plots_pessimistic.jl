@@ -6,11 +6,16 @@ day-ahead clearing; StochD has no ties to break. "ImpD, hedged cap" is the worst
 of the cap that minimizes the worst case (grid search, refined by refine_pessimistic.jl
 where results/pessimistic_refined.csv exists), i.e. the pessimistic bilevel.
 
-Run: julia plots_pessimistic.jl   (writes fig_pess_2a, fig_pess_2b, fig_pess_3, figs_pess_all to figures/)
+Drawn after Tufte (src/tufte.jl): ConvD band in grey with a black edge, StochD a grey
+line, ImpD band in red, the hedged cap as red crosses, all labelled at the line ends.
+
+Run: julia --project=. scripts/plots_pessimistic.jl   (writes fig_pess_2a, fig_pess_2b, fig_pess_3, figs_pess_all to figures/)
 =#
 
 using CairoMakie
 include(joinpath(@__DIR__, "..", "src", "cases.jl"))
+include(joinpath(@__DIR__, "..", "src", "tufte.jl"))
+tufte_theme!()
 
 "Rows of results_pessimistic.csv as named tuples (penetration in %)."
 function read_results(path::AbstractString)
@@ -43,54 +48,66 @@ let refined_path = results_path("pessimistic_refined.csv")
 end
 
 panels = [(case.label, "fig_pess_" * case.file[4:end], case.title, case.paper_break) for case in CASES]
-colors = Makie.wong_colors()
+const YMAX = 8000
+const YTICKS = 0:2000:8000
+let top = maximum(filter(isfinite, [v for row in results for v in (row.convd_pess, row.impd_pess, row.stochd, row.impd_hedged)]))
+    top <= YMAX || error("cost $(round(top; digits = 1)) is above the fixed axis limit YMAX = $YMAX; raise YMAX")
+end
 
 function draw!(ax::Axis, case_label::AbstractString, paper_break::Real)
     rows = sort(filter(row -> row.case == case_label, results); by = row -> row.pen)
     x = [row.pen for row in rows]
-    # ConvD: band between best and worst tie-break
-    band!(ax, x, [row.convd_opt for row in rows], [row.convd_pess for row in rows]; color = (colors[1], 0.25))
-    scatterlines!(ax, x, [row.convd_pess for row in rows]; label = "ConvD, worst tie-break", marker = :circle,
-                  color = colors[1], markersize = 9)
-    scatterlines!(ax, x, [row.convd_opt for row in rows]; label = "ConvD, best tie-break", marker = :circle,
-                  color = colors[1], linestyle = :dash, markersize = 9, strokecolor = colors[1],
-                  strokewidth = 1, markercolor = :white)
-    # StochD: reference
-    scatterlines!(ax, x, [row.stochd for row in rows]; label = "StochD", marker = :rect, color = colors[2], markersize = 9)
-    # ImpD at the optimistic (paper's) cap: band between best and worst tie-break
-    band!(ax, x, [row.impd_opt for row in rows], [row.impd_pess for row in rows]; color = (colors[3], 0.25))
-    scatterlines!(ax, x, [row.impd_pess for row in rows]; label = "ImpD cap, worst tie-break", marker = :utriangle,
-                  color = colors[3], markersize = 9)
-    scatterlines!(ax, x, [row.impd_opt for row in rows]; label = "ImpD cap, best tie-break (paper's MILP)", marker = :utriangle,
-                  color = colors[3], linestyle = :dash, markersize = 9, strokecolor = colors[3],
-                  strokewidth = 1, markercolor = :white)
-    # pessimistic bilevel: the cap chosen against the worst tie-break
-    scatter!(ax, x, [row.impd_hedged for row in rows]; label = "ImpD, hedged cap (worst case)", marker = :xcross,
-             color = colors[6], markersize = 11)
-    vlines!(ax, [paper_break]; color = :gray50, linestyle = :dash, linewidth = 1)
-    text!(ax, paper_break, 0; text = " paper's breaking point", align = (:left, :bottom),
-          fontsize = 10, color = :gray40, space = :data)
-    ylims!(ax, 0, nothing)
+    convd_opt, convd_pess = [row.convd_opt for row in rows], [row.convd_pess for row in rows]
+    impd_opt, impd_pess = [row.impd_opt for row in rows], [row.impd_pess for row in rows]
+    stochd, hedged = [row.stochd for row in rows], [row.impd_hedged for row in rows]
+    # ConvD: band between best and worst tie-break, worst as the solid edge
+    band!(ax, x, convd_opt, convd_pess; color = GRAY2)
+    lines!(ax, x, convd_pess; color = INK, linewidth = 1.5)
+    lines!(ax, x, convd_opt; color = INK, linewidth = 0.8, linestyle = :dash)
+    scatter!(ax, x, convd_pess; color = INK, markersize = 5)
+    # StochD: no ties to break
+    lines!(ax, x, stochd; color = GRAY3, linewidth = 1.5)
+    scatter!(ax, x, stochd; color = GRAY3, markersize = 5)
+    # ImpD at the paper's (optimistic) cap: band between best and worst tie-break
+    band!(ax, x, impd_opt, impd_pess; color = (ACCENT, 0.3))
+    lines!(ax, x, impd_pess; color = ACCENT, linewidth = 1.5)
+    lines!(ax, x, impd_opt; color = ACCENT, linewidth = 0.8, linestyle = :dash)
+    scatter!(ax, x, impd_pess; color = ACCENT, markersize = 5)
+    # the pessimistic bilevel: the cap chosen against the worst tie-break
+    scatter!(ax, x, hedged; color = ACCENT, marker = :xcross, markersize = 10)
+    # direct labels at the right end, one per model; the bands are labelled where they are widest
+    x1 = x[end] + 0.4
+    text!(ax, x1, convd_pess[end]; text = "ConvD", align = (:left, :center), fontsize = 13, color = INK)
+    text!(ax, x1, stochd[end]; text = "StochD", align = (:left, :center), fontsize = 13, color = GRAY3)
+    text!(ax, x1, hedged[end]; text = "ImpD", align = (:left, :center), fontsize = 13, color = ACCENT)
+    text!(ax, x[end] + 5, YMAX;
+          text = "solid: worst tie-break, dashed: best, shaded: the gap between them\n" *
+                 "(ConvD in grey, ImpD at the paper's cap in red)\n" *
+                 "× ImpD with the hedged cap, chosen against the worst tie-break, worst case",
+          align = (:right, :top), fontsize = 11, color = GRAY3)
+    lines!(ax, [paper_break, paper_break], [0, YMAX * 0.7]; color = GRAY3, linewidth = 0.6, linestyle = :dot)
+    note(ax, paper_break, YMAX * 0.02, " paper's breaking point $(paper_break)%"; align = (:left, :bottom))
+    ylims!(ax, 0, YMAX)
+    xlims!(ax, x[1] - 1, x[end] + 5)
 end
 
 for (case_label, file_stem, title, paper_break) in panels
-    fig = Figure(size = (620, 440))
-    ax = Axis(fig[1, 1]; title, xlabel = "Wind power penetration (%)", ylabel = "Expected cost (\$)")
+    fig = Figure(size = (720, 440))
+    ax = Axis(fig[1, 1]; title, xlabel = "Wind power penetration, %", ylabel = "Expected cost, \$", yticks = YTICKS)
     draw!(ax, case_label, paper_break)
-    axislegend(ax; position = :rt, framevisible = false, labelsize = 10)
     save(figure_path(file_stem * ".pdf"), fig)
     save(figure_path(file_stem * ".png"), fig; px_per_unit = 2)
 end
 
-fig = Figure(size = (1500, 480))
+fig = Figure(size = (1600, 480))
+Label(fig[0, 1:3], "No tie-breaking offsets: expected cost under the best and worst tie-break of the day-ahead clearing";
+      fontsize = 15, halign = :left, tellwidth = false)
 for (i, (case_label, _, title, paper_break)) in enumerate(panels)
-    ax = Axis(fig[1, i]; title, xlabel = "Wind power penetration (%)",
-              ylabel = i == 1 ? "Expected cost (\$)" : "")
+    ax = Axis(fig[1, i]; title, xlabel = "Wind power penetration, %", yticks = YTICKS,
+              ylabel = i == 1 ? "Expected cost, \$" : "", yticklabelsvisible = i == 1, yticksvisible = i == 1,
+              leftspinevisible = i == 1)
     draw!(ax, case_label, paper_break)
 end
-Legend(fig[2, 1:3], fig.content[1]; orientation = :horizontal, framevisible = false, nbanks = 2, labelsize = 11)
-Label(fig[0, 1:3], "No tie-breaking offsets: cost under the best and worst tie-break of the day-ahead clearing";
-      fontsize = 14)
 save(figure_path("figs_pess_all.pdf"), fig)
 save(figure_path("figs_pess_all.png"), fig; px_per_unit = 2)
 println("wrote fig_pess_2a, fig_pess_2b, fig_pess_3 and figs_pess_all (.pdf, .png)")

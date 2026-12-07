@@ -1,0 +1,2744 @@
+# Gurobi log of gurobi_bigm_intfocus_sweep.txt, started 2026-10-30 09:26:22
+
+# == Fig2a rho=0.35, penetration 0.2, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [249.4, 249.4] MW, forecast [225.3, 174.7] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:26:29 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:26:31 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x076569e1
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [2e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1906 rows and 1949 columns
+Presolve time: 0.25s
+Presolved: 14518 rows, 14635 columns, 58785 nonzeros
+Variable types: 14540 continuous, 95 integer (95 binary)
+
+Root relaxation: objective 5.078257e+03, 4895 iterations, 0.23 seconds (0.20 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 5078.25704    0    7          - 5078.25704      -     -    0s
+     0     0 5078.25704    0    2          - 5078.25704      -     -    0s
+H    0     0                    5078.2570423 5078.25704  0.00%     -    1s
+
+Cutting planes:
+  Learned: 1
+  Gomory: 1
+  Cover: 2
+  MIR: 1
+  Flow cover: 3
+  RLT: 2
+
+Explored 1 nodes (4919 simplex iterations) in 1.10 seconds (0.78 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 5078.26 5078.26 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 5.078257042325e+03, best bound 5.078257042325e+03, gap 0.0000%
+
+User-callback calls 294, time in user-callback 0.00 sec
+
+# == Fig2a rho=0.35, penetration 0.225, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [280.6, 280.6] MW, forecast [253.5, 196.5] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:26:36 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:26:36 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x3fd31592
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [2e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1906 rows and 1950 columns
+Presolve time: 0.21s
+Presolved: 14518 rows, 14634 columns, 58782 nonzeros
+Variable types: 14540 continuous, 94 integer (94 binary)
+
+Root relaxation: objective 4.572357e+03, 4803 iterations, 0.18 seconds (0.20 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 4572.35743    0    8          - 4572.35743      -     -    0s
+     0     0 4572.35743    0    2          - 4572.35743      -     -    0s
+     0     0 4572.35743    0    3          - 4572.35743      -     -    0s
+     0     0 4572.35743    0    3          - 4572.35743      -     -    0s
+     0     0 4572.35743    0    1          - 4572.35743      -     -    1s
+     0     0 4572.35780    0    1          - 4572.35780      -     -    1s
+     0     2 4572.35780    0    1          - 4572.35780      -     -    2s
+*    6     4               2    4572.4297521 4572.35780  0.00%  17.0    3s
+
+Cutting planes:
+  Learned: 2
+  Gomory: 1
+  Cover: 2
+  MIR: 18
+  Flow cover: 3
+  RLT: 6
+
+Explored 12 nodes (4952 simplex iterations) in 3.11 seconds (2.23 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 4572.43 4572.43 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 4.572429752107e+03, best bound 4.572429752107e+03, gap 0.0000%
+
+User-callback calls 487, time in user-callback 0.00 sec
+
+# == Fig2a rho=0.35, penetration 0.25, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [311.7, 311.7] MW, forecast [281.6, 218.4] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:26:39 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:26:39 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x5d1b155c
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [3e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1905 rows and 1948 columns
+Presolve time: 0.31s
+Presolved: 14519 rows, 14636 columns, 58786 nonzeros
+Variable types: 14541 continuous, 95 integer (95 binary)
+
+Root relaxation: objective 4.072530e+03, 4913 iterations, 0.18 seconds (0.17 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 4072.52989    0    7          - 4072.52989      -     -    0s
+     0     0 4072.52989    0    2          - 4072.52989      -     -    0s
+     0     0 4072.52989    0    2          - 4072.52989      -     -    0s
+     0     0 4072.52989    0    2          - 4072.52989      -     -    1s
+     0     2 4072.52989    0    2          - 4072.52989      -     -    2s
+*   92    44              12    4074.9354938 4073.43253  0.04%   163    3s
+
+Cutting planes:
+  Learned: 1
+  Gomory: 1
+  Cover: 2
+  Implied bound: 123
+  MIR: 24
+  Flow cover: 5
+  RLT: 2
+
+Explored 125 nodes (21681 simplex iterations) in 3.48 seconds (3.00 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 4074.94 4074.94 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 4.074935493840e+03, best bound 4.074935493840e+03, gap 0.0000%
+
+User-callback calls 494, time in user-callback 0.00 sec
+
+# == Fig2a rho=0.35, penetration 0.275, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [342.9, 342.9] MW, forecast [309.8, 240.2] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:26:43 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:26:43 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x35b965dd
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [3e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1903 rows and 1944 columns
+Presolve time: 0.25s
+Presolved: 14521 rows, 14640 columns, 58802 nonzeros
+Variable types: 14543 continuous, 97 integer (97 binary)
+Warning: Markowitz tolerance tightened to 0.03125
+
+Root relaxation: objective 3.582295e+03, 4989 iterations, 0.21 seconds (0.21 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 3582.29493    0    8          - 3582.29493      -     -    0s
+     0     0 3582.84086    0    7          - 3582.84086      -     -    0s
+     0     0 3582.84153    0    6          - 3582.84153      -     -    1s
+     0     0 3582.86184    0    6          - 3582.86184      -     -    1s
+     0     0 3582.87493    0    5          - 3582.87493      -     -    1s
+     0     0 3583.08468    0    8          - 3583.08468      -     -    1s
+     0     2 3583.08468    0    8          - 3583.08468      -     -    2s
+*   18    17               4    3646.9594097 3583.08633  1.75%   206    3s
+*   58    17               6    3584.5526271 3584.11031  0.01%   156    3s
+
+Cutting planes:
+  Learned: 5
+  Gomory: 3
+  Cover: 3
+  Implied bound: 69
+  Clique: 3
+  MIR: 22
+  Flow cover: 55
+  RLT: 3
+  Relax-and-lift: 97
+
+Explored 107 nodes (14437 simplex iterations) in 3.78 seconds (2.93 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 3: 3584.55 3584.55 3646.96 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 3.584552627096e+03, best bound 3.584552627096e+03, gap 0.0000%
+
+User-callback calls 504, time in user-callback 0.00 sec
+
+# == Fig2a rho=0.35, penetration 0.3, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [374.1, 374.1] MW, forecast [338.0, 262.0] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:26:48 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:26:48 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x40dd4a67
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [3e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1903 rows and 1944 columns
+Presolve time: 0.30s
+Presolved: 14521 rows, 14640 columns, 58800 nonzeros
+Variable types: 14543 continuous, 97 integer (97 binary)
+
+Root relaxation: objective 3.099214e+03, 4671 iterations, 0.20 seconds (0.16 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 3099.21388    0    6          - 3099.21388      -     -    0s
+H    0     0                    3100.8469991 3099.21388  0.05%     -    0s
+     0     0 3099.45657    0    4 3100.84700 3099.45657  0.04%     -    1s
+     0     0 3099.45657    0    4 3100.84700 3099.45657  0.04%     -    1s
+     0     0 3099.45657    0    4 3100.84700 3099.45657  0.04%     -    1s
+     0     0 3099.45657    0    4 3100.84700 3099.45657  0.04%     -    1s
+     0     0 3099.46152    0    7 3100.84700 3099.46152  0.04%     -    1s
+     0     0 3099.46152    0    6 3100.84700 3099.46152  0.04%     -    1s
+     0     0 3099.46339    0    6 3100.84700 3099.46339  0.04%     -    1s
+     0     0 3099.46573    0    6 3100.84700 3099.46573  0.04%     -    1s
+     0     0 3099.46807    0    6 3100.84700 3099.46807  0.04%     -    1s
+     0     0 3099.46807    0    6 3100.84700 3099.46807  0.04%     -    1s
+     0     0 3099.46988    0    6 3100.84700 3099.46988  0.04%     -    1s
+     0     0 3099.51989    0    6 3100.84700 3099.51989  0.04%     -    1s
+     0     0 3099.79636    0    6 3100.84700 3099.79636  0.03%     -    1s
+     0     0 3099.79636    0    6 3100.84700 3099.79636  0.03%     -    1s
+     0     0 3099.90793    0    6 3100.84700 3099.90793  0.03%     -    1s
+     0     0 3100.17955    0    6 3100.84700 3100.17955  0.02%     -    1s
+     0     0 3100.84700    0    6 3100.84700 3100.84700  0.00%     -    1s
+
+Cutting planes:
+  Learned: 1
+  Gomory: 1
+  Implied bound: 53
+  Flow cover: 64
+  Inf proof: 1
+  Relax-and-lift: 2
+
+Explored 1 nodes (4818 simplex iterations) in 1.87 seconds (1.14 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 3100.85 3100.85 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 3.100846999118e+03, best bound 3.100846999118e+03, gap 0.0000%
+
+User-callback calls 467, time in user-callback 0.00 sec
+
+# == Fig2a rho=0.35, penetration 0.325, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [405.3, 405.3] MW, forecast [366.1, 283.9] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:26:51 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:26:51 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xb363c47f
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [4e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1902 rows and 1942 columns
+Presolve time: 0.23s
+Presolved: 14522 rows, 14642 columns, 58808 nonzeros
+Variable types: 14544 continuous, 98 integer (98 binary)
+
+Root relaxation: objective 2.619437e+03, 4903 iterations, 0.15 seconds (0.19 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2619.43724    0    8          - 2619.43724      -     -    0s
+     0     0 2619.43724    0    5          - 2619.43724      -     -    0s
+     0     0 2619.43724    0    5          - 2619.43724      -     -    0s
+     0     2 2619.43724    0    5          - 2619.43724      -     -    2s
+H   86    62                    2623.6464991 2623.13104  0.02%   179    3s
+
+Cutting planes:
+  Learned: 1
+  Implied bound: 2
+  MIR: 1
+  Flow cover: 3
+  Inf proof: 1
+  RLT: 2
+
+Explored 175 nodes (25063 simplex iterations) in 3.26 seconds (2.61 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 2623.65 2623.65 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 2.623646499131e+03, best bound 2.623646499131e+03, gap 0.0000%
+
+User-callback calls 446, time in user-callback 0.00 sec
+
+# == Fig2a rho=0.35, penetration 0.35, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [436.4, 436.4] MW, forecast [394.3, 305.7] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:26:55 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:26:55 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xfee5feef
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [4e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1900 rows and 1940 columns
+Presolve time: 0.27s
+Presolved: 14524 rows, 14644 columns, 58811 nonzeros
+Variable types: 14545 continuous, 99 integer (99 binary)
+
+Root relaxation: objective 2.144549e+03, 4902 iterations, 0.29 seconds (0.22 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2144.54852    0   13          - 2144.54852      -     -    0s
+     0     0 2144.56716    0    7          - 2144.56716      -     -    1s
+     0     0 2144.56716    0    7          - 2144.56716      -     -    1s
+     0     2 2144.56716    0    7          - 2144.56716      -     -    3s
+   223    98 2146.42010   11   28          - 2146.42010      -   148    5s
+*  845   200              18    2190.0100570 2169.36785  0.94%   153    6s
+
+Cutting planes:
+  Learned: 1
+  Cover: 3
+  Implied bound: 102
+  Flow cover: 69
+  Inf proof: 6
+  RLT: 4
+  Relax-and-lift: 1
+
+Explored 1084 nodes (139817 simplex iterations) in 6.64 seconds (5.99 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 2190.01 2190.01 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 2.190010057020e+03, best bound 2.190010057020e+03, gap 0.0000%
+
+User-callback calls 570, time in user-callback 0.00 sec
+
+# == Fig2a rho=0.35, penetration 0.375, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [467.6, 467.6] MW, forecast [422.4, 327.6] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:02 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:02 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xb920dc79
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [4e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1900 rows and 1940 columns
+Presolve time: 0.32s
+Presolved: 14524 rows, 14644 columns, 58811 nonzeros
+Variable types: 14545 continuous, 99 integer (99 binary)
+
+Root relaxation: objective 1.675497e+03, 4864 iterations, 0.24 seconds (0.18 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1675.49744    0    8          - 1675.49744      -     -    0s
+     0     0 1700.38649    0   10          - 1700.38649      -     -    1s
+     0     0 1700.43113    0    9          - 1700.43113      -     -    1s
+     0     0 1700.43113    0   12          - 1700.43113      -     -    1s
+     0     0 1700.43113    0   12          - 1700.43113      -     -    1s
+     0     0 1701.70470    0    9          - 1701.70470      -     -    1s
+     0     0 1703.16453    0   10          - 1703.16453      -     -    1s
+     0     0 1703.16453    0   11          - 1703.16453      -     -    2s
+     0     0 1703.16453    0   11          - 1703.16453      -     -    2s
+     0     0 1703.16453    0   10          - 1703.16453      -     -    2s
+     0     0 1720.58628    0   10          - 1720.58628      -     -    2s
+     0     0 1720.58628    0   10          - 1720.58628      -     -    2s
+     0     2 1720.58628    0   10          - 1720.58628      -     -    4s
+   172    46 infeasible   11               - 1739.10807      -   108    5s
+*  207    41              19    7667.0088452 1760.33729  77.0%   108    5s
+*  317    45              15    1891.2912827 1761.22826  6.88%   124    5s
+
+Cutting planes:
+  Learned: 10
+  Gomory: 2
+  Cover: 9
+  Implied bound: 33
+  Clique: 12
+  Flow cover: 7
+  Inf proof: 16
+  RLT: 3
+  Relax-and-lift: 84
+
+Explored 391 nodes (47328 simplex iterations) in 5.72 seconds (4.24 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 3: 1891.29 1891.29 7667.01 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 1.891291282651e+03, best bound 1.891291282651e+03, gap 0.0000%
+
+User-callback calls 811, time in user-callback 0.00 sec
+
+# == Fig2a rho=0.35, penetration 0.4, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [498.8, 498.8] MW, forecast [450.6, 349.4] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:08 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:09 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xbaaebad5
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [4e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1899 rows and 1938 columns
+Presolve time: 0.28s
+Presolved: 14525 rows, 14646 columns, 58819 nonzeros
+Variable types: 14546 continuous, 100 integer (100 binary)
+
+Root relaxation: objective 1.286878e+03, 4578 iterations, 0.24 seconds (0.17 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1286.87822    0    9          - 1286.87822      -     -    0s
+     0     0 1324.44142    0    6          - 1324.44142      -     -    1s
+     0     0 1324.44142    0    5          - 1324.44142      -     -    1s
+     0     2 1324.44142    0    5          - 1324.44142      -     -    3s
+   243   120 infeasible   19               - 1387.60106      -   186    5s
+*  719   174              19    1697.7216064 1462.27666  13.9%   142    6s
+
+Cutting planes:
+  Learned: 1
+  Implied bound: 2
+  Flow cover: 140
+  Inf proof: 7
+  RLT: 1
+  Relax-and-lift: 1
+
+Explored 914 nodes (110942 simplex iterations) in 7.17 seconds (6.28 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 1697.72 1697.72 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 1.697721606385e+03, best bound 1.697721606385e+03, gap 0.0000%
+
+User-callback calls 553, time in user-callback 0.00 sec
+
+# == Fig2a rho=0.35, penetration 0.425, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [530.0, 530.0] MW, forecast [478.8, 371.2] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:17 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:17 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x325245ce
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [5e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1899 rows and 1938 columns
+Presolve time: 0.35s
+Presolved: 14525 rows, 14646 columns, 58818 nonzeros
+Variable types: 14546 continuous, 100 integer (100 binary)
+
+Root relaxation: objective 1.017456e+03, 4568 iterations, 0.22 seconds (0.16 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1017.45629    0    9          - 1017.45629      -     -    0s
+     0     0 1046.27689    0    6          - 1046.27689      -     -    1s
+     0     0 1046.27689    0    6          - 1046.27689      -     -    1s
+     0     0 1046.27689    0    8          - 1046.27689      -     -    1s
+     0     0 1046.40453    0    7          - 1046.40453      -     -    2s
+     0     2 1046.40453    0    7          - 1046.40453      -     -    4s
+    91    47 1124.91146   13   19          - 1053.40426      -   195    5s
+*  345    82              18    1570.1335382 1153.60753  26.5%   190    6s
+*  389    25              16    1482.2257346 1258.05079  15.1%   174    6s
+
+Cutting planes:
+  Learned: 1
+  Implied bound: 1
+  MIR: 1
+  Flow cover: 148
+  Inf proof: 14
+  RLT: 1
+  Relax-and-lift: 1
+
+Explored 465 nodes (73026 simplex iterations) in 6.68 seconds (5.12 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 3: 1482.23 1482.23 1570.13 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 1.482225734558e+03, best bound 1.482225734558e+03, gap 0.0000%
+
+User-callback calls 721, time in user-callback 0.01 sec
+
+# == Fig2a rho=0.35, penetration 0.45, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [561.1, 561.1] MW, forecast [506.9, 393.1] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:24 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:24 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x189cf24e
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [5e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1899 rows and 1938 columns
+Presolve time: 0.18s
+Presolved: 14525 rows, 14646 columns, 58818 nonzeros
+Variable types: 14546 continuous, 100 integer (100 binary)
+
+Root relaxation: objective 8.359546e+02, 4638 iterations, 0.17 seconds (0.15 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  835.95457    0    7          -  835.95457      -     -    0s
+     0     0  857.48961    0    4          -  857.48961      -     -    0s
+     0     0  857.48961    0    4          -  857.48961      -     -    0s
+     0     0  857.48961    0    4          -  857.48961      -     -    1s
+     0     0  857.53113    0    5          -  857.53113      -     -    1s
+     0     2  857.53113    0    5          -  857.53113      -     -    2s
+*  239    42              17    1802.7525617 1045.73546  42.0%   193    4s
+*  295    30              19    1321.3198283 1135.98998  14.0%   167    4s
+
+Cutting planes:
+  Learned: 1
+  Gomory: 2
+  Cover: 2
+  Implied bound: 1
+  MIR: 2
+  Flow cover: 155
+  Inf proof: 3
+  RLT: 1
+  Relax-and-lift: 151
+
+Explored 330 nodes (54830 simplex iterations) in 4.73 seconds (4.61 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 3: 1321.32 1321.32 1802.75 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 1.321319828265e+03, best bound 1.321319828265e+03, gap 0.0000%
+
+User-callback calls 636, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.2, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [249.1, 249.1] MW, forecast [224.8, 175.2] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:29 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:29 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xfbc08abe
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [2e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1906 rows and 1949 columns
+Presolve time: 0.20s
+Presolved: 14518 rows, 14635 columns, 58785 nonzeros
+Variable types: 14540 continuous, 95 integer (95 binary)
+
+Root relaxation: objective 5.092529e+03, 5154 iterations, 0.18 seconds (0.20 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 5092.52916    0    1          - 5092.52916      -     -    0s
+H    0     0                    5092.5291618 5092.52916  0.00%     -    0s
+     0     0 5092.52916    0    2 5092.52916 5092.52916  0.00%     -    0s
+
+Cutting planes:
+  Learned: 1
+  RLT: 6
+
+Explored 1 nodes (5188 simplex iterations) in 0.87 seconds (0.73 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 5092.53 5092.53 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 5.092529161783e+03, best bound 5.092529161783e+03, gap 0.0000%
+
+User-callback calls 233, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.225, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [280.3, 280.3] MW, forecast [252.9, 197.1] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:30 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:30 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x1fd08cb7
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [2e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1906 rows and 1950 columns
+Presolve time: 0.21s
+Presolved: 14518 rows, 14634 columns, 58782 nonzeros
+Variable types: 14540 continuous, 94 integer (94 binary)
+
+Root relaxation: objective 4.592091e+03, 4847 iterations, 0.22 seconds (0.19 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 4592.09089    0    8          - 4592.09089      -     -    0s
+     0     0 4592.09270    0    8          - 4592.09270      -     -    0s
+     0     0 4592.09305    0    8          - 4592.09305      -     -    1s
+H    0     0                    4592.2168502 4592.09305  0.00%     -    1s
+     0     0 4592.09305    0    8 4592.21685 4592.09305  0.00%     -    1s
+     0     0 4592.09305    0    8 4592.21685 4592.09305  0.00%     -    1s
+     0     0 4592.12982    0    2 4592.21685 4592.12982  0.00%     -    1s
+     0     0 4592.14717    0    2 4592.21685 4592.14717  0.00%     -    1s
+     0     0 4592.15672    0    2 4592.21685 4592.15672  0.00%     -    1s
+     0     0 4592.15672    0    2 4592.21685 4592.15672  0.00%     -    1s
+     0     2 4592.15672    0    2 4592.21685 4592.15672  0.00%     -    2s
+
+Cutting planes:
+  Learned: 54
+  Gomory: 2
+  Implied bound: 54
+  Flow cover: 2
+
+Explored 3 nodes (7275 simplex iterations) in 2.08 seconds (1.57 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 4592.22 4592.22 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 4.592216850221e+03, best bound 4.592216850221e+03, gap 0.0000%
+
+User-callback calls 416, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.25, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [311.4, 311.4] MW, forecast [281.1, 218.9] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:33 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:33 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x72aa7f2f
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [2e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1905 rows and 1948 columns
+Presolve time: 0.17s
+Presolved: 14519 rows, 14636 columns, 58784 nonzeros
+Variable types: 14541 continuous, 95 integer (95 binary)
+
+Root relaxation: objective 4.100403e+03, 4979 iterations, 0.16 seconds (0.18 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 4100.40309    0    8          - 4100.40309      -     -    0s
+     0     0 4100.40309    0    3          - 4100.40309      -     -    0s
+     0     0 4100.40309    0    7          - 4100.40309      -     -    0s
+     0     0 4100.40309    0    5          - 4100.40309      -     -    0s
+     0     0 4100.40309    0    5          - 4100.40309      -     -    1s
+     0     2 4100.40309    0    5          - 4100.40309      -     -    2s
+*   47     8              11    4102.8644753 4101.47677  0.03%   250    2s
+
+Cutting planes:
+  Learned: 3
+  Gomory: 2
+  Cover: 2
+  MIR: 46
+  Flow cover: 3
+  RLT: 4
+
+Explored 58 nodes (20060 simplex iterations) in 3.05 seconds (2.86 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 4102.86 4102.86 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 4.102864475325e+03, best bound 4.102864475325e+03, gap 0.0000%
+
+User-callback calls 463, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.275, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [342.6, 342.6] MW, forecast [309.2, 240.8] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:36 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:36 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x55af39ee
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [3e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1903 rows and 1944 columns
+Presolve time: 0.21s
+Presolved: 14521 rows, 14640 columns, 58802 nonzeros
+Variable types: 14543 continuous, 97 integer (97 binary)
+
+Root relaxation: objective 3.617600e+03, 5210 iterations, 0.24 seconds (0.22 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 3617.60014    0    4          - 3617.60014      -     -    0s
+H    0     0                    3635.6511292 3617.60014  0.50%     -    0s
+     0     0 3618.30328    0   10 3635.65113 3618.30328  0.48%     -    0s
+     0     0 3618.30328    0    6 3635.65113 3618.30328  0.48%     -    0s
+     0     0 3618.30666    0    5 3635.65113 3618.30666  0.48%     -    0s
+     0     0 3618.30958    0    5 3635.65113 3618.30958  0.48%     -    1s
+     0     0 3618.30958    0    5 3635.65113 3618.30958  0.48%     -    1s
+     0     0 3618.30958    0    6 3635.65113 3618.30958  0.48%     -    1s
+     0     0 3618.97368    0    9 3635.65113 3618.97368  0.46%     -    1s
+     0     0 3619.33376    0    9 3635.65113 3619.33376  0.45%     -    1s
+     0     0 3619.44296    0    8 3635.65113 3619.44296  0.45%     -    1s
+     0     0 3619.44602    0   10 3635.65113 3619.44602  0.45%     -    1s
+     0     0 3619.45038    0   10 3635.65113 3619.45038  0.45%     -    1s
+     0     0 3619.45699    0   10 3635.65113 3619.45699  0.45%     -    1s
+     0     0 3619.45699    0   11 3635.65113 3619.45699  0.45%     -    1s
+     0     0 3619.45699    0   11 3635.65113 3619.45699  0.45%     -    2s
+     0     0 3619.46003    0   11 3635.65113 3619.46003  0.45%     -    2s
+     0     0 3620.80049    0    5 3635.65113 3620.80049  0.41%     -    2s
+H    0     0                    3622.6352163 3621.23091  0.04%     -    2s
+     0     0 3621.23091    0    5 3622.63522 3621.23091  0.04%     -    2s
+     0     0 3621.23091    0    5 3622.63522 3621.23091  0.04%     -    2s
+     0     0 3621.23091    0    5 3622.63522 3621.23091  0.04%     -    2s
+     0     0 3622.58102    0    4 3622.63522 3622.58102  0.00%     -    2s
+     0     0 3622.63522    0    4 3622.63522 3622.63522  0.00%     -    2s
+
+Cutting planes:
+  Learned: 45
+  Gomory: 5
+  Cover: 1
+  Implied bound: 168
+  Clique: 1
+  MIR: 3
+  Flow cover: 15
+  Inf proof: 1
+  Relax-and-lift: 5
+
+Explored 1 nodes (9876 simplex iterations) in 2.71 seconds (2.01 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 3: 3622.64 3622.64 3635.65 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 3.622635216277e+03, best bound 3.622635216277e+03, gap 0.0000%
+
+User-callback calls 629, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.3, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [373.7, 373.7] MW, forecast [337.3, 262.7] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:40 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:40 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x7697b7ce
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [3e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1903 rows and 1944 columns
+Presolve time: 0.19s
+Presolved: 14521 rows, 14640 columns, 58800 nonzeros
+Variable types: 14543 continuous, 97 integer (97 binary)
+Warning: Markowitz tolerance tightened to 0.0625
+
+Root relaxation: objective 3.138884e+03, 4940 iterations, 0.30 seconds (0.23 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 3138.88402    0    5          - 3138.88402      -     -    0s
+H    0     0                    3148.9855209 3138.88402  0.32%     -    0s
+     0     0 3139.33959    0    3 3148.98552 3139.33959  0.31%     -    0s
+     0     0 3139.33960    0    3 3148.98552 3139.33960  0.31%     -    0s
+     0     0 3139.33960    0    4 3148.98552 3139.33960  0.31%     -    0s
+     0     0 3139.33960    0    3 3148.98552 3139.33960  0.31%     -    1s
+     0     0 3139.33960    0    4 3148.98552 3139.33960  0.31%     -    1s
+     0     0 3139.33960    0    5 3148.98552 3139.33960  0.31%     -    1s
+     0     0 3139.33970    0    8 3148.98552 3139.33970  0.31%     -    1s
+     0     0 3139.33970    0    8 3148.98552 3139.33970  0.31%     -    1s
+     0     0 3141.25719    0    7 3148.98552 3141.25719  0.25%     -    1s
+     0     0 3141.63668    0    6 3148.98552 3141.63668  0.23%     -    1s
+     0     0 3141.63668    0    6 3148.98552 3141.63668  0.23%     -    1s
+     0     0 3141.67340    0    6 3148.98552 3141.67340  0.23%     -    1s
+     0     0 3141.73570    0    6 3148.98552 3141.73570  0.23%     -    1s
+     0     0 3141.73570    0    6 3148.98552 3141.73570  0.23%     -    1s
+     0     0 3142.37335    0    6 3148.98552 3142.37335  0.21%     -    1s
+     0     0 3142.37335    0    6 3148.98552 3142.37335  0.21%     -    2s
+     0     0 3142.37335    0    6 3148.98552 3142.37335  0.21%     -    2s
+     0     0 3142.89497    0    6 3148.98552 3142.89497  0.19%     -    2s
+     0     0 3142.89497    0    6 3148.98552 3142.89497  0.19%     -    2s
+     0     0 3142.89497    0    6 3148.98552 3142.89497  0.19%     -    2s
+     0     0 3142.89497    0    6 3148.98552 3142.89497  0.19%     -    2s
+     0     0 3143.00976    0    6 3148.98552 3143.00976  0.19%     -    2s
+     0     0 3143.00976    0    6 3148.98552 3143.00976  0.19%     -    2s
+     0     0 3143.00976    0    6 3148.98552 3143.00976  0.19%     -    2s
+     0     0 3143.00976    0    6 3148.98552 3143.00976  0.19%     -    2s
+     0     0 3143.00976    0    6 3148.98552 3143.00976  0.19%     -    2s
+
+Cutting planes:
+  Learned: 1
+  Cover: 2
+  Implied bound: 56
+  Flow cover: 71
+  RLT: 2
+  Relax-and-lift: 1
+
+Explored 1 nodes (5176 simplex iterations) in 2.38 seconds (1.56 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 3148.99 3148.99 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 3.148985520897e+03, best bound 3.148985520897e+03, gap 0.0000%
+
+User-callback calls 593, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.325, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [404.9, 404.9] MW, forecast [365.4, 284.6] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:43 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:43 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x4ddc0a2a
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [3e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1902 rows and 1942 columns
+Presolve time: 0.16s
+Presolved: 14522 rows, 14642 columns, 58807 nonzeros
+Variable types: 14544 continuous, 98 integer (98 binary)
+
+Root relaxation: objective 2.664711e+03, 5203 iterations, 0.21 seconds (0.20 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2664.71075    0    8          - 2664.71075      -     -    0s
+H    0     0                    2687.9398439 2664.71075  0.86%     -    0s
+     0     0 2664.71075    0    5 2687.93984 2664.71075  0.86%     -    0s
+     0     0 2664.71075    0    4 2687.93984 2664.71075  0.86%     -    0s
+     0     0 2664.71075    0    7 2687.93984 2664.71075  0.86%     -    0s
+     0     0 2664.71075    0    6 2687.93984 2664.71075  0.86%     -    0s
+     0     0 2664.71075    0    5 2687.93984 2664.71075  0.86%     -    1s
+     0     0 2664.71075    0    5 2687.93984 2664.71075  0.86%     -    1s
+     0     0 2664.71075    0    4 2687.93984 2664.71075  0.86%     -    1s
+     0     0 2665.24925    0    5 2687.93984 2665.24925  0.84%     -    1s
+     0     0 2669.60560    0    5 2687.93984 2669.60560  0.68%     -    2s
+     0     0 2687.36770    0    6 2687.93984 2687.36770  0.02%     -    2s
+     0     0 2687.93984    0    6 2687.93984 2687.93984  0.00%     -    2s
+
+Cutting planes:
+  Gomory: 1
+  Implied bound: 48
+  Flow cover: 7
+
+Explored 1 nodes (9775 simplex iterations) in 2.49 seconds (1.92 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 2687.94 2687.94 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 2.687939843936e+03, best bound 2.687939843936e+03, gap 0.0000%
+
+User-callback calls 592, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.35, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [436.0, 436.0] MW, forecast [393.5, 306.5] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:46 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:46 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xa7c461c1
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [3e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1900 rows and 1940 columns
+Presolve time: 0.15s
+Presolved: 14524 rows, 14644 columns, 58811 nonzeros
+Variable types: 14545 continuous, 99 integer (99 binary)
+
+Root relaxation: objective 2.199442e+03, 5098 iterations, 0.24 seconds (0.20 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2199.44229    0    6          - 2199.44229      -     -    0s
+H    0     0                    2333.0221577 2199.44229  5.73%     -    0s
+     0     0 2199.45993    0    4 2333.02216 2199.45993  5.72%     -    0s
+     0     0 2199.45993    0    7 2333.02216 2199.45993  5.72%     -    0s
+     0     0 2199.45993    0    5 2333.02216 2199.45993  5.72%     -    0s
+     0     0 2199.45993    0    5 2333.02216 2199.45993  5.72%     -    1s
+     0     2 2199.45993    0    5 2333.02216 2199.45993  5.72%     -    1s
+
+Cutting planes:
+  Gomory: 1
+  Cover: 3
+  Implied bound: 96
+  Flow cover: 3
+  RLT: 2
+
+Explored 187 nodes (12817 simplex iterations) in 2.03 seconds (1.87 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 2333.02 2333.02 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 2.333022157740e+03, best bound 2.333022157740e+03, gap 0.0000%
+
+User-callback calls 400, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.375, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [467.1, 467.1] MW, forecast [421.6, 328.4] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:48 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:48 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x2583e04a
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [4e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1900 rows and 1940 columns
+Presolve time: 0.19s
+Presolved: 14524 rows, 14644 columns, 58811 nonzeros
+Variable types: 14545 continuous, 99 integer (99 binary)
+
+Root relaxation: objective 1.760984e+03, 5145 iterations, 0.23 seconds (0.19 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1760.98421    0    9          - 1760.98421      -     -    0s
+     0     0 1787.96666    0    8          - 1787.96666      -     -    0s
+     0     0 1790.11734    0    8          - 1790.11734      -     -    1s
+     0     0 1790.11734    0    8          - 1790.11734      -     -    1s
+     0     2 1790.11734    0    8          - 1790.11734      -     -    2s
+   600   214 infeasible   19               - 1836.86326      -   146    5s
+H  639   214                    2056.1437424 1840.40010  10.5%   144    5s
+
+Cutting planes:
+  Learned: 1
+  Gomory: 3
+  Implied bound: 1
+  MIR: 1
+  Flow cover: 71
+  Inf proof: 11
+  RLT: 1
+  Relax-and-lift: 70
+
+Explored 906 nodes (102659 simplex iterations) in 5.30 seconds (5.51 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 2056.14 2056.14 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 2.056143742412e+03, best bound 2.056143742412e+03, gap 0.0000%
+
+User-callback calls 587, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.4, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [498.3, 498.3] MW, forecast [449.7, 350.3] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:54 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:27:54 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x3206735f
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [4e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1899 rows and 1938 columns
+Presolve time: 0.18s
+Presolved: 14525 rows, 14646 columns, 58819 nonzeros
+Variable types: 14546 continuous, 100 integer (100 binary)
+
+Root relaxation: objective 1.382108e+03, 5109 iterations, 0.23 seconds (0.19 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1382.10848    0    8          - 1382.10848      -     -    0s
+     0     0 1430.24030    0    7          - 1430.24030      -     -    0s
+     0     0 1430.24030    0    7          - 1430.24030      -     -    0s
+     0     0 1430.24030    0    7          - 1430.24030      -     -    1s
+     0     2 1430.24030    0    7          - 1430.24030      -     -    2s
+H  472   144                    2168.7708828 1678.53760  22.6%   150    4s
+   554    46 infeasible   14      2168.77088 1843.18174  15.0%   137    5s
+*  570    46              21    1875.4241007 1843.18297  1.72%   134    5s
+
+Cutting planes:
+  Learned: 1
+  Gomory: 1
+  Implied bound: 1
+  Flow cover: 135
+  Inf proof: 10
+  RLT: 1
+  Relax-and-lift: 1
+
+Explored 637 nodes (82573 simplex iterations) in 5.16 seconds (5.07 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 3: 1875.42 1875.42 2168.77 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 1.875424100738e+03, best bound 1.875424100738e+03, gap 0.0000%
+
+User-callback calls 565, time in user-callback 0.00 sec
+
+# == Fig2b rho=0.75, penetration 0.425, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [529.4, 529.4] MW, forecast [477.8, 372.2] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:00 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:00 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x078f2bdf
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [4e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1899 rows and 1938 columns
+Presolve time: 0.23s
+Presolved: 14525 rows, 14646 columns, 58818 nonzeros
+Variable types: 14546 continuous, 100 integer (100 binary)
+
+Root relaxation: objective 1.132562e+03, 5037 iterations, 0.21 seconds (0.20 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1132.56206    0    7          - 1132.56206      -     -    0s
+     0     0 1176.93265    0    6          - 1176.93265      -     -    0s
+     0     0 1176.93265    0    7          - 1176.93265      -     -    0s
+     0     0 1176.93265    0    7          - 1176.93265      -     -    1s
+     0     0 1177.45031    0    5          - 1177.45031      -     -    1s
+     0     2 1177.45031    0    5          - 1177.45031      -     -    2s
+*  264    71              24    3506.9524434 1441.45802  58.9%   148    4s
+H  274    71                    2011.4106461 1441.45802  28.3%   145    4s
+*  474    16              21    1755.7391403 1545.30567  12.0%   109    4s
+
+Cutting planes:
+  Learned: 1
+  Implied bound: 4
+  MIR: 2
+  Flow cover: 148
+  Inf proof: 5
+  RLT: 1
+  Relax-and-lift: 1
+
+Explored 499 nodes (57217 simplex iterations) in 4.99 seconds (4.77 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 4: 1755.74 1755.74 2011.41 3506.95 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 1.755739140339e+03, best bound 1.755739140339e+03, gap 0.0000%
+
+User-callback calls 630, time in user-callback 0.01 sec
+
+# == Fig2b rho=0.75, penetration 0.45, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [560.6, 560.6] MW, forecast [505.9, 394.1] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:05 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:05 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x98ef2ef9
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [4e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1899 rows and 1938 columns
+Presolve time: 0.25s
+Presolved: 14525 rows, 14646 columns, 58818 nonzeros
+Variable types: 14546 continuous, 100 integer (100 binary)
+
+Root relaxation: objective 9.755254e+02, 4801 iterations, 0.17 seconds (0.17 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  975.52539    0    7          -  975.52539      -     -    0s
+     0     0 1016.81243    0    3          - 1016.81243      -     -    0s
+     0     0 1016.81243    0    3          - 1016.81243      -     -    0s
+     0     0 1016.81243    0    5          - 1016.81243      -     -    1s
+     0     0 1016.81243    0    5          - 1016.81243      -     -    1s
+     0     0 1016.81243    0    7          - 1016.81243      -     -    1s
+     0     0 1016.81327    0    6          - 1016.81327      -     -    1s
+     0     0 1016.81327    0    7          - 1016.81327      -     -    1s
+     0     0 1016.94494    0    7          - 1016.94494      -     -    1s
+     0     2 1016.94494    0    7          - 1016.94494      -     -    3s
+   249    52 1521.11619    8    8          - 1212.14567      -   191    5s
+*  347    56              14    1666.7123071 1244.79677  25.3%   173    5s
+
+Cutting planes:
+  Learned: 4
+  Gomory: 1
+  Implied bound: 7
+  MIR: 1
+  Flow cover: 151
+  Inf proof: 7
+  RLT: 1
+  Relax-and-lift: 5
+
+Explored 461 nodes (72197 simplex iterations) in 5.85 seconds (5.80 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 1666.71 1666.71 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 1.666712307081e+03, best bound 1.666712307081e+03, gap 0.0000%
+
+User-callback calls 759, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.1, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [124.6, 124.6] MW, forecast [112.4, 87.6] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:12 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:12 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x12b51053
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [1e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1914 rows and 1960 columns
+Presolve time: 0.31s
+Presolved: 14510 rows, 14624 columns, 58749 nonzeros
+Variable types: 14534 continuous, 90 integer (90 binary)
+Warning: Markowitz tolerance tightened to 0.03125
+
+Root relaxation: objective 7.402497e+03, 6643 iterations, 0.42 seconds (0.34 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 7402.49715    0    7          - 7402.49715      -     -    0s
+     0     0 7402.49715    0    5          - 7402.49715      -     -    1s
+     0     0 7402.49715    0    6          - 7402.49715      -     -    1s
+     0     0 7402.49715    0    6          - 7402.49715      -     -    1s
+     0     2 7402.49715    0    6          - 7402.49715      -     -    3s
+*   24    18               6    7402.5453256 7402.54533  0.00%   151    3s
+
+Cutting planes:
+  MIR: 1
+  Flow cover: 1
+
+Explored 33 nodes (11534 simplex iterations) in 3.85 seconds (3.13 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 7402.55 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 7.402545325620e+03, best bound 7.402545325620e+03, gap 0.0000%
+
+User-callback calls 684, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.125, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [155.7, 155.7] MW, forecast [140.5, 109.5] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:16 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:16 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xcac3b930
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [1e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1908 rows and 1953 columns
+Presolve time: 0.17s
+Presolved: 14516 rows, 14631 columns, 58771 nonzeros
+Variable types: 14538 continuous, 93 integer (93 binary)
+
+Root relaxation: objective 6.825544e+03, 6226 iterations, 0.36 seconds (0.37 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 6825.54350    0    7          - 6825.54350      -     -    0s
+     0     0 6825.54350    0    5          - 6825.54350      -     -    0s
+     0     0 6825.54350    0    5          - 6825.54350      -     -    1s
+     0     0 6825.54350    0    3          - 6825.54350      -     -    1s
+     0     0 6825.54350    0    3          - 6825.54350      -     -    1s
+     0     0 6825.54350    0    2          - 6825.54350      -     -    1s
+     0     0 6825.54350    0    2          - 6825.54350      -     -    1s
+     0     2 6825.54350    0    2          - 6825.54350      -     -    2s
+H  192    62                    6826.1003077 6825.85099  0.00%   189    4s
+
+Cutting planes:
+  Learned: 1
+  Cover: 1
+  Implied bound: 11
+  Clique: 6
+  Flow cover: 5
+  Inf proof: 1
+  Relax-and-lift: 1
+
+Explored 236 nodes (43461 simplex iterations) in 4.28 seconds (4.38 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 6826.1 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 6.826100307661e+03, best bound 6.826100307661e+03, gap 0.0000%
+
+User-callback calls 639, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.15, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [186.9, 186.9] MW, forecast [168.6, 131.4] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:21 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:21 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xc096d1b8
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [1e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1907 rows and 1951 columns
+Presolve time: 0.16s
+Presolved: 14517 rows, 14633 columns, 58776 nonzeros
+Variable types: 14539 continuous, 94 integer (94 binary)
+
+Root relaxation: objective 6.260313e+03, 6672 iterations, 0.42 seconds (0.39 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 6260.31321    0    8          - 6260.31321      -     -    0s
+     0     0 6260.31427    0   10          - 6260.31427      -     -    0s
+     0     0 6260.31517    0   10          - 6260.31517      -     -    1s
+     0     0 6260.31517    0   11          - 6260.31517      -     -    1s
+     0     0 6260.31517    0    9          - 6260.31517      -     -    1s
+     0     0 6260.31970    0    7          - 6260.31970      -     -    1s
+     0     0 6260.32090    0    8          - 6260.32090      -     -    1s
+H    0     0                    6270.2808103 6260.32090  0.16%     -    1s
+     0     0 6260.32090    0    7 6270.28081 6260.32090  0.16%     -    2s
+     0     0 6260.32090    0    7 6270.28081 6260.32090  0.16%     -    2s
+     0     0 6260.32090    0    6 6270.28081 6260.32090  0.16%     -    2s
+     0     0 6260.37646    0    6 6270.28081 6260.37646  0.16%     -    2s
+     0     0 6260.37749    0    6 6270.28081 6260.37749  0.16%     -    2s
+     0     0 6260.37749    0    6 6270.28081 6260.37749  0.16%     -    3s
+     0     0 6260.37749    0    7 6270.28081 6260.37749  0.16%     -    3s
+     0     0 6261.21216    0    7 6270.28081 6261.21216  0.14%     -    3s
+     0     0 6261.21216    0    7 6270.28081 6261.21216  0.14%     -    3s
+     0     0 6262.65806    0    9 6270.28081 6262.65806  0.12%     -    3s
+     0     0 6262.80630    0   10 6270.28081 6262.80630  0.12%     -    3s
+     0     0 6262.80630    0   10 6270.28081 6262.80630  0.12%     -    3s
+     0     0 6262.80630    0   10 6270.28081 6262.80630  0.12%     -    3s
+H    0     0                    6268.5421397 6263.96429  0.07%     -    3s
+     0     0 6263.96429    0    7 6268.54214 6263.96429  0.07%     -    3s
+     0     0 6263.96429    0    7 6268.54214 6263.96429  0.07%     -    3s
+     0     0 6264.63351    0    7 6268.54214 6264.63351  0.06%     -    3s
+     0     0 6264.63351    0    8 6268.54214 6264.63351  0.06%     -    3s
+     0     0 6264.63351    0    8 6268.54214 6264.63351  0.06%     -    3s
+     0     2 6264.63351    0    8 6268.54214 6264.63351  0.06%     -    3s
+
+Cutting planes:
+  Learned: 2
+  Gomory: 1
+  Cover: 1
+  Implied bound: 72
+  Clique: 1
+  MIR: 28
+  Flow cover: 16
+  Relax-and-lift: 2
+
+Explored 19 nodes (12928 simplex iterations) in 4.00 seconds (2.89 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 6268.54 6270.28 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 6.268542139700e+03, best bound 6.268542139700e+03, gap 0.0000%
+
+User-callback calls 961, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.175, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [218.0, 218.0] MW, forecast [196.7, 153.3] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:25 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:25 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x805d1cd6
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [2e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1907 rows and 1951 columns
+Presolve time: 0.21s
+Presolved: 14517 rows, 14633 columns, 58775 nonzeros
+Variable types: 14539 continuous, 94 integer (94 binary)
+
+Root relaxation: objective 5.710339e+03, 6330 iterations, 0.39 seconds (0.40 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 5710.33934    0    9          - 5710.33934      -     -    0s
+     0     0 5710.41492    0    7          - 5710.41492      -     -    1s
+     0     0 5710.41492    0    8          - 5710.41492      -     -    1s
+     0     0 5710.41492    0    7          - 5710.41492      -     -    1s
+     0     0 5710.41492    0    7          - 5710.41492      -     -    1s
+     0     2 5710.41492    0    7          - 5710.41492      -     -    3s
+H  172    49                    5732.6734566 5712.89509  0.35%   168    4s
+*  221    31              17    5726.7225121 5716.73335  0.17%   144    4s
+*  226     8              12    5725.1645556 5716.73891  0.15%   144    4s
+
+Cutting planes:
+  Learned: 2
+  Implied bound: 31
+  MIR: 2
+  Flow cover: 34
+  Inf proof: 3
+  RLT: 4
+
+Explored 254 nodes (39280 simplex iterations) in 4.78 seconds (4.46 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 3: 5725.16 5726.72 5732.67 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 5.725164555632e+03, best bound 5.725164555632e+03, gap 0.0000%
+
+User-callback calls 654, time in user-callback 0.01 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.2, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [249.1, 249.1] MW, forecast [224.8, 175.2] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:31 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:31 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x97b099e3
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [2e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1907 rows and 1951 columns
+Presolve time: 0.16s
+Presolved: 14517 rows, 14633 columns, 58776 nonzeros
+Variable types: 14539 continuous, 94 integer (94 binary)
+
+Root relaxation: objective 5.172375e+03, 6456 iterations, 0.45 seconds (0.54 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 5172.37550    0    8          - 5172.37550      -     -    0s
+     0     0 5172.43658    0    5          - 5172.43658      -     -    1s
+     0     0 5172.43658    0    2          - 5172.43658      -     -    1s
+     0     0 5172.43658    0    2          - 5172.43658      -     -    1s
+     0     2 5172.43658    0    2          - 5172.43658      -     -    2s
+*  234    77              18    5264.6721762 5174.85665  1.71%   200    4s
+*  273    69              18    5190.1072637 5181.47964  0.17%   190    4s
+
+Cutting planes:
+  Learned: 1
+  Cover: 1
+  Implied bound: 29
+  Flow cover: 56
+  Inf proof: 3
+  RLT: 1
+  Relax-and-lift: 19
+
+Explored 393 nodes (60911 simplex iterations) in 4.47 seconds (5.18 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 3: 5190.11 5190.11 5264.67 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 5.190107263656e+03, best bound 5.190107263656e+03, gap 0.0000%
+
+User-callback calls 508, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.225, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [280.3, 280.3] MW, forecast [252.9, 197.1] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:36 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:36 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x5c938f80
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [2e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1902 rows and 1943 columns
+Presolve time: 0.16s
+Presolved: 14522 rows, 14641 columns, 58800 nonzeros
+Variable types: 14544 continuous, 97 integer (97 binary)
+
+Root relaxation: objective 4.650289e+03, 6251 iterations, 0.46 seconds (0.42 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 4650.28857    0    4          - 4650.28857      -     -    0s
+     0     0 4650.28857    0    4          - 4650.28857      -     -    0s
+     0     0 4650.28857    0    7          - 4650.28857      -     -    1s
+     0     0 4650.28857    0    5          - 4650.28857      -     -    1s
+     0     0 4650.28857    0    5          - 4650.28857      -     -    1s
+     0     0 4650.28857    0    3          - 4650.28857      -     -    1s
+     0     2 4650.28857    0    3          - 4650.28857      -     -    3s
+H   71    40                    4675.6216091 4656.57081  0.41%   194    3s
+*  140    16              19    4673.7415245 4660.57954  0.28%   127    4s
+
+Cutting planes:
+  Learned: 1
+  Implied bound: 41
+  Flow cover: 114
+  Inf proof: 1
+
+Explored 169 nodes (25243 simplex iterations) in 4.37 seconds (4.19 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 3: 4673.74 4673.74 4675.62 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 4.673741524550e+03, best bound 4.673741524550e+03, gap 0.0000%
+
+User-callback calls 645, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.25, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [311.4, 311.4] MW, forecast [281.1, 218.9] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:40 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:40 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x19590b23
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [2e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1902 rows and 1943 columns
+Presolve time: 0.18s
+Presolved: 14522 rows, 14641 columns, 58797 nonzeros
+Variable types: 14544 continuous, 97 integer (97 binary)
+
+Root relaxation: objective 4.139946e+03, 5807 iterations, 0.40 seconds (0.35 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 4139.94642    0    4          - 4139.94642      -     -    0s
+     0     0 4139.94642    0    6          - 4139.94642      -     -    1s
+     0     0 4139.94642    0    5          - 4139.94642      -     -    1s
+     0     0 4139.94642    0    6          - 4139.94642      -     -    1s
+     0     0 4139.94642    0    6          - 4139.94642      -     -    1s
+     0     0 4139.94642    0    5          - 4139.94642      -     -    1s
+     0     0 4139.94642    0    2          - 4139.94642      -     -    1s
+     0     0 4139.94642    0    2          - 4139.94642      -     -    1s
+     0     2 4139.94642    0    2          - 4139.94642      -     -    3s
+H  205    58                    4367.9496584 4156.84790  4.83%   228    4s
+   221    48     cutoff   14      4367.94966 4156.84790  4.83%   215    5s
+*  381    12              11    4209.7572242 4186.20708  0.56%   176    5s
+
+Cutting planes:
+  Learned: 4
+  Gomory: 3
+  Implied bound: 99
+  MIR: 1
+  Flow cover: 69
+  Inf proof: 6
+  Relax-and-lift: 64
+
+Explored 415 nodes (75106 simplex iterations) in 6.00 seconds (6.84 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 3: 4209.76 4209.76 4367.95 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 4.209757224219e+03, best bound 4.209757224219e+03, gap 0.0000%
+
+User-callback calls 765, time in user-callback 0.01 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.275, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [342.6, 342.6] MW, forecast [309.2, 240.8] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:47 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:47 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xeddd4bd5
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [3e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1901 rows and 1941 columns
+Presolve time: 0.15s
+Presolved: 14523 rows, 14643 columns, 58802 nonzeros
+Variable types: 14545 continuous, 98 integer (98 binary)
+
+Root relaxation: objective 3.637722e+03, 5810 iterations, 0.36 seconds (0.37 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 3637.72208    0    9          - 3637.72208      -     -    0s
+     0     0 3637.78190    0    4          - 3637.78190      -     -    0s
+     0     0 3637.78190    0    4          - 3637.78190      -     -    1s
+     0     0 3637.78190    0    7          - 3637.78190      -     -    1s
+     0     0 3637.78190    0    8          - 3637.78190      -     -    1s
+     0     0 3637.78190    0    8          - 3637.78190      -     -    1s
+     0     0 3637.78190    0    8          - 3637.78190      -     -    1s
+     0     0 3637.78198    0    6          - 3637.78198      -     -    1s
+     0     0 3637.78198    0    6          - 3637.78198      -     -    1s
+     0     0 3637.78198    0    6          - 3637.78198      -     -    1s
+     0     0 3637.78198    0    6          - 3637.78198      -     -    2s
+     0     2 3637.78198    0    6          - 3637.78198      -     -    3s
+   244    81 3738.23665   10    8          - 3654.24990      -   150    5s
+*  497    59              16    4186.8073506 3704.54921  11.5%   148    5s
+*  558    24              17    3886.6843081 3706.91431  4.63%   145    6s
+
+Cutting planes:
+  Learned: 8
+  Gomory: 2
+  Cover: 1
+  Implied bound: 147
+  Clique: 19
+  MIR: 2
+  Flow cover: 73
+  Inf proof: 8
+  RLT: 2
+  Relax-and-lift: 3
+
+Explored 631 nodes (90347 simplex iterations) in 6.33 seconds (6.60 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 3: 3886.68 3886.68 4186.81 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 3.886684308082e+03, best bound 3.886684308082e+03, gap 0.0000%
+
+User-callback calls 723, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.3, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [373.7, 373.7] MW, forecast [337.3, 262.7] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:54 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:28:54 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x8dbfec1a
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [3e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1899 rows and 1937 columns
+Presolve time: 0.15s
+Presolved: 14525 rows, 14647 columns, 58817 nonzeros
+Variable types: 14547 continuous, 100 integer (100 binary)
+
+Root relaxation: objective 3.146763e+03, 6782 iterations, 0.67 seconds (0.67 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 3146.76306    0   12          - 3146.76306      -     -    0s
+     0     0 3147.95592    0    8          - 3147.95592      -     -    1s
+     0     0 3147.96188    0    7          - 3147.96188      -     -    1s
+     0     0 3148.02745    0    7          - 3148.02745      -     -    1s
+     0     0 3148.97201    0    7          - 3148.97201      -     -    1s
+     0     0 3148.97201    0    7          - 3148.97201      -     -    2s
+     0     2 3148.97201    0    7          - 3148.97201      -     -    3s
+   251    83 3188.98092   12    4          - 3163.53024      -   196    5s
+*  416    97              17    3835.1333387 3166.52537  17.4%   181    5s
+*  505    55              18    3629.3614345 3176.99431  12.5%   172    6s
+
+Cutting planes:
+  Learned: 2
+  Gomory: 1
+  Cover: 3
+  Implied bound: 86
+  MIR: 3
+  Flow cover: 3
+  Inf proof: 6
+  RLT: 3
+
+Explored 617 nodes (101731 simplex iterations) in 6.30 seconds (6.66 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 3: 3629.36 3629.36 3835.13 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 3.629361434531e+03, best bound 3.629361434531e+03, gap 0.0000%
+
+User-callback calls 662, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.325, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [404.9, 404.9] MW, forecast [365.4, 284.6] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:29:00 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:29:00 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x4449758d
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [3e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1897 rows and 1935 columns
+Presolve time: 0.22s
+Presolved: 14527 rows, 14649 columns, 58822 nonzeros
+Variable types: 14548 continuous, 101 integer (101 binary)
+
+Root relaxation: objective 2.673451e+03, 5639 iterations, 0.41 seconds (0.41 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2673.45113    0    8          - 2673.45113      -     -    0s
+     0     0 2674.37444    0   12          - 2674.37444      -     -    1s
+     0     0 2674.39897    0    9          - 2674.39897      -     -    1s
+     0     0 2674.39897    0   10          - 2674.39897      -     -    1s
+     0     0 2674.39897    0   10          - 2674.39897      -     -    1s
+     0     0 2674.77821    0   10          - 2674.77821      -     -    1s
+     0     0 2674.77821    0    8          - 2674.77821      -     -    2s
+     0     0 2674.77821    0   10          - 2674.77821      -     -    2s
+     0     0 2674.77821    0   10          - 2674.77821      -     -    2s
+     0     2 2674.77821    0   10          - 2674.77821      -     -    3s
+    77    34 2703.34226   11    5          - 2685.64019      -   282    5s
+*  311    45              17    3234.5793438 2741.95633  15.2%   189    5s
+
+Cutting planes:
+  Learned: 4
+  Gomory: 1
+  Implied bound: 89
+  Flow cover: 118
+  Inf proof: 10
+  RLT: 2
+  Relax-and-lift: 1
+
+Explored 391 nodes (68889 simplex iterations) in 6.23 seconds (5.43 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 3234.58 3234.58 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 3.234579343801e+03, best bound 3.234579343801e+03, gap 0.0000%
+
+User-callback calls 742, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.35, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [436.0, 436.0] MW, forecast [393.5, 306.5] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:29:07 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:29:07 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x9ec4c08b
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [3e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1895 rows and 1931 columns
+Presolve time: 0.21s
+Presolved: 14529 rows, 14653 columns, 58832 nonzeros
+Variable types: 14550 continuous, 103 integer (103 binary)
+
+Root relaxation: objective 2.216176e+03, 5498 iterations, 0.32 seconds (0.26 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2216.17626    0    5          - 2216.17626      -     -    0s
+     0     0 2216.65630    0    6          - 2216.65630      -     -    0s
+     0     0 2216.65630    0    9          - 2216.65630      -     -    1s
+     0     0 2216.65630    0    9          - 2216.65630      -     -    1s
+     0     0 2216.65630    0    7          - 2216.65630      -     -    1s
+     0     0 2216.65630    0    7          - 2216.65630      -     -    1s
+     0     0 2216.65630    0    6          - 2216.65630      -     -    1s
+     0     0 2216.65630    0    6          - 2216.65630      -     -    1s
+     0     2 2216.65630    0    6          - 2216.65630      -     -    3s
+   302   143 5644.36341   11    2          - 2249.81739      -   200    5s
+*  729   183              22    2902.7250718 2319.20900  20.1%   158    6s
+
+Cutting planes:
+  Learned: 7
+  Gomory: 2
+  Cover: 9
+  Implied bound: 179
+  Clique: 2
+  Flow cover: 73
+  Inf proof: 10
+  RLT: 1
+  Relax-and-lift: 2
+
+Explored 1087 nodes (139711 simplex iterations) in 7.60 seconds (7.73 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 2902.73 2902.73 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 2.902725071799e+03, best bound 2.902725071799e+03, gap 0.0000%
+
+User-callback calls 786, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.375, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [467.1, 467.1] MW, forecast [421.6, 328.4] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:29:15 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:29:16 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x6b1fee34
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [4e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1896 rows and 1933 columns
+Presolve time: 0.28s
+Presolved: 14528 rows, 14651 columns, 58827 nonzeros
+Variable types: 14549 continuous, 102 integer (102 binary)
+
+Root relaxation: objective 1.767865e+03, 6094 iterations, 0.36 seconds (0.32 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1767.86478    0    7          - 1767.86478      -     -    0s
+     0     0 1796.00000    0    8          - 1796.00000      -     -    1s
+     0     0 1813.05438    0    8          - 1813.05438      -     -    1s
+     0     0 1813.05438    0    8          - 1813.05438      -     -    1s
+     0     0 1813.05438    0    8          - 1813.05438      -     -    2s
+     0     2 1813.05438    0    8          - 1813.05438      -     -    3s
+   271   114 infeasible   15               - 1841.56328      -   134    5s
+*  569   134              15    2600.0280194 1920.25060  26.1%   139    6s
+
+Cutting planes:
+  Learned: 1
+  Gomory: 3
+  Cover: 3
+  Implied bound: 40
+  Flow cover: 69
+  Inf proof: 17
+  RLT: 2
+  Relax-and-lift: 67
+
+Explored 867 nodes (106246 simplex iterations) in 6.95 seconds (7.00 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 2600.03 2600.03 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 2.600028019445e+03, best bound 2.600028019445e+03, gap 0.0000%
+
+User-callback calls 742, time in user-callback 0.00 sec
+
+# == Fig3 rho=0.75 congested, penetration 0.4, bigM + IntegralityFocus
+
+# ImpD MILP (bigM): 39 blocks, 100 scenarios, wind capacity [498.3, 498.3] MW, forecast [449.7, 350.3] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:29:23 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntegralityFocus to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:29:23 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_bigm_intfocus_sweep.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+IntegralityFocus  1
+LogToConsole  0
+
+Optimize a model with 16424 rows, 16584 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x525f0938
+Model has 9641 linear objective coefficients
+Variable types: 16434 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 3e+01]
+  Bounds range     [4e+00, 5e+03]
+  RHS range        [1e-04, 2e+04]
+
+Presolve removed 1894 rows and 1929 columns
+Presolve time: 0.24s
+Presolved: 14530 rows, 14655 columns, 58837 nonzeros
+Variable types: 14551 continuous, 104 integer (104 binary)
+
+Root relaxation: objective 1.387071e+03, 5081 iterations, 0.25 seconds (0.18 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1387.07103    0    5          - 1387.07103      -     -    0s
+     0     0 1387.07103    0    7          - 1387.07103      -     -    0s
+     0     0 1430.24030    0    5          - 1430.24030      -     -    0s
+     0     0 1430.24030    0    8          - 1430.24030      -     -    1s
+     0     0 1430.24030    0    8          - 1430.24030      -     -    1s
+     0     0 1430.24336    0    8          - 1430.24336      -     -    1s
+     0     2 1430.24336    0    8          - 1430.24336      -     -    3s
+   383   153 5619.40815   19   11          - 1552.81228      -   164    5s
+*  527   158              27    8118.0352414 1563.96596  80.7%   156    5s
+*  739   153              26    2353.0324903 1651.98201  29.8%   154    6s
+
+Cutting planes:
+  Learned: 2
+  Gomory: 1
+  Cover: 1
+  Implied bound: 80
+  MIR: 2
+  Flow cover: 74
+  Inf proof: 30
+  RLT: 1
+  Relax-and-lift: 1
+
+Explored 942 nodes (130442 simplex iterations) in 6.65 seconds (6.27 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 3: 2353.03 2353.03 8118.04 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 2.353032490251e+03, best bound 2.353032490251e+03, gap 0.0000%
+
+User-callback calls 671, time in user-callback 0.00 sec

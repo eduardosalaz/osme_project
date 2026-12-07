@@ -9,7 +9,7 @@ using Printf
 const ROOT = dirname(@__DIR__)                      # the code/ folder
 const DATA_DIR = joinpath(ROOT, "data")             # 24-bus data and base scenario files
 const SCEN_DIR = joinpath(DATA_DIR, "scenarios")    # scenario files per seed
-const RESULTS_DIR = joinpath(ROOT, "results")       # CSV outputs and logs (not tracked)
+const RESULTS_DIR = joinpath(ROOT, "results")       # CSV outputs, script logs and Gurobi logs
 const FIG_DIR = joinpath(ROOT, "figures")           # figures (not tracked)
 
 results_path(name::AbstractString) = (mkpath(RESULTS_DIR); joinpath(RESULTS_DIR, name))

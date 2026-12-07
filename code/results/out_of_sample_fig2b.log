@@ -1,0 +1,42 @@
+Set parameter Username
+Set parameter LicenseID to value 2766417
+Academic license - for non-commercial use only - expires 2027-01-15
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_out_of_sample_fig2b.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_out_of_sample_fig2b.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_out_of_sample_fig2b.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_out_of_sample_fig2b.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_out_of_sample_fig2b.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_out_of_sample_fig2b.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_out_of_sample_fig2b.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_out_of_sample_fig2b.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_out_of_sample_fig2b.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_out_of_sample_fig2b.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_out_of_sample_fig2b.txt"
+Set parameter Method to value 1
+  Activating project at `C:\Users\eduardosalaz\MESIO\OSME\project\code`
+
+== Fig2b rho=0.75: decisions on the 100 scenarios, cost on 5000 fresh samples (mean ± standard error)
+    pen | StochD  in / out       | ImpD  in / out         | VB  in / out           | ConvD  in / out        | VB - ImpD out      | best q out of sample
+  0.200 |  5094.0 /  5111.8 ± 14.7 |  5094.0 /  5111.8 ± 14.7 |  5097.4 /  5115.1 ± 15.4 |  5100.1 /  5118.3 ± 15.6 |     3.4 ± 0.7    | q  357.1 cost  5111.8 (ImpD q  357.1)  (88 s)
+  0.225 |  4593.6 /  4612.9 ± 16.8 |  4593.8 /  4613.0 ± 16.8 |  4593.8 /  4613.1 ± 16.7 |  4606.3 /  4626.1 ± 18.1 |     0.1 ± 0.1    | q  394.3 cost  4613.1 (ImpD q  397.8)  (95 s)
+  0.250 |  4102.0 /  4123.1 ± 19.2 |  4104.5 /  4125.4 ± 19.3 |  4104.9 /  4125.9 ± 19.4 |  4120.7 /  4142.5 ± 20.7 |     0.6 ± 0.1    | q  451.8 cost  4125.4 (ImpD q  451.8)  (79 s)
+  0.275 |  3619.3 /  3642.4 ± 21.1 |  3624.3 /  3647.1 ± 22.1 |  3624.3 /  3647.1 ± 22.1 |  3640.7 /  3664.9 ± 23.3 |     0.0 ± 0.0    | q  513.0 cost  3647.1 (ImpD q  513.0)  (90 s)
+  0.300 |  3140.6 /  3165.8 ± 23.5 |  3150.7 /  3175.4 ± 24.9 |  3150.7 /  3175.4 ± 24.9 |  3165.1 /  3197.4 ± 26.7 |    -0.0 ± 0.0    | q  564.8 cost  3175.4 (ImpD q  569.8)  (90 s)
+  0.325 |  2666.5 /  2693.4 ± 26.0 |  2689.7 /  2724.5 ± 28.6 |  2689.7 /  2724.5 ± 28.6 |  2902.0 /  2878.8 ± 49.9 |    -0.0 ± 0.0    | q  604.7 cost  2723.2 (ImpD q  609.7)  (128 s)
+  0.350 |  2201.2 /  2233.4 ± 29.2 |  2334.8 /  2363.0 ± 29.1 |  2334.8 /  2363.0 ± 29.1 |  2979.9 /  2859.1 ± 100.0 |     0.0 ± 0.0    | q  631.1 cost  2350.5 (ImpD q  616.1)  (120 s)
+  0.375 |  1762.8 /  1803.4 ± 32.6 |  2057.9 /  2066.2 ± 38.1 |  2079.9 /  2091.4 ± 41.6 |  3374.1 /  3153.6 ± 167.3 |    25.2 ± 4.9    | q  643.0 cost  2066.2 (ImpD q  643.0)  (69 s)
+  0.400 |  1383.9 /  1421.2 ± 33.0 |  1877.2 /  1880.0 ± 35.1 |  1923.1 /  1928.9 ± 42.3 |  4131.5 /  3855.9 ± 245.0 |    48.9 ± 10.0   | q  643.0 cost  1880.0 (ImpD q  643.0)  (94 s)
+  0.425 |  1134.4 /  1170.4 ± 32.5 |  1757.5 /  1756.4 ± 32.4 |  1826.7 /  1824.7 ± 43.0 |  5182.1 /  4809.4 ± 331.4 |    68.3 ± 14.5   | q  643.0 cost  1756.4 (ImpD q  643.0)  (140 s)
+  0.450 |   977.4 /  1008.6 ± 31.7 |  1668.5 /  1668.0 ± 30.0 |  1759.4 /  1751.9 ± 43.7 |  6392.3 /  6024.2 ± 424.3 |    84.0 ± 18.4   | q  643.0 cost  1668.0 (ImpD q  643.0)  (127 s)
+
+Wrote out_of_sample_<case>.csv

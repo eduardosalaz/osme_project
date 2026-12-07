@@ -1,0 +1,65 @@
+Set parameter Username
+Set parameter LicenseID to value 2766417
+Academic license - for non-commercial use only - expires 2027-01-15
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7_seeds.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7_seeds.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7_seeds.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7_seeds.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7_seeds.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7_seeds.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7_seeds.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7_seeds.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7_seeds.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7_seeds.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+  Activating project at `C:\Users\eduardosalaz\MESIO\OSME\project\code`
+seed 2014 ConvD  cost   2317.0
+seed 2014 StochD cost   1588.9
+seed 2014 ImpD   cost   1847.2  cap  473.8  169.2
+seed    1 ConvD  cost   2161.2
+seed    1 StochD cost   1597.8
+seed    1 ImpD   cost   1862.2  cap  475.4  167.6
+seed    2 ConvD  cost   2207.6
+seed    2 StochD cost   1608.1
+seed    2 ImpD   cost   1883.2  cap  476.8  166.2
+seed    3 ConvD  cost   2251.1
+seed    3 StochD cost   1608.9
+seed    3 ImpD   cost   1869.4  cap  476.2  166.8
+seed    4 ConvD  cost   2180.5
+seed    4 StochD cost   1592.6
+seed    4 ImpD   cost   1852.6  cap  475.0  168.0
+
+Expected profit over seeds [2014, 1, 2, 3, 4]: base [min, max]
+  ConvD  unit  1    455.1  [  372.8,   513.0]
+  ConvD  unit  6    442.2  [  388.3,   493.8]
+  ConvD  unit 11    801.5  [  686.6,   897.2]
+  ConvD  unit 12    465.2  [  383.3,   523.4]
+  StochD unit  1     44.6  [   43.3,    90.9]
+  StochD unit  6     46.3  [   46.3,    82.2]
+  StochD unit 11     94.6  [   94.6,   165.4]
+  StochD unit 12     62.3  [   62.3,   109.3]
+  ImpD   unit  1     18.5  [   18.1,    21.5]
+  ImpD   unit  6    178.7  [  178.7,   186.3]
+  ImpD   unit 11    355.9  [  355.9,   371.2]
+  ImpD   unit 12    234.8  [  234.8,   245.0]
+
+StochD loss probability over seeds, units [1, 6, 11, 12]: [min, max]
+  unit  1  [0.26, 0.81]
+  unit  6  [0.35, 0.74]
+  unit 11  [0.30, 0.74]
+  unit 12  [0.22, 0.75]
+wrote results/table7_seeds.csv

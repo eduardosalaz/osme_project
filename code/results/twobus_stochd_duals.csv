@@ -1,0 +1,4 @@
+prices,lambdaD,lambdaB_high,lambdaB_low,expected_lambdaB,lagrangian_value,optimum,valid_dual,g1_expected,g1_high,g1_low
+paper Table 4,30.0,25.666666666666668,36.5,30.0,3184.0,3184.0,true,23.999999999999954,173.33333333333326,-200.0
+ours (Gurobi),30.0,23.333333333333336,40.0,30.0,3184.0,3184.0,true,79.99999999999991,266.6666666666665,-200.0
+high at 30, low at 30,30.0,30.0,30.0,30.0,3080.0,3184.0,false,-80.0,0.0,-200.0

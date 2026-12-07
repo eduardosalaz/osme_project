@@ -66,8 +66,15 @@ and `src/impd.jl`.
    count; none of the lines the paper modifies (1-5, 5-10, 7-8 raised to 350 MW;
    3-24, 9-11, 10-12 halved for Fig. 3) is a double circuit.
 7. **Ratings.** Grigg gives continuous, LTE and STE ratings. The continuous ones
-   (175, 400, 500 MW) are used. Branch 3-24 is a transformer in Grigg and is treated
-   as a line.
+   (175, 400, 500 MW) are used.
+7b. **Transformers.** Branches 3-24, 9-11, 9-12, 10-11 and 10-12 are the transformers
+   between the 138 kV and 230 kV levels in Grigg (Table 12); the paper calls all 34
+   branches lines. They are loaded as lines with Grigg's reactance and rating. In a DC
+   power flow a transformer with a nominal tap is a series reactance plus a rating,
+   exactly like a line: the voltage ratio acts on voltage magnitudes, which the DC model
+   does not represent. The only transformer feature a DC model would see is a phase
+   shift, and the RTS has no phase-shifting transformers. The distinction therefore
+   exists only in the one-line diagram (`scripts/plot_network.jl`), not in the model.
 8. **DC power flow.** Resistance ignored; susceptance = 100 / x on the 100 MVA base;
    bus 13 is the angle reference (arbitrary, no effect on results).
 9. **Loads.** Grigg Table 5 shares x 2000 MW (stated). Single hour, no load shedding
@@ -106,18 +113,73 @@ and `src/impd.jl`.
     -1e-3 x (1 + unit/10) (priority over wind, as the paper asks), wind farms at 1e-4
     and 2e-4, every thermal block at price + unit x 1e-4. Balancing prices and all
     reported costs use the true, unperturbed prices, so the offsets only decide which
-    tied dispatch is chosen. `scripts/run_rts24_notiebreak.jl` and
-    `scripts/run_pessimistic.jl` measure what this choice is worth.
+    tied dispatch is chosen. The upper level of the ImpD MILP is also priced with the
+    offsets, so its objective is 1 to 2 $ below the true-price cost of the same
+    dispatch; ImpD's reported cost is that of the re-clear at true prices.
+    `scripts/run_rts24_notiebreak.jl` and `scripts/run_pessimistic.jl` measure what
+    this choice is worth.
 
 ## 5. Formulation and solver
 
 16. **Complementarity as SOS1.** The paper uses the Fortuny-Amat big-M form. On the
     24-bus case that form, and Gurobi's indicator form, let complementarity leak by
-    about M x IntFeasTol and returned wrong caps. SOS1 sets were the only exact form
-    and are the default (`scripts/compare_formulations.jl`).
+    about M x IntFeasTol and returned wrong caps. SOS1 sets and big-M with Gurobi's
+    IntegralityFocus both give the exact solution on the whole sweep, and tolerances of
+    1e-9 close the leak at the three points where it occurs; SOS1 is the default
+    (`scripts/compare_formulations.jl`, `scripts/bigm_intfocus_sweep.jl`,
+    `scripts/tight_tolerances.jl`).
 17. **Re-clearing after the MILP.** ImpD re-clears the market at the chosen cap and
     evaluates it, so the reported cost never depends on MILP tolerances.
 18. **Solver and duals.** Gurobi instead of the paper's CPLEX 12.3. Balancing prices
     are the LP duals Gurobi returns; they are not unique when a unit sits at a limit,
     so profits and the price-consistency gap depend on this while costs do not
     (`scripts/price_bounds.jl` gives the full range).
+
+## 6. The RTS-GMLC case (not in the paper)
+
+The paper has no 73-bus case, so every choice here is ours. The rule was to model
+RTS-GMLC the way the 24-bus case is modelled, so that the two can be compared.
+`scripts/build_rts_gmlc.jl` and `src/gmlc.jl`.
+
+19. **Units kept.** Steam, combined cycle, combustion turbines, nuclear and hydro (93
+    units). Solar PV, rooftop PV, CSP, storage and synchronous condensers are dropped:
+    the case is one hour with wind as the only uncertain source, as in the paper.
+    Consequence: a peak-demand hour is tighter here than in the full system, where
+    solar would be producing. The tight variant (item 24) should be read with that in
+    mind.
+20. **Merged units.** Units at the same bus with identical cost data become one unit
+    (46 units, 126 blocks), as the paper's Table 6 does for the RTS-79. This also
+    removes most exact ties.
+21. **Offer blocks.** Three blocks per unit, [0, pct_1], [pct_1, pct_2], [pct_2, 1] of
+    capacity, priced at the incremental heat rate of the segment times the fuel price
+    plus variable O&M. The first block extends the first incremental segment down to
+    zero output: no commitment, no no-load cost, as in items 1 and 2.
+22. **Must-take and regulation.** Nuclear and hydro are must-take at zero price with
+    priority over wind and give no regulation, as in the paper. Thermal regulation
+    limits are ramp rate x 10 minutes, at most the capacity. For the unit types the
+    paper also has, this returns the paper's Table 6 values (U155 30 MW, U350 40 MW,
+    two U76 40 MW). Balancing offers 1.05 x and 0.96 x, VOLL 1000 $/MWh, as in the paper.
+23. **Wind scenarios.** Real outcomes instead of a fitted distribution: the hours of
+    the year whose day-ahead forecast of total wind is 45 to 55% of capacity (620
+    hours), each giving one joint realisation of the four farms, reduced to 100 by fast
+    forward selection. The forecast used by ConvD is the mean of the scenarios (item
+    13). The band is a choice: `scripts/gmlc_sensitivity.jl` repeats ConvD and StochD
+    with the hours forecast at 25 to 35% and at 65 to 75%. ConvD's excess over StochD
+    at high penetration is larger for the low band (16% at demand 0.9) and smaller for
+    the high one (4%). NREL's forecast is poor by today's standards (RMS error 18% of
+    capacity over the year), so the scenarios are much wider than the paper's.
+24. **Demand level.** The bus loads of the data are the annual peak, 8550 MW. Two
+    levels are run: 0.6 of peak (5130 MW), which gives the paper's ratio of load to
+    conventional capacity and is reached or exceeded in 19% of the hours of RTS-GMLC's
+    load series; and 0.9 (7695 MW), a stress case reached in 0.4% of the hours. The
+    second was added after the first showed little difference between the designs, and
+    the report says so. `scripts/gmlc_sensitivity.jl` gives ConvD against StochD for
+    0.5 to 0.9: the jump the paper describes appears from 0.8 of peak (3% of hours).
+25. **Tie analysis.** Without offsets the must-take priority is kept
+    (`must_take_priority` in `load_gmlc`). Otherwise zero-price hydro ties with
+    zero-price wind wherever the network cannot clear all the wind, which the paper
+    rules out by construction.
+26. **Warm start of the bilevel MILP.** On this case the MILP finds no feasible point
+    unaided. It is started from the auction cleared at the best caps of a sweep and a
+    pattern search (`start_caps` in `impd_milp`), and then proves optimality at all 16
+    points with a limit of one hour.

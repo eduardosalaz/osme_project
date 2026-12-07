@@ -22,6 +22,7 @@ Seed 2014 regenerates exactly the base scenarios of data/ (same procedure as mak
 Run:  julia -t auto robustness.jl                 seeds 2014 1 2 3 4, full grids (about 30 min)
       julia -t auto robustness.jl 2014 7 8        chosen seeds
       julia -t auto robustness.jl quick           seeds 2014 and 1, coarse grids
+      (quick and chosen-seed runs add _quick or _seeds_<list> to the file names)
 Output: robustness_points.csv, robustness_breakpoints.csv, robustness_table7.csv, and a
 summary printed at the end, all in results/. Scenario files go to data/scenarios/.
 =#
@@ -33,6 +34,8 @@ using Statistics
 const QUICK = "quick" in ARGS
 const SEEDS = QUICK ? [2014, 1] :
               (isempty(filter(arg -> arg != "quick", ARGS)) ? [2014, 1, 2, 3, 4] : parse.(Int, ARGS))
+# quick runs and runs on chosen seeds write to their own files, never over the full ones
+const SUFFIX = QUICK ? "_quick" : (SEEDS == [2014, 1, 2, 3, 4] ? "" : "_seeds_" * join(SEEDS, "_"))
 const LOSS_TOL = 0.01       # $: profits below -LOSS_TOL count as a loss
 const BREAK_REL = 0.05      # breaking point: first penetration where ConvD exceeds StochD by 5%
 
@@ -65,7 +68,7 @@ end
 
 rows = NamedTuple[]
 failures = String[]
-out_csv = open(results_path("robustness_points.csv"), "w")
+out_csv = open(results_path("robustness_points$(SUFFIX).csv"), "w")
 println(out_csv, "seed,case,penetration,model,cost,gap_mean,gap_maxabs,flex_min_profit,flex_max_ploss,wind_exp_profit,wind_max_ploss,impd_wind_total")
 
 for seed in SEEDS
@@ -101,7 +104,7 @@ close(out_csv)
 
 # ------------------------------------------------------------------ Table 7 (StochD) per seed
 
-table7_csv = open(results_path("robustness_table7.csv"), "w")
+table7_csv = open(results_path("robustness_table7$(SUFFIX).csv"), "w")
 println(table7_csv, "seed,unit,stochd_expected,stochd_avgloss,stochd_ploss")
 table7_by_seed = Dict{Int,NamedTuple}()
 for seed in SEEDS
@@ -116,7 +119,7 @@ close(table7_csv)
 
 # ------------------------------------------------------------------ breaking points
 
-breaks_csv = open(results_path("robustness_breakpoints.csv"), "w")
+breaks_csv = open(results_path("robustness_breakpoints$(SUFFIX).csv"), "w")
 println(breaks_csv, "seed,case,breakpoint_5pct,convd_argmin")
 breaks_by_case = Dict{String,Vector{Tuple{Float64,Float64}}}()
 for seed in SEEDS, (label, _, _, _, _) in cases
@@ -181,4 +184,4 @@ if !isempty(failures)
     println("\nFAILED POINTS:")
     foreach(message -> println("  ", message), failures)
 end
-println("\nWrote robustness_points.csv, robustness_breakpoints.csv, robustness_table7.csv")
+println("\nWrote robustness_points$(SUFFIX).csv, robustness_breakpoints$(SUFFIX).csv, robustness_table7$(SUFFIX).csv")

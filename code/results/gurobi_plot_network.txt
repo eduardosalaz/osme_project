@@ -1,8 +1,8 @@
-# Gurobi log of gurobi_plot_network.txt, started 2026-10-20 14:09:27
+# Gurobi log of gurobi_plot_network.txt, started 2026-10-30 10:25:10
 
 # ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [373.7, 373.7] MW, forecast [337.3, 262.7] MW
 
-Gurobi 13.0.3 (win64) logging started Tue Oct 20 14:09:40 2026
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 10:25:16 2026
 
 Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_plot_network.txt"
 Set parameter LogToConsole to value 0
@@ -11,7 +11,7 @@ Set parameter Method to value 1
 Set parameter MIPGap to value 1e-07
 Set parameter PreSOS1BigM to value 0
 
-Gurobi 13.0.3 (win64) logging started Tue Oct 20 14:09:41 2026
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 10:25:17 2026
 
 Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_plot_network.txt"
 Set parameter OutputFlag to value 1
@@ -39,12 +39,12 @@ Coefficient statistics:
   RHS range        [1e-04, 1e+03]
 
 Presolve removed 2042 rows and 2008 columns
-Presolve time: 0.13s
+Presolve time: 0.06s
 Presolved: 14382 rows, 14726 columns, 52185 nonzeros
 Presolved model has 143 SOS constraint(s)
 Variable types: 14726 continuous, 0 integer (0 binary)
 
-Root relaxation: objective 3.146763e+03, 4825 iterations, 0.25 seconds (0.22 work units)
+Root relaxation: objective 3.146763e+03, 4825 iterations, 0.13 seconds (0.22 work units)
 
     Nodes    |    Current Node    |     Objective Bounds      |     Work
  Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
@@ -52,12 +52,11 @@ Root relaxation: objective 3.146763e+03, 4825 iterations, 0.25 seconds (0.22 wor
      0     0 3146.76295    0   13          - 3146.76295      -     -    0s
      0     0 3146.76295    0   13          - 3146.76295      -     -    0s
      0     2 3146.76295    0   13          - 3146.76295      -     -    0s
-  1038   333 3186.14659   17    8          - 3148.51595      -   111    5s
-* 2342   452              29    3760.5729496 3164.34957  15.9%   124    8s
-  2772   449 3321.84661   18    9 3760.57295 3175.00808  15.6%   114   10s
-* 4776   170              31    3629.3614345 3226.73042  11.1%  92.6   13s
+  1879   487 infeasible   24               - 3161.07624      -   123    5s
+* 2342   452              29    3760.5729496 3164.34957  15.9%   124    5s
+* 4776   170              31    3629.3614345 3226.73042  11.1%  92.6    8s
 
-Explored 5140 nodes (464435 simplex iterations) in 14.38 seconds (16.50 work units)
+Explored 5140 nodes (464435 simplex iterations) in 9.26 seconds (16.50 work units)
 Thread count was 16 (of 16 available processors)
 
 Solution count 2: 3629.36 3760.57 
@@ -65,4 +64,4 @@ Solution count 2: 3629.36 3760.57
 Optimal solution found (tolerance 1.00e-07)
 Best objective 3.629361434531e+03, best bound 3.629361434531e+03, gap 0.0000%
 
-User-callback calls 507, time in user-callback 0.00 sec
+User-callback calls 452, time in user-callback 0.00 sec

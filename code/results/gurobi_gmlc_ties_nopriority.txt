@@ -1,0 +1,1 @@
+# Gurobi log of gurobi_gmlc_ties_nopriority.txt, started 2026-12-07 17:11:57

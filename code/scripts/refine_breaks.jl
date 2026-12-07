@@ -14,7 +14,8 @@ Uses the scenario files in data/scenarios/ written by robustness.jl (generates t
 
 Run:  julia -t auto refine_breaks.jl              seeds 2014 1 2 3 4
       julia -t auto refine_breaks.jl 2014 7       chosen seeds
-Output: results/refine_points.csv, results/refine_breaks.csv and a summary.
+Output: results/refine_points.csv, results/refine_breaks.csv and a summary (with chosen
+        seeds the files end in _seeds_<list>).
 =#
 
 include(joinpath(@__DIR__, "..", "src", "replication.jl"))
@@ -23,6 +24,8 @@ using Statistics
 
 const SEEDS = isempty(ARGS) ? [2014, 1, 2, 3, 4] : parse.(Int, ARGS)
 const BREAK_REL = 0.05
+# runs on chosen seeds write to their own files, never over the full ones
+const SUFFIX = SEEDS == [2014, 1, 2, 3, 4] ? "" : "_seeds_" * join(SEEDS, "_")
 
 windows = Dict("Fig2a rho=0.35" => 0.330:0.005:0.420,
                "Fig2b rho=0.75" => 0.280:0.005:0.370,
@@ -38,9 +41,9 @@ function first_local_min(pens::AbstractVector{<:Real}, cost::AbstractVector{<:Re
     return NaN
 end
 
-points_csv = open(results_path("refine_points.csv"), "w")
+points_csv = open(results_path("refine_points$(SUFFIX).csv"), "w")
 println(points_csv, "seed,case,penetration,convd,stochd")
-breaks_csv = open(results_path("refine_breaks.csv"), "w")
+breaks_csv = open(results_path("refine_breaks$(SUFFIX).csv"), "w")
 println(breaks_csv, "seed,case,first_local_min,global_min_in_window,convd_5pct_above_stochd")
 breaks_by_case = Dict{String,Vector{NTuple{3,Float64}}}()
 
@@ -78,4 +81,4 @@ for (label, _, _, penetrations, paper_break) in cases
                     name, mean(values_k), minimum(values_k), maximum(values_k), length(values_k), length(per_seed))
     end
 end
-println("\nWrote refine_points.csv and refine_breaks.csv")
+println("\nWrote refine_points$(SUFFIX).csv and refine_breaks$(SUFFIX).csv")

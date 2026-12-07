@@ -1,0 +1,125 @@
+Set parameter Username
+Set parameter LicenseID to value 2766417
+Academic license - for non-commercial use only - expires 2027-01-15
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter FeasibilityTol to value 1e-09
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntFeasTol to value 1e-09
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter FeasibilityTol to value 1e-09
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntFeasTol to value 1e-09
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter FeasibilityTol to value 1e-09
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntFeasTol to value 1e-09
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter FeasibilityTol to value 1e-09
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntFeasTol to value 1e-09
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter FeasibilityTol to value 1e-09
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntFeasTol to value 1e-09
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter FeasibilityTol to value 1e-09
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntFeasTol to value 1e-09
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter FeasibilityTol to value 1e-09
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntFeasTol to value 1e-09
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter FeasibilityTol to value 1e-09
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntFeasTol to value 1e-09
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter FeasibilityTol to value 1e-09
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntFeasTol to value 1e-09
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter FeasibilityTol to value 1e-09
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntFeasTol to value 1e-09
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter FeasibilityTol to value 1e-09
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntFeasTol to value 1e-09
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_tight_tolerances.txt"
+Set parameter FeasibilityTol to value 1e-09
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter IntFeasTol to value 1e-09
+  Activating project at `C:\Users\eduardosalaz\MESIO\OSME\project\code`
+Fig3 rho=0.75 congested 0.325 bigM       tolerances default: OPTIMAL      MILP   3234.58 | re-clear   3234.58 (true prices   3236.25) | wind (404.9, 155.7) |    9.8 s
+Fig3 rho=0.75 congested 0.325 bigM       tolerances 1e-9   : OPTIMAL      MILP   3234.58 | re-clear   3234.58 (true prices   3236.25) | wind (404.9, 155.7) |    5.2 s
+Fig3 rho=0.75 congested 0.325 indicator  tolerances default: OPTIMAL      MILP   3234.58 | re-clear   3234.58 (true prices   3236.25) | wind (404.9, 155.7) |    7.8 s
+Fig3 rho=0.75 congested 0.325 indicator  tolerances 1e-9   : OPTIMAL      MILP   3234.58 | re-clear   3234.58 (true prices   3236.25) | wind (404.9, 155.7) |    5.9 s
+Fig3 rho=0.75 congested 0.325 sos1       tolerances default: OPTIMAL      MILP   3234.58 | re-clear   3234.58 (true prices   3236.25) | wind (404.9, 155.7) |    8.9 s
+Fig3 rho=0.75 congested 0.325 sos1       tolerances 1e-9   : OPTIMAL      MILP   3234.58 | re-clear   3234.58 (true prices   3236.25) | wind (404.9, 155.7) |   10.6 s
+Fig2a rho=0.35 0.450 bigM       tolerances default: OPTIMAL      MILP   1321.32 | re-clear   1321.32 (true prices   1323.17) | wind (561.1, 170.4) |    4.1 s
+Fig2a rho=0.35 0.450 bigM       tolerances 1e-9   : OPTIMAL      MILP   1321.32 | re-clear   1321.32 (true prices   1323.17) | wind (561.1, 170.4) |    4.2 s
+Fig2a rho=0.35 0.450 indicator  tolerances default: OPTIMAL      MILP   1296.42 | re-clear   1355.37 (true prices   1357.23) | wind (561.1, 179.0) |    3.8 s
+Fig2a rho=0.35 0.450 indicator  tolerances 1e-9   : OPTIMAL      MILP   1321.32 | re-clear   1321.32 (true prices   1323.17) | wind (561.1, 170.4) |    4.9 s
+Fig2a rho=0.35 0.450 sos1       tolerances default: OPTIMAL      MILP   1321.32 | re-clear   1321.32 (true prices   1323.17) | wind (561.1, 170.4) |    4.1 s
+Fig2a rho=0.35 0.450 sos1       tolerances 1e-9   : OPTIMAL      MILP   1321.32 | re-clear   1321.32 (true prices   1323.17) | wind (561.1, 170.4) |    3.6 s
+Fig2a rho=0.35 0.250 bigM       tolerances default: OPTIMAL      MILP   4072.53 | re-clear   4074.94 (true prices   4076.54) | wind (311.7, 144.4) |    0.7 s
+Fig2a rho=0.35 0.250 bigM       tolerances 1e-9   : OPTIMAL      MILP   4074.94 | re-clear   4074.94 (true prices   4076.54) | wind (311.7, 144.4) |    3.6 s
+Fig2a rho=0.35 0.250 indicator  tolerances default: OPTIMAL      MILP   4072.53 | re-clear   4074.94 (true prices   4076.54) | wind (311.7, 144.4) |    0.9 s
+Fig2a rho=0.35 0.250 indicator  tolerances 1e-9   : OPTIMAL      MILP   4074.94 | re-clear   4074.94 (true prices   4076.54) | wind (311.7, 144.4) |    1.2 s
+Fig2a rho=0.35 0.250 sos1       tolerances default: OPTIMAL      MILP   4074.94 | re-clear   4074.94 (true prices   4076.54) | wind (311.7, 144.4) |    1.5 s
+Fig2a rho=0.35 0.250 sos1       tolerances 1e-9   : OPTIMAL      MILP   4074.94 | re-clear   4074.94 (true prices   4076.54) | wind (311.7, 144.4) |    1.5 s
+Fig3 rho=0.75 congested 0.225 bigM       tolerances default: OPTIMAL      MILP   4658.44 | re-clear   4699.14 (true prices   4700.59) | wind (39.5, 280.3) |    3.2 s
+Fig3 rho=0.75 congested 0.225 bigM       tolerances 1e-9   : OPTIMAL      MILP   4673.74 | re-clear   4673.74 (true prices   4675.22) | wind (58.6, 280.3) |    3.4 s
+Fig3 rho=0.75 congested 0.225 indicator  tolerances default: OPTIMAL      MILP   4665.26 | re-clear   4699.14 (true prices   4700.59) | wind (39.5, 280.3) |    3.6 s
+Fig3 rho=0.75 congested 0.225 indicator  tolerances 1e-9   : OPTIMAL      MILP   4673.74 | re-clear   4673.74 (true prices   4675.22) | wind (58.6, 280.3) |    4.1 s
+Fig3 rho=0.75 congested 0.225 sos1       tolerances default: OPTIMAL      MILP   4673.74 | re-clear   4673.74 (true prices   4675.22) | wind (58.6, 280.3) |    4.4 s
+Fig3 rho=0.75 congested 0.225 sos1       tolerances 1e-9   : OPTIMAL      MILP   4673.74 | re-clear   4673.74 (true prices   4675.22) | wind (58.6, 280.3) |    5.3 s
+Wrote tight_tolerances.csv

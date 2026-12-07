@@ -1,0 +1,70 @@
+Set parameter Username
+Set parameter LicenseID to value 2766417
+Academic license - for non-commercial use only - expires 2027-01-15
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7_profit_bounds.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+  Activating project at `C:\Users\eduardosalaz\MESIO\OSME\project\code`
+
+ConvD: expected profit ($) over all valid prices, 10 nodes x 100 scenarios, 18 s, 0 shift mismatches
+  unit  node  output    solver   balancing duals free    all duals free             paper paper inside
+  1        1     0.0     455.1   [    455.1,     455.1]   [    455.1,     455.1]      379.8 no
+  2        2     0.0     454.8   [    454.8,     454.8]   [    454.8,     454.8]            
+  3        7     0.0     751.1   [    751.1,     751.1]   [    751.1,     751.1]            
+  4       13     0.0    1917.3   [   1917.3,    1917.3]   [   1917.3,    1917.3]            
+  5       15     0.0     631.6   [    631.6,     631.6]   [    631.6,     631.6]            
+  6       15    54.2     442.2   [    442.2,     442.2]   [    442.2,     442.2]      359.7 no
+  7       16    54.2     441.5   [    441.5,     441.5]   [    441.5,     441.5]            
+  8       18   400.0    3967.6   [   3967.6,    3967.6]   [   3967.6,    3967.6]            
+  9       21   400.0    3967.6   [   3967.6,    3967.6]   [   3967.6,    3967.6]            
+  10      22   300.0    2975.7   [   2975.7,    2975.7]   [   2975.7,    2975.7]            
+  11      23    31.5     801.5   [    801.5,     801.5]   [    801.5,     801.5]      724.9 no
+  12      23     0.0     465.2   [    465.2,     465.2]   [    465.2,     465.2]      389.1 no
+  day-ahead price ranges at the units' nodes:
+    node  1  solver   9.9191  valid [  9.9191,   9.9191]
+    node  2  solver   9.9191  valid [  9.9191,   9.9191]
+    node  7  solver   9.9191  valid [  9.9191,   9.9191]
+    node 13  solver   9.9191  valid [  9.9191,   9.9191]
+    node 15  solver   9.9191  valid [  9.9191,   9.9191]
+    node 16  solver   9.9191  valid [  9.9191,   9.9191]
+    node 18  solver   9.9191  valid [  9.9191,   9.9191]
+    node 21  solver   9.9191  valid [  9.9191,   9.9191]
+    node 22  solver   9.9191  valid [  9.9191,   9.9191]
+    node 23  solver   9.9191  valid [  9.9191,   9.9191]
+  unit  1 (node  1): balancing dual non-unique in 0 of 100 scenarios, max width 0.0 $/MWh
+  unit  6 (node 15): balancing dual non-unique in 0 of 100 scenarios, max width 0.0 $/MWh
+  unit 11 (node 23): balancing dual non-unique in 0 of 100 scenarios, max width 0.0 $/MWh
+  unit 12 (node 23): balancing dual non-unique in 0 of 100 scenarios, max width 0.0 $/MWh
+ImpD cap (473.84, 169.16) MW, expected cost 1847.21
+
+ImpD: expected profit ($) over all valid prices, 10 nodes x 100 scenarios, 16 s, 0 shift mismatches
+  unit  node  output    solver   balancing duals free    all duals free             paper paper inside
+  1        1     0.0      18.5   [     18.5,      18.5]   [     18.5,      18.5]      170.2 no
+  2        2     0.0      18.3   [     18.3,      18.3]   [     18.3,      18.3]            
+  3        7     0.0       6.1   [      6.1,       6.1]   [      6.1,       6.1]            
+  4       13     0.0       8.1   [      8.1,       8.1]   [      8.1,       8.1]            
+  5       15     0.0       0.6   [      0.6,       0.6]   [      0.6,       0.6]            
+  6       15    54.2     178.7   [    178.7,     178.7]   [    178.7,     178.7]      263.7 no
+  7       16    54.2     177.5   [    177.5,     177.5]   [    177.5,     177.5]            
+  8       18   400.0    4033.4   [   4033.4,    4033.4]   [   4033.4,    4033.4]            
+  9       21   400.0    4033.4   [   4033.4,    4033.4]   [   4033.4,    4033.4]            
+  10      22   300.0    3025.1   [   3025.1,    3025.1]   [   3025.1,    3025.1]            
+  11      23   108.5     355.9   [    355.9,     355.9]   [    355.9,     355.9]      531.6 no
+  12      23    40.0     234.8   [    234.8,     234.8]   [    234.8,     234.8]      178.7 no
+  day-ahead price ranges at the units' nodes:
+    node  1  solver  10.0836  valid [ 10.0836,  10.0836]
+    node  2  solver  10.0836  valid [ 10.0836,  10.0836]
+    node  7  solver  10.0836  valid [ 10.0836,  10.0836]
+    node 13  solver  10.0836  valid [ 10.0836,  10.0836]
+    node 15  solver  10.0836  valid [ 10.0836,  10.0836]
+    node 16  solver  10.0836  valid [ 10.0836,  10.0836]
+    node 18  solver  10.0836  valid [ 10.0836,  10.0836]
+    node 21  solver  10.0836  valid [ 10.0836,  10.0836]
+    node 22  solver  10.0836  valid [ 10.0836,  10.0836]
+    node 23  solver  10.0836  valid [ 10.0836,  10.0836]
+  unit  1 (node  1): balancing dual non-unique in 0 of 100 scenarios, max width 0.0 $/MWh
+  unit  6 (node 15): balancing dual non-unique in 0 of 100 scenarios, max width 0.0 $/MWh
+  unit 11 (node 23): balancing dual non-unique in 0 of 100 scenarios, max width 0.0 $/MWh
+  unit 12 (node 23): balancing dual non-unique in 0 of 100 scenarios, max width 0.0 $/MWh
+
+Wrote table7_profit_bounds.csv

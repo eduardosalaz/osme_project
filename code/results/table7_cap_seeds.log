@@ -1,0 +1,29 @@
+Set parameter Username
+Set parameter LicenseID to value 2766417
+Academic license - for non-commercial use only - expires 2027-01-15
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7_cap_seeds.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7_cap_seeds.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7_cap_seeds.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7_cap_seeds.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7_cap_seeds.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+  Activating project at `C:\Users\eduardosalaz\MESIO\OSME\project\code`
+Paper's ImpD profits of units 1, 6, 11, 12: 170.2, 263.7, 531.6, 178.7
+
+ seed     cap5    wind7      cost  ImpD opt     +% | profits of units 1, 6, 11, 12  |   max rel     rms   order
+ 2014    257.7    438.0   1929.76   1847.21    4.5 |  170.9,  267.4,  534.4,  179.1  |      1.4%  0.008     yes
+    1    257.7    438.0   1905.61   1862.25    2.3 |  181.2,  284.9,  569.2,  190.0  |      8.1%  0.070     yes
+    2    257.7    438.0   1949.80   1883.16    3.5 |  152.6,  265.0,  529.5,  161.1  |     10.3%  0.071     yes
+    3    257.7    438.0   1975.42   1869.38    5.7 |  204.2,  302.6,  604.6,  212.6  |     20.0%  0.171     yes
+    4    257.7    438.0   1892.09   1852.63    2.1 |  243.4,  321.8,  643.3,  251.3  |     43.0%  0.333     yes
+
+Wrote table7_cap_seeds.csv

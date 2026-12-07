@@ -1,0 +1,13 @@
+generators: 93 units kept, merged into 46; thermal 7676 MW, must-take 1400 MW
+network: 73 buses, peak load 8550 MW, 120 lines
+wind: 620 hours of 8784 with a total forecast in [0.45, 0.55] of capacity
+  forecast of those hours, per unit of capacity: mean total 0.498; realised: mean total 0.440, std 0.235
+  correlation between farms (realised, those hours):
+4×4 Matrix{Float64}:
+ 1.0   0.5   0.5   0.28
+ 0.5   1.0   0.17  0.67
+ 0.5   0.17  1.0   0.15
+ 0.28  0.67  0.15  1.0
+
+  100 scenarios: mean per farm [0.341, 0.486, 0.348, 0.507] (all hours: [0.344, 0.485, 0.353, 0.512])
+wrote C:\Users\eduardosalaz\MESIO\OSME\project\code\data\rts_gmlc

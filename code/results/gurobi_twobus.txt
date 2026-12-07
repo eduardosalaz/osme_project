@@ -1,15 +1,15 @@
-# Gurobi log of gurobi_twobus.txt, started 2026-10-20 13:03:54
+# Gurobi log of gurobi_twobus.txt, started 2026-12-07 17:41:59
 
 # StochD LP: 3 blocks, 2 scenarios, wind capacity [50.0] MW
 
-Gurobi 13.0.3 (win64) logging started Tue Oct 20 13:04:00 2026
+Gurobi 13.0.3 (win64) logging started Mon Dec  7 17:42:05 2026
 
 Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_twobus.txt"
 Set parameter LogToConsole to value 0
 Set parameter OutputFlag to value 1
 Set parameter Method to value 1
 
-Gurobi 13.0.3 (win64) logging started Tue Oct 20 13:04:00 2026
+Gurobi 13.0.3 (win64) logging started Mon Dec  7 17:42:06 2026
 
 Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_twobus.txt"
 Set parameter OutputFlag to value 1
@@ -46,7 +46,7 @@ User-callback calls 29, time in user-callback 0.00 sec
 
 # ImpD MILP (sos1): 3 blocks, 2 scenarios, wind capacity [50.0] MW, forecast [34.0] MW
 
-Gurobi 13.0.3 (win64) logging started Tue Oct 20 13:04:03 2026
+Gurobi 13.0.3 (win64) logging started Mon Dec  7 17:42:09 2026
 
 Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_twobus.txt"
 Set parameter LogToConsole to value 0
@@ -55,7 +55,7 @@ Set parameter Method to value 1
 Set parameter MIPGap to value 1e-07
 Set parameter PreSOS1BigM to value 0
 
-Gurobi 13.0.3 (win64) logging started Tue Oct 20 13:04:03 2026
+Gurobi 13.0.3 (win64) logging started Mon Dec  7 17:42:10 2026
 
 Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_twobus.txt"
 Set parameter OutputFlag to value 1
@@ -99,7 +99,7 @@ H    0     0                    3800.0000000 3366.00000  11.4%     -    0s
 H    0     0                    3520.0000000 3366.00000  4.38%     -    0s
      0     0 3366.00000    0    1 3520.00000 3366.00000  4.38%     -    0s
 
-Explored 1 nodes (9 simplex iterations) in 0.02 seconds (0.00 work units)
+Explored 1 nodes (9 simplex iterations) in 0.01 seconds (0.00 work units)
 Thread count was 16 (of 16 available processors)
 
 Solution count 2: 3520 3800 
@@ -107,4 +107,4 @@ Solution count 2: 3520 3800
 Optimal solution found (tolerance 1.00e-07)
 Best objective 3.520000000000e+03, best bound 3.520000000000e+03, gap 0.0000%
 
-User-callback calls 50, time in user-callback 0.00 sec
+User-callback calls 49, time in user-callback 0.00 sec

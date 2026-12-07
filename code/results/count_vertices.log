@@ -1,0 +1,43 @@
+Set parameter Username
+Set parameter LicenseID to value 2766417
+Academic license - for non-commercial use only - expires 2027-01-15
+  Activating project at `C:\Users\eduardosalaz\MESIO\OSME\project\code`
+case                       pen    cap5    cap7  free vertices converged  t (s)
+Fig2a rho=0.35           0.200   249.4   128.2     4        4       yes    2.4
+Fig2a rho=0.35           0.225   280.6   129.5     3        6       yes    1.2
+Fig2a rho=0.35           0.250   311.7   144.4     3       10       yes    1.4
+Fig2a rho=0.35           0.275   342.9   170.8     3        6       yes    1.2
+Fig2a rho=0.35           0.300   374.1   200.9     1        2       yes    0.4
+Fig2a rho=0.35           0.325   405.3   222.1     1        2       yes    0.4
+Fig2a rho=0.35           0.350   436.4   206.6     1        2       yes    0.3
+Fig2a rho=0.35           0.375   467.6   175.4     1        2       yes    0.3
+Fig2a rho=0.35           0.400   498.8   144.2     1        2       yes    0.3
+Fig2a rho=0.35           0.425   530.0   199.6     3        6       yes    0.9
+Fig2a rho=0.35           0.450   561.1   179.0     3       10       yes    1.5
+Fig2b rho=0.75           0.200   249.1   105.3     4        4       yes    0.6
+Fig2b rho=0.75           0.225   280.3   117.5     3        6       yes    1.1
+Fig2b rho=0.75           0.250   311.4   140.4     3       10       yes    1.5
+Fig2b rho=0.75           0.275   342.6   166.4     3        6       yes    1.1
+Fig2b rho=0.75           0.300   373.7   196.1     1        2       yes    0.3
+Fig2b rho=0.75           0.325   404.9   204.8     1        2       yes    0.3
+Fig2b rho=0.75           0.350   436.0   180.1     1        2       yes    0.3
+Fig2b rho=0.75           0.375   467.1   175.9     1        2       yes    0.3
+Fig2b rho=0.75           0.400   498.3   144.7     1        2       yes    0.3
+Fig2b rho=0.75           0.425   529.4   113.6     1        2       yes    0.3
+Fig2b rho=0.75           0.450   560.6    82.4     1        2       yes    0.3
+Fig3 rho=0.75 congested  0.100    71.1   124.6     6        5       yes    0.7
+Fig3 rho=0.75 congested  0.125    68.8   155.7     6        6       yes    0.8
+Fig3 rho=0.75 congested  0.150   134.4   116.5     6        5       yes    0.7
+Fig3 rho=0.75 congested  0.175    98.7   218.0     6        6       yes    0.9
+Fig3 rho=0.75 congested  0.200    81.7   249.1     6        5       yes    0.7
+Fig3 rho=0.75 congested  0.225    58.6   280.3     6        7       yes    1.0
+Fig3 rho=0.75 congested  0.250    52.1   311.4     3        5       yes    0.9
+Fig3 rho=0.75 congested  0.275    27.3   342.6     3        5       yes    0.8
+Fig3 rho=0.75 congested  0.300   373.7   148.8     3        6       yes    0.8
+Fig3 rho=0.75 congested  0.325   404.9   155.7     1        2       yes    0.3
+Fig3 rho=0.75 congested  0.350   436.0   161.3     1        2       yes    0.3
+Fig3 rho=0.75 congested  0.375   467.1   175.9     1        2       yes    0.3
+Fig3 rho=0.75 congested  0.400   498.3   144.7     1        2       yes    0.3
+
+150 vertices in all, 0 points where doubling the directions changed the maximum
+Wrote count_vertices.csv

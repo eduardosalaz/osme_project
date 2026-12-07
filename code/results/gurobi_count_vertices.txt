@@ -1,0 +1,1 @@
+# Gurobi log of gurobi_count_vertices.txt, started 2026-12-07 17:26:03

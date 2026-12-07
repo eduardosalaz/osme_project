@@ -1,0 +1,54 @@
+Set parameter Username
+Set parameter LicenseID to value 2766417
+Academic license - for non-commercial use only - expires 2027-01-15
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_gmlc_final.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_gmlc_final.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_gmlc_final.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_gmlc_final.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_gmlc_final.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_gmlc_final.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_gmlc_final.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_gmlc_final.txt"
+Set parameter Method to value 1
+  Activating project at `C:\Users\eduardosalaz\MESIO\OSME\project\code`
+  pen | design   in sample         620 real hours | ImpD source
+0.100 | ConvD      65810.7    65735.1 ± 259.8    |  
+0.100 | StochD     65769.8    65695.3 ± 256.1    |  
+0.100 | VB         65802.9    65730.5 ± 255.2    |  
+0.100 | ImpD       65800.4    65726.7 ± 256.2    | MILP with a 900 s limit OPTIMAL
+0.150 | ConvD      60639.7    60580.2 ± 362.6    |  
+0.150 | StochD     60368.4    60297.2 ± 376.9    |  
+0.150 | VB         60584.5    60515.2 ± 377.5    |  
+0.150 | ImpD       60499.0    60427.9 ± 378.4    | MILP with a 900 s limit OPTIMAL
+0.200 | ConvD      56335.1    56297.8 ± 440.8    |  
+0.200 | StochD     55918.4    55870.4 ± 467.4    |  
+0.200 | VB         56219.4    56176.4 ± 471.2    |  
+0.200 | ImpD       56116.8    56074.4 ± 471.2    | MILP with a 900 s limit OPTIMAL
+0.250 | ConvD      52842.2    52812.5 ± 511.0    |  
+0.250 | StochD     52368.7    52343.7 ± 525.1    |  
+0.250 | VB         52771.8    52743.6 ± 529.8    |  
+0.250 | ImpD       52634.6    52610.4 ± 536.1    | MILP with a 900 s limit OPTIMAL
+0.300 | ConvD      49936.1    49960.7 ± 563.8    |  
+0.300 | StochD     49560.1    49582.6 ± 551.8    |  
+0.300 | VB         49935.6    49959.7 ± 562.9    |  
+0.300 | ImpD       49817.3    49842.6 ± 564.5    | MILP with a 3600 s limit OPTIMAL
+0.350 | ConvD      48101.4    48123.6 ± 605.4    |  
+0.350 | StochD     47485.4    47506.8 ± 570.0    |  
+0.350 | VB         47886.7    47896.4 ± 578.9    |  
+0.350 | ImpD       47757.7    47775.7 ± 590.8    | MILP with a 3600 s limit OPTIMAL
+0.400 | ConvD      47512.6    47554.8 ± 684.4    |  
+0.400 | StochD     45825.0    45849.1 ± 575.5    |  
+0.400 | VB         46246.7    46265.9 ± 585.1    |  
+0.400 | ImpD       46075.7    46095.8 ± 598.0    | MILP with a 900 s limit OPTIMAL
+0.450 | ConvD      46230.0    46321.7 ± 717.8    |  
+0.450 | StochD     44449.6    44498.9 ± 574.7    |  
+0.450 | VB         44836.1    44888.1 ± 585.3    |  
+0.450 | ImpD       44680.0    44729.0 ± 598.9    | MILP with a 3600 s limit OPTIMAL
+Wrote C:\Users\eduardosalaz\MESIO\OSME\project\code\results\solutions_gmlc

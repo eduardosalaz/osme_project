@@ -1,0 +1,110 @@
+# Gurobi log of gurobi_plot_twobus.txt, started 2026-10-30 10:24:38
+
+# StochD LP: 3 blocks, 2 scenarios, wind capacity [50.0] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 10:24:43 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_plot_twobus.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 10:24:43 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_plot_twobus.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 34 rows, 31 columns and 86 nonzeros (Min)
+Model fingerprint: 0x647a1c34
+Model has 19 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 8e+00]
+  Objective range  [4e+00, 1e+02]
+  Bounds range     [1e+01, 1e+02]
+  RHS range        [2e+01, 1e+02]
+
+Presolve removed 28 rows and 20 columns
+Presolve time: 0.00s
+Presolved: 6 rows, 11 columns, 26 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0   -5.4400000e+02   6.000000e+01   0.000000e+00      0s
+       2    3.1840000e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 2 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  3.184000000e+03
+
+User-callback calls 29, time in user-callback 0.00 sec
+
+# ImpD MILP (sos1): 3 blocks, 2 scenarios, wind capacity [50.0] MW, forecast [34.0] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 10:24:45 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_plot_twobus.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 10:24:45 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_plot_twobus.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 59 rows, 60 columns and 146 nonzeros (Min)
+Model fingerprint: 0x7b67701b
+Model has 19 linear objective coefficients
+Model has 10 SOS constraints
+Variable types: 60 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 8e+00]
+  Objective range  [4e+00, 1e+02]
+  Bounds range     [1e+01, 1e+02]
+  RHS range        [1e+01, 1e+02]
+
+Presolve removed 46 rows and 38 columns
+Presolve time: 0.00s
+Presolved: 13 rows, 22 columns, 43 nonzeros
+Presolved model has 7 SOS constraint(s)
+Variable types: 22 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 3.184000e+03, 8 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 3184.00000    0    1          - 3184.00000      -     -    0s
+     0     0 3366.00000    0    1          - 3366.00000      -     -    0s
+H    0     0                    3800.0000000 3366.00000  11.4%     -    0s
+H    0     0                    3520.0000000 3366.00000  4.38%     -    0s
+     0     0 3366.00000    0    1 3520.00000 3366.00000  4.38%     -    0s
+
+Explored 1 nodes (9 simplex iterations) in 0.02 seconds (0.00 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 3520 3800 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 3.520000000000e+03, best bound 3.520000000000e+03, gap 0.0000%
+
+User-callback calls 50, time in user-callback 0.00 sec

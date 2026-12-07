@@ -1,0 +1,15 @@
+# Output of scripts/table7_variants.jl, 2026-10-29 (Gurobi 13, Julia 1.11)
+
+== tiebreak = true, forecast per farm [428.1, 331.9] installed [473.8, 473.8]
+  sos1                MILP  1845.45 re-clear  1845.45  milp cap ( 473.8,  169.2) cleared wind ( 473.8,  169.2)  profits 18.5, 178.7, 355.9, 234.8  rms rel err 0.526
+  bigM                MILP  1845.45 re-clear  1845.45  milp cap ( 473.8,  169.2) cleared wind ( 473.8,  169.2)  profits 18.5, 178.7, 355.9, 234.8  rms rel err 0.526
+  indicator           MILP  1845.45 re-clear  1845.45  milp cap ( 473.8,  169.2) cleared wind ( 473.8,  169.2)  profits 18.5, 178.7, 355.9, 234.8  rms rel err 0.526
+  bigM      +IF       MILP  1845.45 re-clear  1845.45  milp cap ( 473.8,  169.2) cleared wind ( 473.8,  169.2)  profits 18.5, 178.7, 355.9, 234.8  rms rel err 0.526
+
+== tiebreak = false, forecast per farm [428.1, 331.9] installed [473.8, 473.8]
+  sos1                MILP  1847.21 re-clear  1847.21  milp cap ( 473.8,  169.2) cleared wind ( 473.8,  169.2)  profits 18.5, 178.6, 355.8, 234.8  rms rel err 0.526
+  bigM                MILP  1847.21 re-clear  1847.21  milp cap ( 205.0,  438.0) cleared wind ( 205.0,  438.0)  profits 18.5, 178.6, 355.8, 234.8  rms rel err 0.526
+  indicator           MILP  1847.21 re-clear  1847.21  milp cap ( 205.0,  438.0) cleared wind ( 205.0,  438.0)  profits 18.5, 178.6, 355.8, 234.8  rms rel err 0.526
+  bigM      +IF       MILP  1847.21 re-clear  1847.21  milp cap ( 205.0,  438.0) cleared wind ( 205.0,  438.0)  profits 18.5, 178.6, 355.8, 234.8  rms rel err 0.526
+
+matched cap (257.7, 473.8): cleared wind (257.7, 438.0), total 1929.76

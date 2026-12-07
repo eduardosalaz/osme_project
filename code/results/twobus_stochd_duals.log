@@ -1,0 +1,15 @@
+StochD two-bus optimum: 3184.0000
+
+prices                        λD  λB high   λB low    E[λB] |  Lagrangian  valid | G1 profit: expected, high, low
+paper Table 4              30.00    25.67    36.50    30.00 |   3184.0000    yes |    24.00   173.33  -200.00
+ours (Gurobi)              30.00    23.33    40.00    30.00 |   3184.0000    yes |    80.00   266.67  -200.00
+high at 30, low at 30      30.00    30.00    30.00    30.00 |   3080.0000     no |   -80.00     0.00  -200.00
+
+Range over all optimal duals of the two-stage LP, demand shifted at both buses in proportion to load:
+  λD        [ 30.000,  30.000]
+  λB high   [ 23.333,  25.667]
+  λB low    [ 36.500,  40.000]
+Each balancing price can take any value in its range, but not independently: a valid pair also has
+to keep λD in its own range, and λD = E[λB] by construction.
+
+Wrote twobus_stochd_duals.csv

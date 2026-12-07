@@ -1,0 +1,75 @@
+Set parameter Username
+Set parameter LicenseID to value 2766417
+Academic license - for non-commercial use only - expires 2027-01-15
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2b.txt"
+Set parameter Method to value 1
+  Activating project at `C:\Users\eduardosalaz\MESIO\OSME\project\code`
+
+== Fig2b rho=0.75: q sweep, one curve per penetration
+    pen forecast |   StochD    ConvD |     ImpD       q    sweep       q | VB q              VB cost             sets | checks
+  0.200    400.0 |   5095.3   5103.1 |   5095.3   350.2   5095.3   350.0 | [ 388.00, 388.00] [  5099.8,  5099.8]    1 | DA cong 0, split 0.0e+00, RT cong 0.00  (58 s)
+  0.225    450.0 |   4595.9   4610.4 |   4596.1   399.5   4596.1   399.5 | [ 396.43, 396.43] [  4596.1,  4596.1]    1 | DA cong 0, split 9.1e-13, RT cong 0.00  (51 s)
+  0.250    500.0 |   4106.0   4126.6 |   4109.0   454.6   4109.0   454.5 | [ 458.06, 458.06] [  4109.5,  4109.5]    1 | DA cong 0, split 0.0e+00, RT cong 0.00  (57 s)
+  0.275    550.0 |   3624.0   3648.0 |   3630.9   513.0   3630.9   513.0 | [ 516.06, 516.06] [  3631.2,  3631.2]    1 | DA cong 0, split 4.5e-13, RT cong 0.00  (54 s)
+  0.300    600.0 |   3146.7   3173.2 |   3159.4   572.7   3159.4   572.8 | [ 569.41, 569.41] [  3159.6,  3159.6]    1 | DA cong 0, split 0.0e+00, RT cong 0.00  (57 s)
+  0.325    650.0 |   2674.6   2850.8 |   2696.6   617.7   2696.7   617.5 | [ 617.69, 617.69] [  2696.6,  2696.6]    1 | DA cong 0, split 0.0e+00, RT cong 0.00  (60 s)
+  0.350    700.0 |   2211.3   2862.1 |   2326.8   622.9   2326.8   623.0 | [ 622.90, 622.90] [  2326.8,  2326.8]    1 | DA cong 0, split 1.8e-12, RT cong 0.00  (77 s)
+  0.375    750.0 |   1770.5   3298.1 |   2058.1   643.0   2058.1   643.0 | [ 658.14, 658.14] [  2121.2,  2121.2]    1 | DA cong 0, split 0.0e+00, RT cong 0.00  (83 s)
+  0.400    800.0 |   1398.7   4148.0 |   1877.8   643.0   1877.8   643.0 | [ 665.35, 665.35] [  1968.8,  1968.8]    1 | DA cong 0, split 0.0e+00, RT cong 0.00  (93 s)
+  0.425    850.0 |   1157.4   5325.1 |   1752.9   643.0   1752.9   643.0 | [ 672.56, 672.56] [  1870.9,  1870.9]    1 | DA cong 0, split 0.0e+00, RT cong 0.00  (84 s)
+  0.450    900.0 |   1002.5   6642.0 |   1660.0   643.0   1660.0   643.0 | [ 679.77, 679.77] [  1801.1,  1801.1]    1 | DA cong 0, split 6.8e-13, RT cong 0.00  (63 s)
+
+Wrote virtual_sweep_<case>.csv and virtual_summary_<case>.csv

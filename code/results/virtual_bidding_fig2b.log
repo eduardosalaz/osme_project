@@ -1,0 +1,20 @@
+Set parameter Username
+Set parameter LicenseID to value 2766417
+Academic license - for non-commercial use only - expires 2027-01-15
+  Activating project at `C:\Users\eduardosalaz\MESIO\OSME\project\code`
+
+== Fig2b rho=0.75: q sweep, one curve per penetration
+    pen forecast |   StochD    ConvD |     ImpD       q    sweep       q | VB q              VB cost             sets | checks
+  0.200    400.0 |   5094.0   5100.1 |   5094.0   357.1   5094.0   354.5 | [ 388.00, 388.00] [  5097.4,  5097.4]    1 | DA cong 0, split 9.1e-13, RT cong 0.00  (23 s)
+  0.225    450.0 |   4593.6   4606.3 |   4593.8   397.8   4593.8   397.8 | [ 394.34, 394.34] [  4593.8,  4593.8]    1 | DA cong 0, split 9.1e-13, RT cong 0.00  (19 s)
+  0.250    500.0 |   4102.0   4120.7 |   4104.5   451.8   4104.5   451.8 | [ 455.93, 455.93] [  4104.9,  4104.9]    1 | DA cong 0, split 0.0e+00, RT cong 0.00  (20 s)
+  0.275    550.0 |   3619.3   3640.7 |   3624.3   513.0   3624.3   513.0 | [ 512.99, 512.99] [  3624.3,  3624.3]    1 | DA cong 0, split 4.5e-13, RT cong 0.00  (21 s)
+  0.300    600.0 |   3140.6   3165.1 |   3150.7   569.8   3150.7   569.8 | [ 569.79, 569.79] [  3150.7,  3150.7]    1 | DA cong 0, split 0.0e+00, RT cong 0.00  (20 s)
+  0.325    650.0 |   2666.5   2902.0 |   2689.7   609.7   2689.8   609.8 | [ 609.69, 609.70] [  2689.7,  2689.7]    1 | DA cong 0, split 9.1e-13, RT cong 0.00  (20 s)
+  0.350    700.0 |   2201.2   2979.9 |   2334.8   616.1   2334.8   616.2 | [ 616.11, 616.11] [  2334.8,  2334.8]    1 | DA cong 0, split 4.5e-13, RT cong 0.00  (20 s)
+  0.375    750.0 |   1762.8   3374.1 |   2057.9   643.0   2057.9   643.0 | [ 648.76, 648.76] [  2079.9,  2079.9]    1 | DA cong 0, split 4.5e-13, RT cong 0.00  (20 s)
+  0.400    800.0 |   1383.9   4131.5 |   1877.2   643.0   1877.2   643.0 | [ 655.35, 655.35] [  1923.1,  1923.2]    1 | DA cong 0, split 4.5e-13, RT cong 0.00  (21 s)
+  0.425    850.0 |   1134.4   5182.1 |   1757.5   643.0   1757.5   643.0 | [ 661.93, 661.93] [  1826.7,  1826.7]    1 | DA cong 0, split 9.1e-13, RT cong 0.00  (20 s)
+  0.450    900.0 |    977.4   6392.3 |   1668.5   643.0   1668.5   643.0 | [ 668.52, 668.52] [  1759.4,  1759.4]    1 | DA cong 0, split 6.1e-12, RT cong 0.00  (20 s)
+
+Wrote virtual_sweep_<case>.csv and virtual_summary_<case>.csv

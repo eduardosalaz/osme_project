@@ -1,0 +1,416 @@
+1. SETTLEMENT CLAIMS ON THE SWEEPS
+
+1a. Cost recovery per scenario, flexible units, 175 points (three cases, five seeds)
+  design  points with a loss worst profit $  max P(loss)
+  ConvD            0 of 175            0.00         0.00
+  ImpD             0 of 175            0.00         0.00
+  StochD         135 of 175         -640.76         0.73
+
+1b. Price gap λD - E[λB], load-weighted, $/MWh, with the duals the solver returned (same points)
+  design      mean      min      max points with |gap| > 0.01
+  ConvD      -9.76   -52.85    -0.19               175 of 175
+  ImpD        0.64    -5.05     7.44               170 of 175
+  StochD      0.00     0.00     0.00                 0 of 175
+
+1c. The same gap over all valid duals, base seed, 35 points: is zero attainable, and the smallest |gap| if not
+  case                       design  zero attainable  mean min|gap|   max min|gap|
+  Fig2a rho=0.35             ConvD          0 of 11            5.52          20.81
+  Fig2a rho=0.35             ImpD           3 of 11            1.39           5.80
+  Fig2b rho=0.75             ConvD          0 of 11           12.70          32.92
+  Fig2b rho=0.75             ImpD           3 of 11            1.15           4.28
+  Fig3 rho=0.75 congested    ConvD          0 of 13            7.87          26.64
+  Fig3 rho=0.75 congested    ImpD           2 of 13            1.51           5.14
+
+1d. Revenue adequacy: operator's surplus, base seed, 35 points, $
+  design     min day-ahead min balancing (scenario)    max day-ahead
+  ConvD           -1.0e-11                 -2.7e-09             1200
+  ImpD            -5.5e-12                 -7.0e-10             1200
+  StochD          -7.3e-12                 -3.3e-10             1463
+
+
+2. FOUR DESIGNS WITHOUT CONGESTION (VB = conventional market with virtual bidding)
+
+Fig2a rho=0.35: expected cost $, and q = zero-price energy cleared day-ahead, MW
+    pen |   StochD     ImpD       VB    ConvD |   q ImpD     q VB forecast | VB - ImpD       % gain kept | gap ImpD        gap ConvD      
+  0.200 |   5079.8   5079.8   5080.2   5082.0 |    377.5    388.0    400.0 |       0.4    0.01       81% | [  0.29,  0.29] [ -0.33, -0.33]
+  0.225 |   4573.9   4574.0   4574.2   4579.8 |    405.5    401.4    450.0 |       0.2    0.00       96% | [ -0.06, -0.06] [ -0.32, -0.32]
+  0.250 |   4074.1   4076.5   4076.5   4086.1 |    456.0    456.1    500.0 |       0.0    0.00      100% | [  0.15,  0.15] [ -0.32, -0.32]
+  0.275 |   3583.9   3586.2   3586.4   3597.7 |    513.8    517.7    550.0 |       0.2    0.01       98% | [  0.12,  0.12] [ -0.50, -0.50]
+  0.300 |   3100.9   3102.5   3102.8   3113.2 |    575.0    569.5    600.0 |       0.3    0.01       97% | [ -0.18, -0.18] [ -0.60, -0.60]
+  0.325 |   2621.2   2625.4   2625.4   2648.0 |    627.2    627.3    650.0 |       0.0    0.00      100% | [  0.01,  0.01] [ -4.28, -4.28]
+  0.350 |   2146.3   2191.8   2197.6   2368.6 |    643.0    654.0    700.0 |       5.8    0.27       97% | [  1.80,  1.80] [ -5.78, -5.78]
+  0.375 |   1677.3   1893.1   1987.3   2293.6 |    643.0    683.6    750.0 |      94.3    4.98       76% | [  4.26,  4.26] [ -8.94, -8.94]
+  0.400 |   1288.7   1699.5   1710.2   2422.2 |    643.0    719.0    800.0 |      10.7    0.63       99% | [  5.80,  5.80] [ -7.40, -7.40]
+  0.425 |   1019.3   1484.1   1484.1   2676.1 |    729.8    729.6    850.0 |       0.0    0.00      100% | [ -0.88, -0.88] [-11.41,-11.41]
+  0.450 |    837.8   1323.2   1357.2   3200.0 |    731.5    740.1    900.0 |      34.1    2.57       98% | [  2.89,  2.89] [-30.73,-20.81]
+  VB above ImpD: mean 0.77%, max 4.98%. Share of ImpD's gain over ConvD that VB keeps: min 76%, mean 95%.
+  q of VB inside [q of ImpD, forecast] at 9 of 11 points; width of the consistent set at most 0.0006 MW (a kink).
+  ImpD on the curve against the MILP: largest cost difference 0.150 $. Day-ahead lines at a limit on the sweep: 0 points.
+  q was free up to 900 MW (demand minus must-take), beyond the forecast and the installed capacity. It never goes there:
+  the q of VB is 12 to 160 MW below the forecast, and ImpD's is never above VB's by more than 5.5 MW.
+  Settlement at the VB point: worst profit of a flexible unit in any scenario 0.00 $, operator's surplus at least -9.3e-10 $,
+  virtual position between -160 and -12 MW (negative: the arbitrager buys day-ahead and sells back in real time).
+
+Fig2b rho=0.75: expected cost $, and q = zero-price energy cleared day-ahead, MW
+    pen |   StochD     ImpD       VB    ConvD |   q ImpD     q VB forecast | VB - ImpD       % gain kept | gap ImpD        gap ConvD      
+  0.200 |   5094.0   5094.0   5097.4   5100.1 |    354.5    388.0    400.0 |       3.4    0.07       45% | [  0.30,  0.30] [ -0.40, -0.40]
+  0.225 |   4593.6   4593.8   4593.8   4606.3 |    397.8    394.3    450.0 |       0.1    0.00       99% | [ -0.06, -0.06] [ -0.47, -0.47]
+  0.250 |   4102.0   4104.5   4104.9   4120.7 |    451.8    455.9    500.0 |       0.4    0.01       97% | [  0.20,  0.20] [ -0.46, -0.46]
+  0.275 |   3619.3   3624.3   3624.3   3640.7 |    513.0    513.0    550.0 |       0.0    0.00      100% | [ -0.02, -0.02] [ -0.61, -0.61]
+  0.300 |   3140.6   3150.7   3150.7   3165.1 |    569.8    569.8    600.0 |       0.0    0.00      100% | [  0.06,  0.06] [ -0.76, -0.76]
+  0.325 |   2666.5   2689.7   2689.7   2902.0 |    609.8    609.7    650.0 |       0.0    0.00      100% | [ -2.43, -2.43] [ -9.17, -9.17]
+  0.350 |   2201.2   2334.8   2334.8   2979.9 |    616.2    616.1    700.0 |       0.0    0.00      100% | [ -0.04, -0.04] [-14.49,-14.49]
+  0.375 |   1762.8   2057.9   2079.9   3374.1 |    643.0    648.8    750.0 |      22.0    1.07       98% | [  1.31,  1.31] [-21.44,-21.44]
+  0.400 |   1383.9   1877.2   1923.1   4131.5 |    643.0    655.3    800.0 |      46.0    2.45       98% | [  2.88,  2.88] [-26.64,-26.64]
+  0.425 |   1134.4   1757.5   1826.7   5182.1 |    643.0    661.9    850.0 |      69.1    3.93       98% | [  3.77,  3.77] [-32.92,-32.92]
+  0.450 |    977.4   1668.5   1759.4   6392.3 |    643.0    668.5    900.0 |      90.9    5.45       98% | [  4.28,  4.28] [-42.25,-32.33]
+  VB above ImpD: mean 1.18%, max 5.45%. Share of ImpD's gain over ConvD that VB keeps: min 45%, mean 94%.
+  q of VB inside [q of ImpD, forecast] at 10 of 11 points; width of the consistent set at most 0.0006 MW (a kink).
+  ImpD on the curve against the MILP: largest cost difference 0.133 $. Day-ahead lines at a limit on the sweep: 0 points.
+  q was free up to 900 MW (demand minus must-take), beyond the forecast and the installed capacity. It never goes there:
+  the q of VB is 12 to 231 MW below the forecast, and ImpD's is never above VB's by more than 3.4 MW.
+  Settlement at the VB point: worst profit of a flexible unit in any scenario 0.00 $, operator's surplus at least -7.0e-10 $,
+  virtual position between -231 and -12 MW (negative: the arbitrager buys day-ahead and sells back in real time).
+
+
+3. CONGESTED CASE: VIRTUAL BIDS AT THE TWO WIND BUSES ONLY (restricted version, 21 x 21 grid of caps)
+    pen |    ConvD     ImpD ImpD gap range  | smallest |gap| on the grid  | cheapest with |gap| <= 0.5  | cheapest with |gap| <= 1   
+        |                                   |    |gap|     cost over ImpD |    |gap|     cost over ImpD |    |gap|     cost over ImpD
+  0.100 |   7404.7   7404.0 [ -0.19, -0.18] |    0.056   7405.0       1.0 |    0.160   7404.0       0.1 |    0.160   7404.0       0.1
+  0.125 |   6834.4   6827.5 [ -0.00,  0.00] |    0.000   6827.7       0.2 |    0.002   6827.5       0.0 |    0.002   6827.5       0.0
+  0.150 |   6289.0   6270.0 [  0.16,  0.17] |    0.001   6272.7       2.7 |    0.165   6270.0       0.0 |    0.165   6270.0       0.0
+  0.175 |   5854.7   5726.6 [ -0.01, -0.01] |    0.003   5726.9       0.3 |    0.013   5726.8       0.2 |    0.013   5726.8       0.2
+  0.200 |   5666.5   5191.6 [ -0.10,  0.36] |    0.028   5197.5       5.9 |    0.408   5192.7       1.1 |    0.408   5192.7       1.1
+  0.225 |   5683.3   4675.2 [  0.21,  0.67] |    0.029   4682.6       7.4 |    0.321   4677.9       2.7 |    0.781   4677.1       1.8
+  0.250 |   4929.5   4211.3 [  1.96,  2.15] |    0.081   4474.7     263.4 |    0.138   4302.5      91.2 |    0.908   4238.3      27.1
+  0.275 |   4220.6   3888.2 [  5.14,  5.26] |    0.085   4459.2     571.0 |    0.498   4246.1     357.9 |    0.498   4246.1     357.9
+  0.300 |   3872.3   3631.0 [ -4.67, -4.50] |    0.219   3972.8     341.7 |    0.219   3972.8     341.7 |    0.219   3972.8     341.7
+  0.325 |   3558.2   3236.3 [ -2.68, -2.50] |    0.712   3246.6      10.4 |      NaN      NaN       NaN |    0.712   3246.6      10.4
+  0.350 |   3340.2   2904.4 [ -2.46, -2.30] |    0.506   2950.5      46.0 |      NaN      NaN       NaN |    0.506   2950.5      46.0
+  0.375 |   3487.6   2601.8 [ -2.11, -2.11] |    0.464   2652.0      50.2 |    0.464   2652.0      50.2 |    0.749   2637.1      35.3
+  0.400 |   4131.5   2354.8 [ -0.57, -0.57] |    0.585   2365.5      10.7 |      NaN      NaN       NaN |    0.585   2365.5      10.7
+  Grid points only (the ConvD and ImpD caps are not among them). Zero is attained only where a |gap| of 0.000 is shown;
+  the load-weighted gap is one number and says nothing about the 24 nodal gaps.
+
+  The caps where the load-weighted gap changes sign, traced by bisection to 0.05 MW (virtual_congested_curve.jl):
+    pen | points | cheapest caps          cost    - ImpD   - ConvD |  dearest | gap bus 5 gap bus 7
+  0.100 |     41 |    65.0 /   124.6    7404.2       0.3      -0.5 |   7405.6 |      0.16      0.16
+  0.125 |     45 |    68.8 /   155.7    6827.5       0.0      -6.9 |   6829.2 |     -0.11     -0.08
+  0.150 |     46 |    84.1 /   186.4    6272.4       2.4     -16.6 |   6274.7 |     -0.13     -0.10
+  0.175 |     46 |   103.4 /   212.5    5726.7       0.1    -128.0 |   5729.6 |     -0.12     -0.10
+  0.200 |     57 |    81.7 /   249.1    5191.6       0.0    -474.9 |   5208.6 |     -0.79     -0.65
+  0.225 |     64 |    74.6 /   280.3    4686.5      11.3    -996.8 |   4707.5 |     -1.24     -0.95
+  0.250 |     59 |    87.3 /   311.4    4348.5     137.2    -581.0 |   4578.7 |     -4.08     -3.29
+  0.275 |     57 |   110.4 /   342.6    4291.7     403.5      71.1 |   4551.7 |     -6.01     -4.70
+  0.300 |     56 |   214.9 /   274.2    3946.0     315.0      73.7 |   3946.0 |     -5.96     -4.72
+  0.325 |     54 |   151.8 /   391.2    3252.3      16.1    -305.9 |   3252.3 |     -3.38     -2.68
+  0.350 |     54 |   197.1 /   381.5    2922.4      18.0    -417.8 |   2922.4 |     -3.09     -2.42
+  0.375 |     54 |   449.3 /   163.5    2623.8      22.0    -863.8 |   2623.9 |     -4.71     -3.91
+  0.400 |     53 |   488.2 /   149.5    2364.5       9.7   -1767.1 |   2364.5 |     -4.16     -3.37
+
+
+4. TIE-BREAKING RULES, NO OFFSETS: expected cost $ under the best, the pro-rata and the worst tied dispatch
+  exact enumeration: 167 vertices over 35 points; largest difference between the exact worst case and the directional search: 0.0002 $
+  case                         pen |    ConvD pro rata    worst |     ImpD pro rata    worst | worst-case cap: worst | pro-rata cap: pro rata
+  Fig2a rho=0.35             0.225 |   4579.3   4579.3   4580.4 |   4573.9   4573.9   4574.3 |   4574.3              |   4573.9             
+  Fig2a rho=0.35             0.250 |   4083.9   4083.9   4086.1 |   4074.1   4074.1   4076.6 |   4076.6 (upper bound) |   4074.1             
+  Fig2a rho=0.35             0.375 |   2251.3   2251.3   2326.9 |   1893.1   1893.1   1893.1 |   1893.1              |   1893.1             
+  Fig2a rho=0.35             0.400 |   2274.8   2274.8   2422.2 |   1699.5   1699.5   1699.5 |   1699.5              |   1699.5             
+  Fig2a rho=0.35             0.425 |   2574.6   2574.6   2676.1 |   1484.1   1484.1   1625.2 |   1535.8 (upper bound) |   1484.1             
+  Fig2a rho=0.35             0.450 |   3200.0   3200.0   3200.0 |   1298.3   1298.3   1509.9 |   1401.7 (upper bound) |   1298.3             
+  Fig2b rho=0.75             0.225 |   4605.8   4605.8   4606.8 |   4593.8   4593.8   4593.8 |   4593.8              |   4593.8             
+  Fig2b rho=0.75             0.250 |   4118.3   4118.3   4120.7 |   4102.1   4102.1   4104.8 |   4104.8 (upper bound) |   4102.1             
+  Fig2b rho=0.75             0.275 |   3640.7   3640.7   3640.7 |   3622.9   3622.9   3625.0 |   3624.3 (upper bound) |   3622.9             
+  Fig2b rho=0.75             0.375 |   3328.3   3328.3   3410.7 |   2057.9   2057.9   2057.9 |   2057.9              |   2057.9             
+  Fig2b rho=0.75             0.400 |   3968.9   3968.9   4131.5 |   1877.2   1877.2   1877.2 |   1877.2              |   1877.2             
+  Fig2b rho=0.75             0.425 |   5069.9   5069.9   5182.1 |   1757.5   1757.5   1757.5 |   1757.5              |   1757.5             
+  Fig3 rho=0.75 congested    0.225 |   5196.6   5502.1   5683.7 |   4675.2   4675.2   4675.2 |   4675.2              |   4675.2             
+  Fig3 rho=0.75 congested    0.250 |   4614.6   4731.2   4929.5 |   4211.3   4211.3   4211.3 |   4211.3              |   4211.3             
+  Fig3 rho=0.75 congested    0.300 |   3872.3   3872.3   3872.3 |   3602.9   3648.4   3712.5 |   3631.0 (upper bound) |   3630.9 (upper bound)
+  Fig3 rho=0.75 congested    0.350 |   3249.6   3302.3   3340.2 |   2904.4   2904.4   2904.4 |   2904.4              |   2904.4             
+  Fig3 rho=0.75 congested    0.375 |   3344.1   3361.9   3487.6 |   2601.8   2601.8   2601.8 |   2601.8              |   2601.8             
+  Fig3 rho=0.75 congested    0.400 |   3968.9   3968.9   4131.5 |   2354.8   2354.8   2354.8 |   2354.8              |   2354.8             
+  Only the points where the worst case is more than 1 $ above the best under ConvD or ImpD are listed.
+  Fig2a rho=0.35             pro rata above best, max: ConvD 0.0 $, ImpD 0.0 $;  worst above best, max: ConvD 147.5 $, ImpD 211.6 $
+  Fig2b rho=0.75             pro rata above best, max: ConvD 0.0 $, ImpD 0.0 $;  worst above best, max: ConvD 162.7 $, ImpD 2.7 $
+  Fig3 rho=0.75 congested    pro rata above best, max: ConvD 305.5 $, ImpD 45.5 $;  worst above best, max: ConvD 487.1 $, ImpD 109.6 $
+
+
+5. DEFAULT BIG-M AT THE TABLE 7 POINT, FIVE SEEDS (paper's ImpD profits: 170.2, 263.7, 531.6, 178.7 $)
+  offsets   formulation    | wind at bus 5 / 7, MW  cost above SOS1, $  MILP - re-clear  unit 1 profit, $   bus 7 saturated
+  on        SOS1           |  474-477  /  166-169        0.00 to 0.00      -0.00 to -0.00   18.1 to 21.5     0 of 5 seeds
+  on        big-M default  |  474-477  /  166-169       -0.00 to 0.00      -0.00 to -0.00   18.1 to 21.5     0 of 5 seeds
+  on        indicator      |  474-477  /  166-169       -0.00 to 0.00      -0.00 to -0.00   18.1 to 21.5     0 of 5 seeds
+  off       SOS1           |  474-477  /  166-169        0.00 to 0.00      -0.00 to -0.00   18.1 to 21.5     0 of 5 seeds
+  off       big-M default  |  205-205  /  438-438       -0.00 to 0.00      -0.00 to -0.00   18.1 to 21.5     5 of 5 seeds
+  off       indicator      |  205-475  /  168-438       -0.00 to 0.00      -0.00 to -0.00   18.1 to 21.5     4 of 5 seeds
+  Smallest distance to the paper's four profits over all 30 runs: 87% (largest relative error among the four units).
+
+
+6. VIRTUAL BIDDING OVER FIVE SCENARIO SEEDS (virtual_bidding.jl seed=N)
+
+Fig2a rho=0.35: VB cost above ImpD in %, per seed (2014, 1, 2, 3, 4), and the share of ImpD's gain over ConvD that VB keeps
+    pen | VB above ImpD, %                     | gain kept, %                   
+  0.200 |    0.0    0.0    0.0    0.0    0.0 |    81    78    69    68    68
+  0.225 |    0.0    0.0    0.0    0.0    0.0 |    96    90    98    96    93
+  0.250 |    0.0    0.0    0.0    0.0    0.0 |   100   100   100   100   100
+  0.275 |    0.0    0.0    0.0    0.0    0.0 |    98    97    98    96    98
+  0.300 |    0.0    0.0    0.0    0.0    0.0 |    97   100   100    99    99
+  0.325 |    0.0    0.0    0.0    0.0    0.0 |   100   100   100   100   100
+  0.350 |    0.3    0.6    0.3    0.0    0.3 |    97    91    96   100    96
+  0.375 |    5.0    2.8    3.9    5.0    2.7 |    76    76    69    71    81
+  0.400 |    0.6    2.3    4.1    3.1    0.0 |    99    94    89    92   100
+  0.425 |    0.0   10.6    7.6   10.2   10.2 |   100    86    90    86    87
+  0.450 |    2.6   16.0   11.7   15.8   27.5 |    98    88    92    89    81
+  seed 2014: VB above ImpD mean 0.77%, max 4.98%; gain kept mean 95%, min 76%; q of VB in [q of ImpD, forecast] at 9 of 11; one consistent q at 11 of 11; sweep minimum against MILP within 0.15 $
+  seed    1: VB above ImpD mean 2.95%, max 16.02%; gain kept mean 91%, min 76%; q of VB in [q of ImpD, forecast] at 10 of 11; one consistent q at 11 of 11; sweep minimum against MILP within 0.01 $
+  seed    2: VB above ImpD mean 2.52%, max 11.68%; gain kept mean 91%, min 69%; q of VB in [q of ImpD, forecast] at 10 of 11; one consistent q at 11 of 11; sweep minimum against MILP within 0.01 $
+  seed    3: VB above ImpD mean 3.10%, max 15.76%; gain kept mean 91%, min 68%; q of VB in [q of ImpD, forecast] at 9 of 11; one consistent q at 11 of 11; sweep minimum against MILP within 0.00 $
+  seed    4: VB above ImpD mean 3.70%, max 27.50%; gain kept mean 91%, min 68%; q of VB in [q of ImpD, forecast] at 9 of 11; one consistent q at 11 of 11; sweep minimum against MILP within 0.01 $
+
+Fig2b rho=0.75: VB cost above ImpD in %, per seed (2014, 1, 2, 3, 4), and the share of ImpD's gain over ConvD that VB keeps
+    pen | VB above ImpD, %                     | gain kept, %                   
+  0.200 |    0.1    0.1    0.1    0.1    0.1 |    45    43    45    45    46
+  0.225 |    0.0    0.0    0.0    0.0    0.0 |    99   100   100   100    99
+  0.250 |    0.0    0.0    0.0    0.0    0.0 |    97    97   100    97    97
+  0.275 |    0.0    0.0    0.0    0.0    0.0 |   100    99    99   100   100
+  0.300 |    0.0    0.0    0.0    0.0    0.0 |   100    98   100   100   100
+  0.325 |    0.0    0.0    0.0    0.0    0.0 |   100   100   100   100   100
+  0.350 |    0.0    0.0    0.0    0.0    0.0 |   100   100   100   100   100
+  0.375 |    1.1    3.1    2.8    2.6    1.4 |    98    95    96    96    98
+  0.400 |    2.4    4.8    4.2    4.0    2.9 |    98    96    97    97    98
+  0.425 |    3.9    6.7    5.6    5.4    4.4 |    98    97    97    97    98
+  0.450 |    5.5    8.5    7.1    7.0    6.0 |    98    97    98    98    98
+  seed 2014: VB above ImpD mean 1.18%, max 5.45%; gain kept mean 94%, min 45%; q of VB in [q of ImpD, forecast] at 10 of 11; one consistent q at 11 of 11; sweep minimum against MILP within 0.13 $
+  seed    1: VB above ImpD mean 2.11%, max 8.50%; gain kept mean 93%, min 43%; q of VB in [q of ImpD, forecast] at 9 of 11; one consistent q at 11 of 11; sweep minimum against MILP within 0.08 $
+  seed    2: VB above ImpD mean 1.81%, max 7.10%; gain kept mean 94%, min 45%; q of VB in [q of ImpD, forecast] at 10 of 11; one consistent q at 11 of 11; sweep minimum against MILP within 0.01 $
+  seed    3: VB above ImpD mean 1.73%, max 6.96%; gain kept mean 94%, min 45%; q of VB in [q of ImpD, forecast] at 11 of 11; one consistent q at 11 of 11; sweep minimum against MILP within 0.08 $
+  seed    4: VB above ImpD mean 1.35%, max 6.03%; gain kept mean 94%, min 46%; q of VB in [q of ImpD, forecast] at 10 of 11; one consistent q at 11 of 11; sweep minimum against MILP within 0.12 $
+
+Congested case, restricted version, per seed: largest smallest-|gap| on the grid over the penetrations, and the largest extra cost of that point over ImpD
+  seed 2014: smallest |gap| at most 0.71 $/MWh; extra cost up to 571 $
+  seed    1: smallest |gap| at most 0.42 $/MWh; extra cost up to 428 $
+  seed    2: smallest |gap| at most 0.50 $/MWh; extra cost up to 508 $
+  seed    3: smallest |gap| at most 0.49 $/MWh; extra cost up to 451 $
+  seed    4: smallest |gap| at most 0.60 $/MWh; extra cost up to 477 $
+
+
+7. OUT OF SAMPLE: decisions on the 100 scenarios, cost on 5000 fresh samples (out_of_sample.jl)
+
+Fig2a rho=0.35: in-sample cost / out-of-sample mean ± standard error, $
+    pen | StochD                   | ImpD                     | VB                       | ConvD                     | VB - ImpD, out   | best q out: cost - ImpD
+  0.200 |  5079.8 /  5096.8 ± 12.9  |  5079.8 /  5096.8 ± 12.9  |  5080.2 /  5097.3 ± 13.0  |  5082.0 /  5098.9 ± 13.2  |     0.5 ± 0.2   |    -0.0 ± 0.0
+  0.225 |  4573.9 /  4592.5 ± 14.4  |  4574.0 /  4592.6 ± 14.4  |  4574.2 /  4592.8 ± 14.3  |  4579.8 /  4599.0 ± 15.2  |     0.2 ± 0.1   |    -0.0 ± 0.0
+  0.250 |  4074.1 /  4094.5 ± 16.2  |  4076.5 /  4096.9 ± 16.2  |  4076.5 /  4096.9 ± 16.2  |  4086.1 /  4107.9 ± 17.3  |     0.0 ± 0.0   |     0.0 ± 0.0
+  0.275 |  3583.9 /  3607.1 ± 18.4  |  3586.2 /  3609.3 ± 18.4  |  3586.4 /  3609.8 ± 18.5  |  3597.7 /  3622.1 ± 19.4  |     0.5 ± 0.1   |     0.0 ± 0.0
+  0.300 |  3100.9 /  3126.6 ± 20.5  |  3102.5 /  3128.8 ± 20.8  |  3102.8 /  3128.7 ± 20.7  |  3113.2 /  3139.7 ± 21.6  |    -0.1 ± 0.2   |    -0.1 ± 0.2
+  0.325 |  2621.2 /  2649.1 ± 22.3  |  2625.4 /  2656.7 ± 23.7  |  2625.4 /  2656.7 ± 23.7  |  2648.0 /  2686.8 ± 27.9  |     0.0 ± 0.0   |    -0.8 ± 1.0
+  0.350 |  2146.3 /  2178.4 ± 24.5  |  2191.8 /  2224.4 ± 25.2  |  2197.6 /  2242.5 ± 27.6  |  2368.6 /  2320.0 ± 46.6  |    18.0 ± 5.2   |     0.0 ± 0.0
+  0.375 |  1677.3 /  1730.5 ± 29.8  |  1893.1 /  1921.0 ± 23.7  |  1987.3 /  1983.6 ± 35.2  |  2293.6 /  2077.9 ± 76.2  |    62.5 ± 18.5  |     0.0 ± 0.0
+  0.400 |  1288.7 /  1338.0 ± 29.9  |  1699.5 /  1720.3 ± 22.2  |  1710.2 /  1657.0 ± 49.1  |  2422.2 /  2099.4 ± 117.2 |   -63.2 ± 35.3  |   -77.5 ± 40.9
+  0.425 |  1019.3 /  1063.2 ± 28.0  |  1484.1 /  1422.9 ± 50.8  |  1484.1 /  1422.9 ± 50.8  |  2676.1 /  2332.3 ± 169.0 |     0.0 ± 0.0   |     0.0 ± 0.0
+  0.450 |   837.8 /   884.8 ± 29.2  |  1323.2 /  1264.4 ± 47.8  |  1357.2 /  1286.7 ± 52.5  |  3200.0 /  2770.4 ± 229.7 |    22.3 ± 5.7   |     0.0 ± 0.0
+  StochD  out of sample against in sample: mean +2.0%, range [+0.3%, +5.6%]; largest shedding probability 0.001
+  ImpD    out of sample against in sample: mean -0.0%, range [-4.4%, +1.5%]; largest shedding probability 0.002
+  VB      out of sample against in sample: mean -0.6%, range [-5.2%, +2.0%]; largest shedding probability 0.002
+  ConvD   out of sample against in sample: mean -4.3%, range [-13.4%, +1.5%]; largest shedding probability 0.022
+  StochD <= ImpD <= ConvD out of sample at 11 of 11 penetrations
+
+Fig2b rho=0.75: in-sample cost / out-of-sample mean ± standard error, $
+    pen | StochD                   | ImpD                     | VB                       | ConvD                     | VB - ImpD, out   | best q out: cost - ImpD
+  0.200 |  5094.0 /  5111.8 ± 14.7  |  5094.0 /  5111.8 ± 14.7  |  5097.4 /  5115.1 ± 15.4  |  5100.1 /  5118.3 ± 15.6  |     3.4 ± 0.7   |    -0.0 ± 0.0
+  0.225 |  4593.6 /  4612.9 ± 16.8  |  4593.8 /  4613.0 ± 16.8  |  4593.8 /  4613.1 ± 16.7  |  4606.3 /  4626.1 ± 18.1  |     0.1 ± 0.1   |     0.1 ± 0.1
+  0.250 |  4102.0 /  4123.1 ± 19.2  |  4104.5 /  4125.4 ± 19.3  |  4104.9 /  4125.9 ± 19.4  |  4120.7 /  4142.5 ± 20.7  |     0.6 ± 0.1   |    -0.0 ± 0.0
+  0.275 |  3619.3 /  3642.4 ± 21.1  |  3624.3 /  3647.1 ± 22.1  |  3624.3 /  3647.1 ± 22.1  |  3640.7 /  3664.9 ± 23.3  |     0.0 ± 0.0   |     0.0 ± 0.0
+  0.300 |  3140.6 /  3165.8 ± 23.5  |  3150.7 /  3175.4 ± 24.9  |  3150.7 /  3175.4 ± 24.9  |  3165.1 /  3197.4 ± 26.7  |    -0.0 ± 0.0   |    -0.1 ± 0.2
+  0.325 |  2666.5 /  2693.4 ± 26.0  |  2689.7 /  2724.5 ± 28.6  |  2689.7 /  2724.5 ± 28.6  |  2902.0 /  2878.8 ± 49.9  |    -0.0 ± 0.0   |    -1.3 ± 2.1
+  0.350 |  2201.2 /  2233.4 ± 29.2  |  2334.8 /  2363.0 ± 29.1  |  2334.8 /  2363.0 ± 29.1  |  2979.9 /  2859.1 ± 100.0 |     0.0 ± 0.0   |   -12.4 ± 9.0
+  0.375 |  1762.8 /  1803.4 ± 32.6  |  2057.9 /  2066.2 ± 38.1  |  2079.9 /  2091.4 ± 41.6  |  3374.1 /  3153.6 ± 167.3 |    25.2 ± 4.9   |     0.0 ± 0.0
+  0.400 |  1383.9 /  1421.2 ± 33.0  |  1877.2 /  1880.0 ± 35.1  |  1923.1 /  1928.9 ± 42.3  |  4131.5 /  3855.9 ± 245.0 |    48.9 ± 10.0  |     0.0 ± 0.0
+  0.425 |  1134.4 /  1170.4 ± 32.5  |  1757.5 /  1756.4 ± 32.4  |  1826.7 /  1824.7 ± 43.0  |  5182.1 /  4809.4 ± 331.4 |    68.3 ± 14.5  |     0.0 ± 0.0
+  0.450 |   977.4 /  1008.6 ± 31.7  |  1668.5 /  1668.0 ± 30.0  |  1759.4 /  1751.9 ± 43.7  |  6392.3 /  6024.2 ± 424.3 |    84.0 ± 18.4  |     0.0 ± 0.0
+  StochD  out of sample against in sample: mean +1.5%, range [+0.3%, +3.2%]; largest shedding probability 0.001
+  ImpD    out of sample against in sample: mean +0.5%, range [-0.1%, +1.3%]; largest shedding probability 0.004
+  VB      out of sample against in sample: mean +0.5%, range [-0.4%, +1.3%]; largest shedding probability 0.004
+  ConvD   out of sample against in sample: mean -2.5%, range [-7.2%, +1.0%]; largest shedding probability 0.042
+  StochD <= ImpD <= ConvD out of sample at 11 of 11 penetrations
+
+Fig3 rho=0.75 congested: in-sample cost / out-of-sample mean ± standard error, $
+    pen | StochD                   | ImpD                     | VBgrid                   | ConvD                     | VBgrid - ImpD, out | best q out: cost - ImpD
+  0.100 |  7403.9 /  7414.7 ± 8.8   |  7404.0 /  7414.7 ± 8.8   |  7405.0 /  7415.7 ± 8.7   |  7404.7 /  7415.5 ± 8.9   |     1.0 ± 0.1   | 
+  0.125 |  6827.0 /  6839.8 ± 10.7  |  6827.5 /  6840.2 ± 10.7  |  6827.7 /  6840.3 ± 10.7  |  6834.4 /  6846.8 ± 11.4  |     0.2 ± 0.1   | 
+  0.150 |  6261.8 /  6276.4 ± 12.8  |  6270.0 /  6284.0 ± 12.7  |  6272.7 /  6286.4 ± 13.2  |  6289.0 /  6303.7 ± 14.6  |     2.4 ± 0.6   | 
+  0.175 |  5711.9 /  5727.8 ± 14.9  |  5726.6 /  5742.2 ± 15.7  |  5726.9 /  5742.5 ± 15.7  |  5854.7 /  5848.5 ± 26.2  |     0.3 ± 0.0   | 
+  0.200 |  5173.9 /  5191.2 ± 17.0  |  5191.6 /  5210.4 ± 17.4  |  5197.5 /  5214.0 ± 17.6  |  5666.5 /  5634.4 ± 53.5  |     3.6 ± 0.6   | 
+  0.225 |  4651.9 /  4671.0 ± 18.4  |  4675.2 /  4695.6 ± 18.6  |  4682.6 /  4698.4 ± 20.4  |  5683.3 /  5628.4 ± 88.2  |     2.8 ± 3.3   | 
+  0.250 |  4141.5 /  4162.7 ± 19.9  |  4211.3 /  4224.6 ± 21.9  |  4474.7 /  4449.5 ± 41.3  |  4929.5 /  4871.7 ± 79.1  |   224.9 ± 23.3  | 
+  0.275 |  3639.3 /  3662.2 ± 21.3  |  3888.2 /  3899.2 ± 21.4  |  4459.2 /  4404.6 ± 71.6  |  4220.6 /  4157.6 ± 69.2  |   505.3 ± 54.1  | 
+  0.300 |  3148.4 /  3175.2 ± 23.6  |  3631.0 /  3579.5 ± 61.8  |  3972.8 /  3910.5 ± 69.3  |  3872.3 /  3792.3 ± 83.2  |   331.0 ± 12.9  | 
+  0.325 |  2675.2 /  2706.7 ± 26.1  |  3236.3 /  3184.1 ± 62.6  |  3246.6 /  3200.2 ± 58.0  |  3558.2 /  3469.6 ± 98.6  |    16.2 ± 5.0   | 
+  0.350 |  2217.9 /  2251.6 ± 28.9  |  2904.4 /  2840.5 ± 70.5  |  2950.5 /  2895.6 ± 59.6  |  3340.2 /  3232.0 ± 119.2 |    55.1 ± 12.1  | 
+  0.375 |  1769.7 /  1806.0 ± 31.9  |  2601.8 /  2519.1 ± 82.7  |  2652.0 /  2587.0 ± 66.6  |  3487.6 /  3289.3 ± 170.2 |    67.9 ± 17.9  | 
+  0.400 |  1388.9 /  1420.8 ± 32.1  |  2354.8 /  2279.0 ± 76.9  |  2365.5 /  2293.9 ± 74.6  |  4131.5 /  3858.8 ± 245.0 |    14.9 ± 2.5   | 
+  StochD  out of sample against in sample: mean +0.8%, range [+0.1%, +2.3%]; largest shedding probability 0.001
+  ImpD    out of sample against in sample: mean -0.7%, range [-3.2%, +0.4%]; largest shedding probability 0.018
+  VBgrid  out of sample against in sample: mean -0.8%, range [-3.0%, +0.3%]; largest shedding probability 0.028
+  ConvD   out of sample against in sample: mean -1.8%, range [-6.6%, +0.2%]; largest shedding probability 0.041
+  StochD <= ImpD <= ConvD out of sample at 13 of 13 penetrations
+
+
+8. RTS-GMLC, 73 BUSES, demand 0.6 of peak (5130 MW) (run_gmlc.jl)
+    pen |    StochD      ImpD    search   on line        VB     ConvD | VB - ImpD gain kept |  q line    q VB forecast | ConvD gap         | MILP: status, gap          | seconds: StochD, sweep, MILP
+  0.100 |   65769.8   65800.4   65802.5   65802.5   65802.9   65810.7 |       2.6       75% |     472     464      513 | [  -0.30,  -0.30] | OPTIMAL        0.00%  best | 5, 14, 21
+  0.150 |   60368.4   60499.0   60536.4   60536.4   60584.5   60639.7 |      85.5       39% |     924     874      770 | [   1.37,   1.37] | OPTIMAL        0.00%  best | 6, 21, 147
+  0.200 |   55918.4   56116.8   56218.8   56218.8   56219.4   56335.1 |     102.7       53% |    1204    1195     1026 | [   1.65,   1.65] | OPTIMAL       -0.00%  best | 8, 35, 425
+  0.250 |   52368.7   52634.6   52750.8   52750.8   52771.8   52842.2 |     137.2       34% |    1432    1407     1282 | [   1.55,   1.55] | OPTIMAL        0.00%  best | 5, 31, 714
+  0.300 |   49560.1   49817.3   49926.7   49926.7   49935.6   49936.1 |     118.3        0% |    1575    1535     1539 | [  -0.08,  -0.08] | OPTIMAL        0.00%  best | 5, 36, 908
+  0.350 |   47485.4   47757.7   47840.5   47840.5   47886.7   48101.4 |     129.0       62% |    1686    1603     1796 | [  -2.17,  -2.17] | OPTIMAL        0.00%  best | 7, 42, 1847
+  0.400 |   45825.0   46075.6   46149.4   46156.9   46246.7   47512.6 |     171.2       88% |    1687    1652     2052 | [  -5.85,  -5.85] | OPTIMAL       -0.00%  best | 5, 41, 865
+  0.450 |   44449.6   44680.0   44710.3   44796.2   44836.1   46230.0 |     156.1       90% |    1689    1691     2309 | [  -6.78,  -6.78] | OPTIMAL        0.00%  best | 3, 37, 1245
+  ImpD: the best caps known, the cheaper of the pattern search over the four caps ('search', started from the minimum 'on line',
+  the sweep along caps proportional to the forecasts) and the incumbent of the SOS1 MILP started from the search ('best' where the
+  MILP improved on it; where gmlc_milp_long.jl reran a point with a longer limit, that run is shown). OPTIMAL: ImpD proven optimal.
+  gain kept: share of ImpD's gain over ConvD that VB keeps. VB is the price-consistent q on the line of proportional caps.
+  Day-ahead lines at a limit somewhere on the sweep at 8 of 8 penetrations (then the split between farms matters).
+  without a start, pen 0.2, SOS1,                      300 s: no feasible point
+  without a start, pen 0.2, big-M + IntegralityFocus,  300 s: no feasible point
+  without a start, pen 0.35, SOS1,                      300 s: no feasible point
+  without a start, pen 0.35, big-M + IntegralityFocus,  300 s: no feasible point
+  Out of sample (all real hours behind the scenarios), $: design, in sample, out of sample ± standard error, shedding probability
+    0.100 StochD                    65769.8    65695.3 ± 256.1   0.000
+    0.100 ConvD                     65810.7    65735.1 ± 259.8   0.000
+    0.100 ImpD (sweep minimum)      65802.5    65729.0 ± 256.0   0.000
+    0.100 VB                        65802.9    65730.5 ± 255.2   0.000
+    0.100 ImpD (MILP incumbent)     65800.4    65726.7 ± 256.2   0.000
+    0.150 StochD                    60368.4    60297.2 ± 376.9   0.000
+    0.150 ConvD                     60639.7    60580.2 ± 362.6   0.000
+    0.150 ImpD (sweep minimum)      60536.4    60462.5 ± 384.0   0.000
+    0.150 VB                        60584.5    60515.2 ± 377.5   0.000
+    0.150 ImpD (MILP incumbent)     60499.0    60427.9 ± 378.5   0.000
+    0.200 StochD                    55918.4    55870.4 ± 467.4   0.000
+    0.200 ConvD                     56335.1    56297.8 ± 440.8   0.000
+    0.200 ImpD (sweep minimum)      56218.8    56175.6 ± 473.1   0.000
+    0.200 VB                        56219.4    56176.4 ± 471.2   0.000
+    0.200 ImpD (MILP incumbent)     56116.8    56074.4 ± 471.1   0.000
+    0.250 StochD                    52368.7    52343.7 ± 525.1   0.000
+    0.250 ConvD                     52842.2    52812.5 ± 511.0   0.000
+    0.250 ImpD (sweep minimum)      52750.8    52721.5 ± 535.1   0.000
+    0.250 VB                        52771.8    52743.6 ± 529.8   0.000
+    0.250 ImpD (MILP incumbent)     52634.6    52610.4 ± 536.3   0.000
+    0.300 StochD                    49560.1    49582.6 ± 551.8   0.000
+    0.300 ConvD                     49936.1    49960.7 ± 563.8   0.000
+    0.300 ImpD (sweep minimum)      49926.7    49953.6 ± 571.2   0.000
+    0.300 VB                        49935.6    49959.7 ± 562.9   0.000
+    0.300 ImpD (MILP incumbent)     49818.1    49843.4 ± 564.7   0.000
+    0.350 StochD                    47485.4    47506.8 ± 570.0   0.000
+    0.350 ConvD                     48101.4    48123.6 ± 605.4   0.000
+    0.350 ImpD (sweep minimum)      47840.5    47855.2 ± 592.5   0.000
+    0.350 VB                        47886.7    47896.4 ± 578.9   0.000
+    0.400 StochD                    45825.0    45849.1 ± 575.5   0.000
+    0.400 ConvD                     47512.6    47554.8 ± 684.4   0.000
+    0.400 ImpD (sweep minimum)      46156.9    46175.2 ± 591.3   0.000
+    0.400 ImpD (cap search)         46149.4    46170.5 ± 601.1   0.000
+    0.400 VB                        46246.7    46265.9 ± 585.1   0.000
+    0.400 ImpD (MILP incumbent)     46075.6    46095.6 ± 598.2   0.000
+    0.450 StochD                    44449.6    44498.9 ± 574.7   0.000
+    0.450 ConvD                     46230.0    46321.7 ± 717.8   0.000
+    0.450 ImpD (sweep minimum)      44796.2    44845.9 ± 586.6   0.000
+    0.450 ImpD (cap search)         44710.3    44758.0 ± 608.2   0.000
+    0.450 VB                        44836.1    44888.1 ± 585.3   0.000
+    0.450 ImpD (MILP incumbent)     44709.7    44756.0 ± 606.8   0.000
+  Ties without offsets (gmlc_ties.jl): caps, tied blocks, best, pro rata, worst (search), worst (exact), exact vertices
+    0.100 forecast   2 |    65810.7    65810.7    65810.7    65810.7 3
+    0.100 best caps  4 |    65800.4    65800.4    65800.4    65800.4 9
+    0.150 forecast   3 |    60639.7    60639.7    60639.7    60639.7 4
+    0.150 best caps  3 |    60499.0    60499.0    60499.0    60499.0 4
+    0.200 forecast   1 |    56335.1    56335.1    56335.1    56335.1 2
+    0.200 best caps  3 |    56116.8    56116.8    56117.1    56117.1 4
+    0.250 forecast   3 |    52842.2    52842.2    52842.2    52842.2 4
+    0.250 best caps  2 |    52634.6    52634.6    52634.6    52634.6 5
+    0.300 forecast   2 |    49936.1    49936.1    49936.1    49936.1 3
+    0.300 best caps  2 |    49817.3    49817.3    49817.3    49817.3 5
+    0.350 forecast   3 |    48101.4    48101.4    48101.6    48101.6 4
+    0.350 best caps  2 |    47757.7    47757.7    47757.7    47757.7 3
+    0.400 forecast   1 |    47512.6    47512.6    47512.9    47512.9 2
+    0.400 best caps  2 |    46075.7    46075.7    46075.7    46075.7 6
+    0.450 forecast   1 |    46230.0    46230.0    46230.3    46230.3 2
+    0.450 best caps  2 |    44680.0    44680.0    44680.0    44680.0 5
+
+
+8. RTS-GMLC, 73 BUSES, demand 0.9 of peak (7695 MW) (run_gmlc.jl)
+    pen |    StochD      ImpD    search   on line        VB     ConvD | VB - ImpD gain kept |  q line    q VB forecast | ConvD gap         | MILP: status, gap          | seconds: StochD, sweep, MILP
+  0.100 |  125809.2  125827.1  125883.8  125883.8  125901.6  125900.9 |      74.5       -1% |     697     640      770 | [  -0.98,  -0.98] | OPTIMAL       -0.00%  best | 6, 18, 53
+  0.150 |  118139.7  118184.0  118278.0  118278.0  118367.5  118369.2 |     183.5        1% |    1038     863     1154 | [  -1.77,  -1.77] | OPTIMAL       -0.00%  best | 5, 34, 155
+  0.200 |  112536.2  112644.5  112736.5  112736.5  112789.3  113188.6 |     144.8       73% |    1117    1077     1539 | [  -4.48,  -4.48] | OPTIMAL        0.00%  best | 6, 36, 803
+  0.250 |  108924.9  109061.8  109238.0  109238.0  109254.7  109990.2 |     192.9       79% |    1285    1353     1924 | [  -5.48,  -5.48] | OPTIMAL       -0.00%  best | 16, 63, 648
+  0.300 |  106253.3  106468.6  106493.1  106681.8  106760.4  109059.2 |     291.8       89% |    1439    1480     2308 | [ -49.19, -49.19] | OPTIMAL       -0.00%  best | 22, 82, 755
+  0.350 |  104152.1  104465.8  104501.6  104620.3  104620.7  113070.5 |     154.9       98% |    1553    1538     2693 | [ -52.82, -52.82] | OPTIMAL        0.00%  best | 20, 97, 2267
+  0.400 |  102577.4  102888.1  103081.5  103119.8  103220.1  111763.3 |     331.9       96% |    1543    1605     3078 | [ -51.74, -51.74] | OPTIMAL       -0.00%  best | 7, 51, 1956
+  0.450 |  101344.3  101680.0  101882.0  101990.6  102088.3  110554.5 |     408.2       95% |    1543    1627     3463 | [ -51.31, -51.31] | OPTIMAL        0.00%  best | 7, 61, 3346
+  ImpD: the best caps known, the cheaper of the pattern search over the four caps ('search', started from the minimum 'on line',
+  the sweep along caps proportional to the forecasts) and the incumbent of the SOS1 MILP started from the search ('best' where the
+  MILP improved on it; where gmlc_milp_long.jl reran a point with a longer limit, that run is shown). OPTIMAL: ImpD proven optimal.
+  gain kept: share of ImpD's gain over ConvD that VB keeps. VB is the price-consistent q on the line of proportional caps.
+  Day-ahead lines at a limit somewhere on the sweep at 6 of 8 penetrations (then the split between farms matters).
+  without a start, pen 0.2, SOS1,                      300 s: no feasible point
+  without a start, pen 0.2, big-M + IntegralityFocus,  300 s: no feasible point
+  without a start, pen 0.35, SOS1,                      300 s: no feasible point
+  without a start, pen 0.35, big-M + IntegralityFocus,  300 s: no feasible point
+  Out of sample (all real hours behind the scenarios), $: design, in sample, out of sample ± standard error, shedding probability
+    0.100 StochD                   125809.2   125709.7 ± 445.9   0.000
+    0.100 ConvD                    125900.9   125797.0 ± 449.8   0.000
+    0.100 ImpD (sweep minimum)     125883.8   125780.2 ± 445.3   0.000
+    0.100 VB                       125901.6   125797.0 ± 441.2   0.000
+    0.100 ImpD (MILP incumbent)    125827.1   125727.4 ± 446.5   0.000
+    0.150 StochD                   118139.7   118070.4 ± 582.5   0.000
+    0.150 ConvD                    118369.2   118299.8 ± 600.9   0.000
+    0.150 ImpD (sweep minimum)     118278.0   118212.3 ± 584.3   0.000
+    0.150 VB                       118367.5   118299.9 ± 564.1   0.000
+    0.150 ImpD (MILP incumbent)    118184.0   118117.2 ± 583.2   0.000
+    0.200 StochD                   112536.2   112561.0 ± 656.4   0.000
+    0.200 ConvD                    113188.6   113225.4 ± 699.9   0.000
+    0.200 ImpD (sweep minimum)     112736.5   112763.6 ± 651.9   0.000
+    0.200 VB                       112789.3   112815.2 ± 645.5   0.000
+    0.200 ImpD (MILP incumbent)    112644.5   112671.1 ± 652.0   0.000
+    0.250 StochD                   108924.9   108963.1 ± 682.9   0.000
+    0.250 ConvD                    109990.2   110083.4 ± 779.7   0.000
+    0.250 ImpD (sweep minimum)     109238.0   109277.9 ± 674.3   0.000
+    0.250 VB                       109254.7   109297.7 ± 679.7   0.000
+    0.250 ImpD (MILP incumbent)    109204.0   109243.5 ± 670.0   0.000
+    0.300 StochD                   106253.3   106314.5 ± 693.8   0.000
+    0.300 ConvD                    109059.2   109955.3 ± 1132.3  0.031
+    0.300 ImpD (sweep minimum)     106681.8   106755.5 ± 688.5   0.000
+    0.300 ImpD (cap search)        106493.1   106554.7 ± 687.1   0.000
+    0.300 VB                       106760.4   106861.1 ± 695.8   0.000
+    0.350 StochD                   104152.1   104290.6 ± 699.3   0.000
+    0.350 ConvD                    113070.5   113120.1 ± 2039.9  0.042
+    0.350 ImpD (sweep minimum)     104620.3   104799.0 ± 702.8   0.000
+    0.350 ImpD (cap search)        104501.6   104666.5 ± 695.1   0.000
+    0.350 VB                       104620.7   104800.5 ± 702.2   0.000
+    0.400 StochD                   102577.4   102734.0 ± 704.7   0.000
+    0.400 ConvD                    111763.3   111825.1 ± 2137.5  0.042
+    0.400 ImpD (sweep minimum)     103119.8   103288.2 ± 693.7   0.000
+    0.400 ImpD (cap search)        103081.5   103264.8 ± 702.2   0.000
+    0.400 VB                       103220.1   103401.8 ± 693.8   0.000
+    0.450 StochD                   101344.3   101462.7 ± 711.4   0.000
+    0.450 ConvD                    110554.5   110621.7 ± 2198.5  0.042
+    0.450 ImpD (sweep minimum)     101990.6   102094.3 ± 682.3   0.000
+    0.450 ImpD (cap search)        101882.0   102031.4 ± 697.7   0.000
+    0.450 VB                       102088.3   102213.9 ± 682.0   0.000
+  Ties without offsets (gmlc_ties.jl): caps, tied blocks, best, pro rata, worst (search), worst (exact), exact vertices
+    0.100 forecast   3 |   125899.9   125900.1   125900.9   125900.9 6
+    0.100 best caps  3 |   125827.1   125827.1   125827.1   125827.1 6
+    0.150 forecast   6 |   118369.2   118369.2   118369.2   118369.2 7
+    0.150 best caps  3 |   118184.0   118184.0   118184.1   118184.1 7
+    0.200 forecast   3 |   113188.6   113188.6   113188.6   113188.6 4
+    0.200 best caps  5 |   112644.6   112644.6   112644.6   112644.6 10
+    0.250 forecast   1 |   109990.2   109990.2   109990.5   109990.5 2
+    0.250 best caps  6 |   109163.0   109163.5   109163.5   109163.5 10
+    0.300 forecast   2 |   109059.2   109059.2   109060.3   109060.3 3
+    0.300 best caps  2 |   106468.6   106468.6   106468.6   106468.6 4
+    0.350 forecast   3 |   113070.3   113070.5   113071.6   113071.6 4
+    0.350 best caps  2 |   104465.8   104465.8   104465.8   104465.8 3
+    0.400 forecast   1 |   111763.3   111763.3   111764.4   111764.4 2
+    0.400 best caps  2 |   102888.2   102888.2   102888.2   102888.2 3
+    0.450 forecast   1 |   110554.5   110554.5   110555.6   110555.6 2
+    0.450 best caps  2 |   101680.1   101680.1   101680.1   101680.1 3

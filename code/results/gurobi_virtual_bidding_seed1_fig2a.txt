@@ -1,0 +1,1231 @@
+# Gurobi log of gurobi_virtual_bidding_seed1_fig2a.txt, started 2026-11-26 01:35:26
+
+# == seed 1, Fig2a rho=0.35, penetration 0.2
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [250.2, 250.2] MW, forecast [224.8, 175.2] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:35:43 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:35:43 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xe091304f
+Model has 9641 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [7e+00, 1e+03]
+  RHS range        [1e-04, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.19s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 5.078907e+03, 4778 iterations, 0.18 seconds (0.13 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 5078.90687    0   12          - 5078.90687      -     -    0s
+     0     0 5078.90687    0   12          - 5078.90687      -     -    0s
+     0     2 5078.90687    0   12          - 5078.90687      -     -    0s
+*  171    78              11    5078.9068698 5078.90687  0.00%   150    2s
+
+Explored 195 nodes (31036 simplex iterations) in 3.46 seconds (1.40 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 5078.91 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 5.078906869779e+03, best bound 5.078906869779e+03, gap 0.0000%
+
+User-callback calls 234, time in user-callback 0.00 sec
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [250.2, 250.2] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:35:53 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:35:54 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x779e7fe8
+Model has 9641 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [7e+00, 1e+03]
+  RHS range        [1e+00, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.05s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5520    5.0789069e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5520 iterations and 0.32 seconds (0.29 work units)
+Optimal objective  5.078906870e+03
+
+User-callback calls 35, time in user-callback 0.00 sec
+
+# == seed 1, Fig2a rho=0.35, penetration 0.225
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [281.5, 281.5] MW, forecast [253.0, 197.0] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:36:39 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:36:40 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xb126577c
+Model has 9641 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [8e+00, 1e+03]
+  RHS range        [1e-04, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.19s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 4.572820e+03, 4998 iterations, 0.26 seconds (0.19 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 4572.81987    0   11          - 4572.81987      -     -    0s
+     0     0 4572.81987    0   11          - 4572.81987      -     -    1s
+     0     2 4572.81987    0   11          - 4572.81987      -     -    1s
+*  181    79              11    4572.9526675 4572.82046  0.00%   155    3s
+
+Explored 281 nodes (33070 simplex iterations) in 4.14 seconds (1.69 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 4572.95 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 4.572952667468e+03, best bound 4.572952667468e+03, gap 0.0000%
+
+User-callback calls 241, time in user-callback 0.00 sec
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [281.5, 281.5] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:36:47 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:36:47 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x139ef3de
+Model has 9641 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [8e+00, 1e+03]
+  RHS range        [3e-01, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.09s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5713    4.5728199e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5713 iterations and 0.49 seconds (0.32 work units)
+Optimal objective  4.572819872e+03
+
+User-callback calls 35, time in user-callback 0.00 sec
+
+# == seed 1, Fig2a rho=0.35, penetration 0.25
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [312.8, 312.8] MW, forecast [281.1, 218.9] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:37:32 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:37:32 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xc7f66aa7
+Model has 9641 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [9e+00, 1e+03]
+  RHS range        [1e-04, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.17s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 4.073416e+03, 4566 iterations, 0.22 seconds (0.15 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 4073.41566    0   11          - 4073.41566      -     -    0s
+     0     0 4073.41566    0   11          - 4073.41566      -     -    0s
+     0     2 4073.41566    0   11          - 4073.41566      -     -    1s
+   261    82 4202.70653   18    8          - 4073.95928      -   110    5s
+*  360    70              17    4211.8747355 4074.34225  3.27%  96.1    5s
+*  375    70              15    4076.0277881 4076.02779  0.00%  96.0    5s
+
+Explored 391 nodes (41362 simplex iterations) in 6.34 seconds (2.10 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 4076.03 4211.87 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 4.076027788099e+03, best bound 4.076027788099e+03, gap 0.0000%
+
+User-callback calls 231, time in user-callback 0.00 sec
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [312.8, 312.8] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:37:43 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:37:43 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x553d9b3a
+Model has 9641 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [9e+00, 1e+03]
+  RHS range        [4e-01, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.05s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    4964    4.0734157e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 4964 iterations and 0.29 seconds (0.25 work units)
+Optimal objective  4.073415661e+03
+
+User-callback calls 35, time in user-callback 0.00 sec
+
+# == seed 1, Fig2a rho=0.35, penetration 0.275
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [344.1, 344.1] MW, forecast [309.2, 240.8] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:38:28 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:38:28 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x02f740a2
+Model has 9641 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [1e+01, 1e+03]
+  RHS range        [1e-04, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.21s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 3.584742e+03, 5016 iterations, 0.38 seconds (0.19 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 3584.74245    0   11          - 3584.74245      -     -    0s
+     0     0 3584.74245    0   11          - 3584.74245      -     -    0s
+     0     2 3584.74245    0   11          - 3584.74245      -     -    1s
+*  415   127              18    4013.8236861 3585.15483  10.7%  82.3    4s
+*  437   131              14    3587.1336945 3585.15483  0.06%  79.7    4s
+
+Explored 597 nodes (40364 simplex iterations) in 5.54 seconds (1.94 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 3587.13 4013.82 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 3.587133694483e+03, best bound 3.587133694483e+03, gap 0.0000%
+
+User-callback calls 253, time in user-callback 0.00 sec
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [344.1, 344.1] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:38:37 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:38:37 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0xb7a2e883
+Model has 9641 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [1e+01, 1e+03]
+  RHS range        [3e+00, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.06s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5771    3.5847425e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5771 iterations and 0.43 seconds (0.39 work units)
+Optimal objective  3.584742451e+03
+
+User-callback calls 36, time in user-callback 0.00 sec
+
+# == seed 1, Fig2a rho=0.35, penetration 0.3
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [375.3, 375.3] MW, forecast [337.3, 262.7] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:39:23 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:39:24 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xc0e83b51
+Model has 9641 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [1e+01, 1e+03]
+  RHS range        [1e-04, 1e+03]
+
+Presolve removed 2042 rows and 2008 columns
+Presolve time: 0.28s
+Presolved: 14382 rows, 14726 columns, 52185 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14726 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 3.102574e+03, 4671 iterations, 0.42 seconds (0.16 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 3102.57368    0   13          - 3102.57368      -     -    1s
+     0     0 3102.57368    0   13          - 3102.57368      -     -    1s
+     0     2 3102.57368    0   13          - 3102.57368      -     -    1s
+   220   128 3239.58658   17    7          - 3102.57368      -  97.9    5s
+*  801   187              17    3128.7851773 3103.98562  0.79%  67.1    9s
+   816   162     cutoff   19      3128.78518 3104.38928  0.78%  66.9   10s
+*  868   140              14    3105.5191329 3105.51913  0.00%  64.1   10s
+
+Explored 937 nodes (61198 simplex iterations) in 11.28 seconds (2.69 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 3105.52 3128.79 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 3.105519132920e+03, best bound 3.105519132920e+03, gap 0.0000%
+
+User-callback calls 292, time in user-callback 0.00 sec
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [375.3, 375.3] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:39:38 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:39:38 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x4de68b26
+Model has 9641 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [1e+01, 1e+03]
+  RHS range        [1e+00, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.07s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5454    3.1025737e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 5454 iterations and 0.33 seconds (0.30 work units)
+Optimal objective  3.102573681e+03
+
+User-callback calls 35, time in user-callback 0.00 sec
+
+# == seed 1, Fig2a rho=0.35, penetration 0.325
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [406.6, 406.6] MW, forecast [365.4, 284.6] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:40:21 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:40:22 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xce718f08
+Model has 9641 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [1e+01, 1e+03]
+  RHS range        [1e-04, 1e+03]
+
+Presolve removed 2041 rows and 2007 columns
+Presolve time: 0.19s
+Presolved: 14383 rows, 14727 columns, 52187 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14727 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 2.623310e+03, 4536 iterations, 0.24 seconds (0.15 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2623.30982    0   13          - 2623.30982      -     -    0s
+     0     0 2623.30982    0   13          - 2623.30982      -     -    0s
+     0     2 2623.30982    0   13          - 2623.30982      -     -    0s
+   431   169 3317.13133   27    6          - 2623.31037      -  96.7    5s
+*  674   172              16    2629.3926763 2624.58169  0.18%  86.5    6s
+
+Explored 855 nodes (63511 simplex iterations) in 7.51 seconds (2.74 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 2629.39 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 2.629392676312e+03, best bound 2.629392676312e+03, gap 0.0000%
+
+User-callback calls 275, time in user-callback 0.00 sec
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [406.6, 406.6] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:40:34 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:40:35 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x8593bdac
+Model has 9641 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [1e+01, 1e+03]
+  RHS range        [9e-01, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.13s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    5121    2.6233098e+03   0.000000e+00   0.000000e+00      1s
+
+Solved in 5121 iterations and 1.21 seconds (0.28 work units)
+Optimal objective  2.623309823e+03
+
+User-callback calls 35, time in user-callback 0.00 sec
+
+# == seed 1, Fig2a rho=0.35, penetration 0.35
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [437.9, 437.9] MW, forecast [393.5, 306.5] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:41:23 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:41:23 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xd6aad321
+Model has 9641 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [1e+01, 1e+03]
+  RHS range        [1e-04, 1e+03]
+
+Presolve removed 2041 rows and 2007 columns
+Presolve time: 0.21s
+Presolved: 14383 rows, 14727 columns, 52187 nonzeros
+Presolved model has 143 SOS constraint(s)
+Variable types: 14727 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 2.149963e+03, 4508 iterations, 0.26 seconds (0.16 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2149.96336    0   12          - 2149.96336      -     -    0s
+     0     0 2149.96336    0   12          - 2149.96336      -     -    0s
+     0     2 2149.96336    0   12          - 2149.96336      -     -    1s
+   489   123 infeasible   33               - 2151.88545      -  77.3    5s
+* 1185   152              24    2200.7016160 2170.50015  1.37%  74.1    9s
+  1219    38     cutoff   18      2200.70162 2170.50015  1.37%  73.2   10s
+
+Explored 1414 nodes (94714 simplex iterations) in 11.24 seconds (2.99 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 2200.7 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 2.200701616036e+03, best bound 2.200701616036e+03, gap 0.0000%
+
+User-callback calls 295, time in user-callback 0.00 sec
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [437.9, 437.9] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:41:41 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:41:42 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x9ea5ce91
+Model has 9641 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [1e+01, 1e+03]
+  RHS range        [2e+00, 4e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.33s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    4955    2.1499634e+03   0.000000e+00   0.000000e+00      1s
+
+Solved in 4955 iterations and 1.41 seconds (0.26 work units)
+Optimal objective  2.149963363e+03
+
+User-callback calls 35, time in user-callback 0.00 sec
+
+# == seed 1, Fig2a rho=0.35, penetration 0.375
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [469.2, 469.2] MW, forecast [421.6, 328.4] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:42:32 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:42:32 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x7b84a27d
+Model has 9641 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [1e+01, 1e+03]
+  RHS range        [1e-04, 1e+03]
+
+Presolve removed 2041 rows and 2006 columns
+Presolve time: 0.16s
+Presolved: 14383 rows, 14728 columns, 52188 nonzeros
+Presolved model has 144 SOS constraint(s)
+Variable types: 14728 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 1.682676e+03, 4621 iterations, 0.36 seconds (0.15 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1682.67608    0   12          - 1682.67608      -     -    0s
+     0     0 1682.67608    0   12          - 1682.67608      -     -    0s
+     0     2 1682.67608    0   12          - 1682.67608      -     -    1s
+  1360   160 infeasible   30               - 1712.33528      -  54.9    5s
+* 2389   236              25    3095.1827678 1747.92657  43.5%  68.8    7s
+* 2534   199              24    1959.3257270 1750.94386  10.6%  67.9    8s
+* 2723    77              23    1905.8869917 1767.53909  7.26%  64.3    8s
+
+Explored 2833 nodes (180653 simplex iterations) in 8.74 seconds (4.59 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 3: 1905.89 1959.33 3095.18 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 1.905886991674e+03, best bound 1.905886991674e+03, gap 0.0000%
+
+User-callback calls 337, time in user-callback 0.00 sec
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [469.2, 469.2] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:42:45 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:42:46 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x048af198
+Model has 9641 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [1e+01, 1e+03]
+  RHS range        [1e+00, 5e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.23s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    4984    1.6826761e+03   0.000000e+00   0.000000e+00      1s
+
+Solved in 4984 iterations and 1.28 seconds (0.25 work units)
+Optimal objective  1.682676078e+03
+
+User-callback calls 35, time in user-callback 0.00 sec
+
+# == seed 1, Fig2a rho=0.35, penetration 0.4
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [500.5, 500.5] MW, forecast [449.7, 350.3] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:43:48 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:43:48 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0x6100493b
+Model has 9641 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [1e+01, 1e+03]
+  RHS range        [1e-04, 1e+03]
+
+Presolve removed 2041 rows and 2006 columns
+Presolve time: 0.27s
+Presolved: 14383 rows, 14728 columns, 52188 nonzeros
+Presolved model has 144 SOS constraint(s)
+Variable types: 14728 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 1.298951e+03, 4479 iterations, 0.22 seconds (0.14 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1298.95051    0   12          - 1298.95051      -     -    1s
+     0     0 1298.95051    0   12          - 1298.95051      -     -    1s
+     0     2 1298.95051    0   12          - 1298.95051      -     -    1s
+   403   126 infeasible   10               - 1299.35282      -  65.6    5s
+* 1093   194              23    1712.7905413 1321.47742  22.8%  73.1    8s
+  1470    44 infeasible   18      1712.79054 1367.56774  20.2%  62.0   10s
+* 1630     0              25    1683.7152715 1388.44562  17.5%  58.1   10s
+
+Explored 1639 nodes (99479 simplex iterations) in 11.52 seconds (3.24 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 1683.72 1712.79 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 1.683715271546e+03, best bound 1.683715271546e+03, gap 0.0000%
+
+User-callback calls 295, time in user-callback 0.00 sec
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [500.5, 500.5] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:44:03 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:44:03 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0xf279b386
+Model has 9641 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [1e+01, 1e+03]
+  RHS range        [1e+00, 5e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.07s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    4917    1.2989505e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 4917 iterations and 0.35 seconds (0.23 work units)
+Optimal objective  1.298950508e+03
+
+User-callback calls 35, time in user-callback 0.00 sec
+
+# == seed 1, Fig2a rho=0.35, penetration 0.425
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [531.7, 531.7] MW, forecast [477.8, 372.2] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:45:04 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:45:04 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xd7d2df60
+Model has 9641 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [1e+01, 1e+03]
+  RHS range        [1e-04, 1e+03]
+
+Presolve removed 2041 rows and 2006 columns
+Presolve time: 0.24s
+Presolved: 14383 rows, 14728 columns, 52188 nonzeros
+Presolved model has 144 SOS constraint(s)
+Variable types: 14728 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 1.033645e+03, 4224 iterations, 0.24 seconds (0.12 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1033.64537    0   12          - 1033.64537      -     -    0s
+     0     0 1033.64537    0   12          - 1033.64537      -     -    0s
+     0     2 1033.64537    0   12          - 1033.64537      -     -    1s
+  1078   221 infeasible   15               - 1050.14183      -  57.4    5s
+* 1845   230              25    1458.8904895 1076.73949  26.2%  63.5    6s
+
+Explored 2391 nodes (134482 simplex iterations) in 8.23 seconds (4.22 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 1458.89 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 1.458890489507e+03, best bound 1.458890489507e+03, gap 0.0000%
+
+User-callback calls 330, time in user-callback 0.00 sec
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [531.7, 531.7] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:45:16 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:45:16 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x7e7f94e8
+Model has 9641 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [1e+01, 1e+03]
+  RHS range        [4e+00, 5e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.13s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    4712    1.0336454e+03   0.000000e+00   0.000000e+00      1s
+
+Solved in 4712 iterations and 0.61 seconds (0.20 work units)
+Optimal objective  1.033645374e+03
+
+User-callback calls 35, time in user-callback 0.00 sec
+
+# == seed 1, Fig2a rho=0.35, penetration 0.45
+
+# ImpD MILP (sos1): 39 blocks, 100 scenarios, wind capacity [563.0, 563.0] MW, forecast [505.9, 394.1] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:46:28 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter PreSOS1BigM to value 0
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:46:28 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Set parameter PreSOS1BigM to value 0
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+MIPGap  1e-07
+Method  1
+LogToConsole  0
+PreSOS1BigM  0
+
+Optimize a model with 16424 rows, 16734 columns and 58350 nonzeros (Min)
+Model fingerprint: 0xf073b308
+Model has 9641 linear objective coefficients
+Model has 150 SOS constraints
+Variable types: 16734 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [1e+01, 1e+03]
+  RHS range        [1e-04, 1e+03]
+
+Presolve removed 2041 rows and 2006 columns
+Presolve time: 0.47s
+Presolved: 14383 rows, 14728 columns, 52188 nonzeros
+Presolved model has 144 SOS constraint(s)
+Variable types: 14728 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 8.526179e+02, 4460 iterations, 0.45 seconds (0.14 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  852.61788    0   10          -  852.61788      -     -    1s
+     0     0  852.61788    0   10          -  852.61788      -     -    1s
+     0     2  852.61788    0   10          -  852.61788      -     -    2s
+   583   162  857.65815    9   28          -  855.06350      -  61.3    5s
+  1514   239 infeasible   24               -  884.07463      -  75.6   10s
+* 1953   240              27    7665.5290452  908.72104  88.1%  80.0   12s
+  2168   251 4798.11911   27    7 7665.52905  921.98555  88.0%  84.1   15s
+* 2553   234              27    1297.5501357  921.98555  28.9%  85.0   17s
+
+Explored 2881 nodes (228461 simplex iterations) in 18.29 seconds (6.78 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 1297.55 7665.53 
+
+Optimal solution found (tolerance 1.00e-07)
+Best objective 1.297550135696e+03, best bound 1.297550135696e+03, gap 0.0000%
+
+User-callback calls 333, time in user-callback 0.00 sec
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [563.0, 563.0] MW
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:46:50 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Thu Nov 26 01:46:50 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed1_fig2a.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x6623d3e8
+Model has 9641 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [1e+01, 1e+03]
+  RHS range        [4e+00, 6e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.15s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    4863    8.5261788e+02   0.000000e+00   0.000000e+00      1s
+
+Solved in 4863 iterations and 0.72 seconds (0.21 work units)
+Optimal objective  8.526178843e+02
+
+User-callback calls 36, time in user-callback 0.00 sec

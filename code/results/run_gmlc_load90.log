@@ -1,0 +1,122 @@
+Academic license - for non-commercial use only - expires 2027-01-15
+  Activating project at `C:\Users\eduardosalaz\MESIO\OSME\project\code`
+
+================ RTS-GMLC, penetration 0.1
+  demand 7695 MW, forecast 770 MW, installed 1762 MW | ConvD 125900.9 (3.9 s) | StochD 125809.2 (6.0 s)
+  sweep (18 s, 67 points): minimum 125883.8 at q = 697 | VB 125901.6 at q = 639.8 (1 consistent sets) | day-ahead congestion at 0 of 49 grid points
+  gap range: ConvD [-0.98, -0.98], sweep minimum [-0.77, -0.77]
+  cap search (3 s, 49 evaluations): 125883.8 at caps 32.0/247.0/188.0/230.0 (on the line: 125883.8 at 32.0/247.0/188.0/230.0)
+  ImpD MILP, SOS1, warm start: OPTIMAL after 53 s, incumbent 125827.1, bound 125832.2, gap -0.00%, caps 104.0/83.0/481.0/0.0
+  StochD                 in sample  125809.2 | on the 620 real hours  125709.7 ± 445.9, load shed in 0.0% of them
+  ConvD                  in sample  125900.9 | on the 620 real hours  125797.0 ± 449.8, load shed in 0.0% of them
+  ImpD (sweep minimum)   in sample  125883.8 | on the 620 real hours  125780.2 ± 445.3, load shed in 0.0% of them
+  VB                     in sample  125901.6 | on the 620 real hours  125797.0 ± 441.2, load shed in 0.0% of them
+  ImpD (MILP incumbent)  in sample  125827.1 | on the 620 real hours  125727.4 ± 446.5, load shed in 0.0% of them
+  ties at the forecast     :  3 tied blocks | best 125899.9, pro rata 125900.1, worst by search 125900.9 (6 vertices, stable) | exact: 125900.9, 6 vertices, dimension 3, 22 LPs, 2.4 s
+  ties at the best caps    :  3 tied blocks | best 125883.8, pro rata 125883.8, worst by search 125883.8 (4 vertices, stable) | exact: 125883.8, 4 vertices, dimension 3, 16 LPs, 0.1 s
+
+================ RTS-GMLC, penetration 0.15
+  demand 7695 MW, forecast 1154 MW, installed 2643 MW | ConvD 118369.2 (0.8 s) | StochD 118139.7 (4.7 s)
+  sweep (34 s, 91 points): minimum 118278.0 at q = 1038 | VB 118367.5 at q = 862.7 (1 consistent sets) | day-ahead congestion at 0 of 73 grid points
+  gap range: ConvD [-1.77, -1.77], sweep minimum [-1.03, -1.03]
+  cap search (5 s, 49 evaluations): 118278.0 at caps 48.0/368.0/280.0/343.0 (on the line: 118278.0 at 48.0/368.0/280.0/343.0)
+  ImpD MILP, SOS1, warm start: OPTIMAL after 155 s, incumbent 118184.0, bound 118188.4, gap -0.00%, caps 156.0/276.0/501.0/0.0
+  StochD                 in sample  118139.7 | on the 620 real hours  118070.4 ± 582.5, load shed in 0.0% of them
+  ConvD                  in sample  118369.2 | on the 620 real hours  118299.8 ± 600.9, load shed in 0.0% of them
+  ImpD (sweep minimum)   in sample  118278.0 | on the 620 real hours  118212.3 ± 584.3, load shed in 0.0% of them
+  VB                     in sample  118367.5 | on the 620 real hours  118299.9 ± 564.1, load shed in 0.0% of them
+  ImpD (MILP incumbent)  in sample  118184.0 | on the 620 real hours  118117.2 ± 583.2, load shed in 0.0% of them
+  ties at the forecast     :  6 tied blocks | best 118369.2, pro rata 118369.2, worst by search 118369.2 (7 vertices, stable) | exact: 118369.2, 7 vertices, dimension 6, 28 LPs, 0.2 s
+  ties at the best caps    :  6 tied blocks | best 118278.0, pro rata 118278.0, worst by search 118278.0 (7 vertices, stable) | exact: 118278.0, 7 vertices, dimension 6, 28 LPs, 0.2 s
+
+================ RTS-GMLC, penetration 0.2
+  demand 7695 MW, forecast 1539 MW, installed 3524 MW | ConvD 113188.6 (0.7 s) | StochD 112536.2 (6.1 s)
+  sweep (36 s, 114 points): minimum 112736.5 at q = 1117 | VB 112789.3 at q = 1076.6 (1 consistent sets) | day-ahead congestion at 19 of 97 grid points
+  gap range: ConvD [-4.48, -4.48], sweep minimum [-0.31, -0.31]
+  cap search (4 s, 49 evaluations): 112736.5 at caps 52.0/396.0/301.0/369.0 (on the line: 112736.5 at 52.0/396.0/301.0/369.0)
+  ImpD MILP, SOS1, warm start: OPTIMAL after 803 s, incumbent 112644.5, bound 112648.8, gap 0.00%, caps 68.0/0.0/495.0/548.0
+  ImpD MILP, SOS1, no start: no feasible point after 301 s, incumbent NaN, bound NaN
+  ImpD MILP, big-M + IntegralityFocus, no start: no feasible point after 301 s, incumbent NaN, bound NaN
+  ImpD MILP, big-M + IntegralityFocus, warm start: TIME_LIMIT after 301 s, incumbent 112710.2, bound 112591.4
+  StochD                 in sample  112536.2 | on the 620 real hours  112561.0 ± 656.4, load shed in 0.0% of them
+  ConvD                  in sample  113188.6 | on the 620 real hours  113225.4 ± 699.9, load shed in 0.0% of them
+  ImpD (sweep minimum)   in sample  112736.5 | on the 620 real hours  112763.6 ± 651.9, load shed in 0.0% of them
+  VB                     in sample  112789.3 | on the 620 real hours  112815.2 ± 645.5, load shed in 0.0% of them
+  ImpD (MILP incumbent)  in sample  112644.5 | on the 620 real hours  112671.1 ± 652.0, load shed in 0.0% of them
+  ties at the forecast     :  3 tied blocks | best 113188.6, pro rata 113188.6, worst by search 113188.6 (4 vertices, stable) | exact: 113188.6, 4 vertices, dimension 3, 13 LPs, 0.2 s
+  ties at the best caps    :  6 tied blocks | best 112736.5, pro rata 112736.5, worst by search 112736.5 (7 vertices, stable) | exact: 112736.5, 7 vertices, dimension 6, 27 LPs, 0.4 s
+
+================ RTS-GMLC, penetration 0.25
+  demand 7695 MW, forecast 1924 MW, installed 4405 MW | ConvD 109990.2 (1.3 s) | StochD 108924.9 (16.0 s)
+  sweep (63 s, 139 points): minimum 109238.0 at q = 1285 | VB 109254.7 at q = 1352.6 (1 consistent sets) | day-ahead congestion at 43 of 121 grid points
+  gap range: ConvD [-5.48, -5.48], sweep minimum [0.29, 0.29]
+  cap search (4 s, 49 evaluations): 109238.0 at caps 59.0/455.0/346.0/424.0 (on the line: 109238.0 at 59.0/455.0/346.0/424.0)
+  ImpD MILP, SOS1, warm start: TIME_LIMIT after 901 s, incumbent 109204.0, bound 108961.4, gap 0.23%, caps 260.0/0.0/421.0/551.0
+  StochD                 in sample  108924.9 | on the 620 real hours  108963.1 ± 682.9, load shed in 0.0% of them
+  ConvD                  in sample  109990.2 | on the 620 real hours  110083.4 ± 779.7, load shed in 0.0% of them
+  ImpD (sweep minimum)   in sample  109238.0 | on the 620 real hours  109277.9 ± 674.3, load shed in 0.0% of them
+  VB                     in sample  109254.7 | on the 620 real hours  109297.7 ± 679.7, load shed in 0.0% of them
+  ImpD (MILP incumbent)  in sample  109204.0 | on the 620 real hours  109243.5 ± 670.0, load shed in 0.0% of them
+  ties at the forecast     :  1 tied blocks | best 109990.2, pro rata 111303.7, worst by search 111303.7 (2 vertices, stable) | exact: 111303.7, 2 vertices, dimension 1, 5 LPs, 0.1 s
+  ties at the best caps    :  6 tied blocks | best 109236.4, pro rata 109236.4, worst by search 109249.1 (12 vertices, stable) | exact: 109249.1, 13 vertices, dimension 6, 135 LPs, 1.0 s
+
+================ RTS-GMLC, penetration 0.3
+  demand 7695 MW, forecast 2308 MW, installed 5285 MW | ConvD 109059.2 (1.6 s) | StochD 106253.3 (22.5 s)
+  sweep (82 s, 163 points): minimum 106681.8 at q = 1439 | VB 106760.4 at q = 1479.7 (1 consistent sets) | day-ahead congestion at 67 of 145 grid points
+  gap range: ConvD [-49.19, -49.19], sweep minimum [0.49, 0.49]
+  cap search (15 s, 137 evaluations): 106493.1 at caps 36.0/495.0/468.0/421.0 (on the line: 106681.8 at 66.0/510.0/388.0/475.0)
+  ImpD MILP, SOS1, warm start: TIME_LIMIT after 901 s, incumbent 106493.1, bound 106308.7, gap 0.18%, caps 36.0/495.0/468.0/421.0
+  StochD                 in sample  106253.3 | on the 620 real hours  106314.5 ± 693.8, load shed in 0.0% of them
+  ConvD                  in sample  109059.2 | on the 620 real hours  109955.3 ± 1132.3, load shed in 3.1% of them
+  ImpD (sweep minimum)   in sample  106681.8 | on the 620 real hours  106755.5 ± 688.5, load shed in 0.0% of them
+  ImpD (cap search)      in sample  106493.1 | on the 620 real hours  106554.7 ± 687.1, load shed in 0.0% of them
+  VB                     in sample  106760.4 | on the 620 real hours  106861.1 ± 695.8, load shed in 0.0% of them
+  ties at the forecast     :  2 tied blocks | best 109059.2, pro rata 121339.9, worst by search 121340.0 (4 vertices, stable) | exact: 121340.0, 5 vertices, dimension 2, 12 LPs, 0.2 s
+  ties at the best caps    :  4 tied blocks | best 106493.1, pro rata 106493.1, worst by search 106493.1 (4 vertices, stable) | exact: 106493.1, 8 vertices, dimension 4, 31 LPs, 0.4 s
+
+================ RTS-GMLC, penetration 0.35
+  demand 7695 MW, forecast 2693 MW, installed 6166 MW | ConvD 113070.5 (1.3 s) | StochD 104152.1 (20.1 s)
+  sweep (97 s, 224 points): minimum 104620.3 at q = 1553 | VB 104620.7 at q = 1537.6 (3 consistent sets) | day-ahead congestion at 91 of 169 grid points
+  gap range: ConvD [-52.82, -52.82], sweep minimum [-1.76, -1.76]
+  cap search (9 s, 89 evaluations): 104501.6 at caps 37.0/544.0/458.0/511.0 (on the line: 104620.3 at 72.0/550.0/418.0/513.0)
+  ImpD MILP, SOS1, warm start: TIME_LIMIT after 901 s, incumbent 104501.6, bound 104197.1, gap 0.29%, caps 37.0/544.0/458.0/511.0
+  ImpD MILP, SOS1, no start: no feasible point after 300 s, incumbent NaN, bound NaN
+  ImpD MILP, big-M + IntegralityFocus, no start: no feasible point after 301 s, incumbent NaN, bound NaN
+  ImpD MILP, big-M + IntegralityFocus, warm start: TIME_LIMIT after 302 s, incumbent 104476.8, bound 104176.2
+  StochD                 in sample  104152.1 | on the 620 real hours  104290.6 ± 699.3, load shed in 0.0% of them
+  ConvD                  in sample  113070.5 | on the 620 real hours  113120.1 ± 2039.9, load shed in 4.2% of them
+  ImpD (sweep minimum)   in sample  104620.3 | on the 620 real hours  104799.0 ± 702.8, load shed in 0.0% of them
+  ImpD (cap search)      in sample  104501.6 | on the 620 real hours  104666.5 ± 695.1, load shed in 0.0% of them
+  VB                     in sample  104620.7 | on the 620 real hours  104800.5 ± 702.2, load shed in 0.0% of them
+  ties at the forecast     :  3 tied blocks | best 113070.3, pro rata 136799.4, worst by search 136799.4 (4 vertices, stable) | exact: 136799.4, 6 vertices, dimension 3, 22 LPs, 0.4 s
+  ties at the best caps    :  2 tied blocks | best 104501.6, pro rata 104501.6, worst by search 104501.6 (5 vertices, stable) | exact: 104501.6, 4 vertices, dimension 2, 11 LPs, 0.2 s
+
+================ RTS-GMLC, penetration 0.4
+  demand 7695 MW, forecast 3078 MW, installed 7047 MW | ConvD 111763.3 (1.1 s) | StochD 102577.4 (7.5 s)
+  sweep (51 s, 211 points): minimum 103119.8 at q = 1543 | VB 103220.1 at q = 1604.6 (1 consistent sets) | day-ahead congestion at 115 of 193 grid points
+  gap range: ConvD [-51.74, -51.74], sweep minimum [0.69, 0.69]
+  cap search (10 s, 145 evaluations): 103081.5 at caps 91.0/608.0/426.0/482.0 (on the line: 103119.8 at 71.0/547.0/416.0/509.0)
+  ImpD MILP, SOS1, warm start: TIME_LIMIT after 901 s, incumbent 103081.5, bound 102595.1, gap 0.47%, caps 91.0/608.0/426.0/482.0
+  StochD                 in sample  102577.4 | on the 620 real hours  102734.0 ± 704.7, load shed in 0.0% of them
+  ConvD                  in sample  111763.3 | on the 620 real hours  111825.1 ± 2137.5, load shed in 4.2% of them
+  ImpD (sweep minimum)   in sample  103119.8 | on the 620 real hours  103288.2 ± 693.7, load shed in 0.0% of them
+  ImpD (cap search)      in sample  103081.5 | on the 620 real hours  103264.8 ± 702.2, load shed in 0.0% of them
+  VB                     in sample  103220.1 | on the 620 real hours  103401.8 ± 693.8, load shed in 0.0% of them
+  ties at the forecast     :  1 tied blocks | best 111763.3, pro rata 133550.7, worst by search 133550.7 (2 vertices, stable) | exact: 133550.7, 2 vertices, dimension 1, 5 LPs, 0.1 s
+  ties at the best caps    :  4 tied blocks | best 103081.5, pro rata 103081.5, worst by search 103081.5 (6 vertices, stable) | exact: 103081.5, 5 vertices, dimension 4, 12 LPs, 0.1 s
+
+================ RTS-GMLC, penetration 0.45
+  demand 7695 MW, forecast 3463 MW, installed 7928 MW | ConvD 110554.5 (0.7 s) | StochD 101344.3 (6.6 s)
+  sweep (61 s, 283 points): minimum 101990.6 at q = 1543 | VB 102088.3 at q = 1626.6 (3 consistent sets) | day-ahead congestion at 139 of 217 grid points
+  gap range: ConvD [-51.31, -51.31], sweep minimum [1.28, 1.28]
+  cap search (3 s, 65 evaluations): 101882.0 at caps 112.0/547.0/416.0/509.0 (on the line: 101990.6 at 71.0/547.0/416.0/509.0)
+  ImpD MILP, SOS1, warm start: TIME_LIMIT after 900 s, incumbent 101882.0, bound 101402.8, gap 0.47%, caps 112.0/547.0/416.0/509.0
+  StochD                 in sample  101344.3 | on the 620 real hours  101462.7 ± 711.4, load shed in 0.0% of them
+  ConvD                  in sample  110554.5 | on the 620 real hours  110621.7 ± 2198.5, load shed in 4.2% of them
+  ImpD (sweep minimum)   in sample  101990.6 | on the 620 real hours  102094.3 ± 682.3, load shed in 0.0% of them
+  ImpD (cap search)      in sample  101882.0 | on the 620 real hours  102031.4 ± 697.7, load shed in 0.0% of them
+  VB                     in sample  102088.3 | on the 620 real hours  102213.9 ± 682.0, load shed in 0.0% of them
+  ties at the forecast     :  1 tied blocks | best 110554.5, pro rata 130458.3, worst by search 130458.3 (2 vertices, stable) | exact: 130458.3, 2 vertices, dimension 1, 5 LPs, 0.1 s
+  ties at the best caps    :  3 tied blocks | best 101882.0, pro rata 101882.0, worst by search 101882.0 (4 vertices, stable) | exact: 101882.0, 4 vertices, dimension 3, 15 LPs, 0.1 s
+
+Wrote results/gmlc_*_load90.csv

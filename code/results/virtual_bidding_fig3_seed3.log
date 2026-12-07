@@ -1,0 +1,87 @@
+Set parameter Username
+Set parameter LicenseID to value 2766417
+Academic license - for non-commercial use only - expires 2027-01-15
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_virtual_bidding_seed3_fig3.txt"
+Set parameter Method to value 1
+  Activating project at `C:\Users\eduardosalaz\MESIO\OSME\project\code`
+
+== Fig3 rho=0.75 congested: two-cap grid, 21 x 21 (restricted version: virtual bids at the wind buses only)
+    pen |   StochD    ConvD gap range         |     ImpD gap range         | grid min          | min|gap| at caps             cost | frontier
+  0.100 |   7405.4   7406.3 [  -0.20,  -0.20] |   7405.4 [  -0.20,  -0.19] |   7405.4          |    0.082  113.0 /   75.3   7406.5 | 12 points, 0 with zero  (107 s)
+  0.125 |   6828.3   6836.3 [  -0.28,  -0.28] |   6828.9 [  -0.00,   0.01] |   6829.0          |    0.007  141.2 /   86.3   6830.4 | 1 points, 0 with zero  (114 s)
+  0.150 |   6263.7   6294.6 [  -0.71,  -0.71] |   6271.8 [   0.15,   0.16] |   6271.9          |    0.019  169.4 /   94.1   6274.5 | 15 points, 0 with zero  (110 s)
+  0.175 |   5714.3   5853.5 [  -2.68,  -2.68] |   5729.6 [  -0.03,  -0.03] |   5730.5          |    0.010  153.8 /  153.8   5730.9 | 2 points, 0 with zero  (125 s)
+  0.200 |   5176.6   5672.8 [  -4.51,  -4.51] |   5195.4 [  -0.02,   0.38] |   5196.8          |    0.011   87.9 /  238.5   5198.7 | 1 points, 0 with zero  (170 s)
+  0.225 |   4654.9   5707.6 [  -6.74,  -6.74] |   4685.1 [   0.39,   0.53] |   4685.4          |    0.037  113.0 /  240.0   4701.0 | 8 points, 0 with zero  (123 s)
+  0.250 |   4144.8   4933.1 [  -7.04,  -7.04] |   4225.1 [   1.90,   2.02] |   4227.9          |    0.053  125.5 /  266.7   4354.3 | 6 points, 0 with zero  (67 s)
+  0.275 |   3642.4   4209.6 [  -7.57,  -7.57] |   3912.5 [   5.16,   5.28] |   3919.8          |    0.096  172.6 /  276.1   4363.8 | 16 points, 0 with zero  (77 s)
+  0.300 |   3154.3   3857.1 [  -8.47,  -8.47] |   3632.9 [  -4.00,  -3.83] |   3637.9          |    0.104  150.6 /  338.9   3946.8 | 43 points, 0 with zero  (101 s)
+  0.325 |   2690.6   3550.5 [ -10.00, -10.00] |   3245.9 [  -2.53,  -2.35] |   3248.0          |    0.298  367.1 /  163.2   3346.5 | 30 points, 0 with zero  (93 s)
+  0.350 |   2236.1   3364.2 [ -11.39, -11.39] |   2916.8 [  -2.36,  -2.21] |   2919.1          |    0.152  131.8 /  439.3   2951.7 | 29 points, 0 with zero  (82 s)
+  0.375 |   1790.2   3485.8 [ -18.44, -18.44] |   2612.2 [  -2.01,  -2.01] |   2616.3          |    0.305  164.7 /  470.7   2658.1 | 28 points, 0 with zero  (72 s)
+  0.400 |   1420.5   4157.9 [ -26.13, -26.13] |   2371.8 [  -0.45,  -0.45] |   2379.5          |    0.494  401.6 /  251.0   2417.7 | 1 points, 0 with zero  (67 s)
+
+Wrote virtual_sweep_<case>.csv and virtual_summary_<case>.csv

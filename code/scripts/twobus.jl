@@ -6,20 +6,7 @@ Run: julia twobus.jl
 
 include(joinpath(@__DIR__, "..", "src", "replication.jl"))
 
-sys::System = System(;
-    nnodes = 2, ref = 1,
-    lines  = [Line(1, 2, 1 / 0.13, 100.0)],
-    # Table 1. Only G1 is flexible: sells balancing energy at 40, buys back at 34.
-    blocks = [Block(1, 1, 100.0, 35.0, 40.0, 34.0),
-              Block(2, 1, 110.0, 30.0, 30.0, 30.0),
-              Block(3, 2, 50.0, 10.0, 10.0, 10.0)],
-    Rup = [20.0, 0.0, 0.0], Rdn = [40.0, 0.0, 0.0],
-    demand = [80.0, 90.0],
-    wind = [Wind(1, 50.0)],
-    W = [50.0 10.0],            # scenarios high, low
-    prob = [0.6, 0.4],
-    voll = 200.0,
-)
+sys::System = twobus_system()   # Fig. 1 and Table 1, defined in src/data.jl
 
 # Paper values: (G1, G2, G3, WP day-ahead), (total, day-ahead, balancing, curtailment)
 paper_tables_2_3 = Dict(

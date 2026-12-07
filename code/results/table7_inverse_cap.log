@@ -1,0 +1,44 @@
+Set parameter Username
+Set parameter LicenseID to value 2766417
+Academic license - for non-commercial use only - expires 2027-01-15
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7_inverse_cap.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+  Activating project at `C:\Users\eduardosalaz\MESIO\OSME\project\code`
+Grid 21 x 21 over caps [0, 473.8] x [0, 473.8] MW
+  441 evaluations in 239 s
+
+671 evaluations. Paper's ImpD profits: 170.2, 263.7, 531.6, 178.7
+Our ImpD cap (473.8, 169.2): cost 1847.21, profits 18.5, 178.7, 355.9, 234.8, distance 0.526
+
+Best caps by distance to the paper's four ImpD profits (rms relative error):
+      cap5     cap7      cost     dist   profits of units 1, 6, 11, 12
+     257.7    450.2   1929.76    0.008   170.9, 267.4, 534.4, 179.1
+     257.7    453.1   1929.76    0.008   170.9, 267.4, 534.4, 179.1
+     257.7    447.2   1929.76    0.008   170.9, 267.4, 534.4, 179.1
+     257.7    451.6   1929.76    0.008   170.9, 267.4, 534.4, 179.1
+     257.7    448.7   1929.76    0.008   170.9, 267.4, 534.4, 179.1
+     257.7    473.8   1929.76    0.008   170.9, 267.4, 534.4, 179.1
+     257.7    470.9   1929.76    0.008   170.9, 267.4, 534.4, 179.1
+     257.7    472.4   1929.76    0.008   170.9, 267.4, 534.4, 179.1
+     257.7    438.3   1929.76    0.008   170.9, 267.4, 534.4, 179.1
+     257.7    441.3   1929.76    0.008   170.9, 267.4, 534.4, 179.1
+
+Profit ranges over all valid duals at the best caps (paper's value inside the box?):
+  cap (257.7, 450.2):
+    unit  1  solver   170.9  valid [  170.9,   170.9]  paper  170.2  outside
+    unit  6  solver   267.4  valid [  267.4,   267.4]  paper  263.7  outside
+    unit 11  solver   534.4  valid [  534.4,   534.4]  paper  531.6  outside
+    unit 12  solver   179.1  valid [  179.1,   179.1]  paper  178.7  outside
+  cap (257.7, 453.1):
+    unit  1  solver   170.9  valid [  170.9,   170.9]  paper  170.2  outside
+    unit  6  solver   267.4  valid [  267.4,   267.4]  paper  263.7  outside
+    unit 11  solver   534.4  valid [  534.4,   534.4]  paper  531.6  outside
+    unit 12  solver   179.1  valid [  179.1,   179.1]  paper  178.7  outside
+  cap (257.7, 447.2):
+    unit  1  solver   170.9  valid [  170.9,   170.9]  paper  170.2  outside
+    unit  6  solver   267.4  valid [  267.4,   267.4]  paper  263.7  outside
+    unit 11  solver   534.4  valid [  534.4,   534.4]  paper  531.6  outside
+    unit 12  solver   179.1  valid [  179.1,   179.1]  paper  178.7  outside
+
+Wrote table7_inverse_cap.csv

@@ -1,0 +1,28 @@
+  Activating project at `C:\Users\eduardosalaz\MESIO\OSME\project\code`
+case design           q      cost       λD E[λB] valid range   | paper q    cost
+Academic license - for non-commercial use only - expires 2027-01-15
+a    StoM         63.20    6094.6    30.00                      |    63.5    6095
+a    ConvM        50.00    6170.2    30.00 [  17.50,   17.50]  |    50.0    6170
+a    VB lo        63.20    6094.6    30.00 [  30.00,   30.00]  |    63.5    6095
+a    CD sweep     63.00    6094.6    30.00 [  29.89,   29.89]  |     NaN     NaN
+a    CD MILP      63.20    6094.6
+b    StoM         50.02    6138.7    30.00                      |    50.5    6139
+b    ConvM        50.00    6194.5    30.00 [  20.00,   20.00]  |    50.0    6195
+b    VB lo        58.40    6153.8    30.00 [  29.98,   30.00]  |    58.5    6154
+b    VB hi        58.43    6153.8    30.00 [  30.00,   30.00]  |    58.5    6154
+b    CD sweep     58.50    6153.8    30.00 [  30.08,   30.08]  |     NaN     NaN
+b    CD MILP      58.44    6153.8
+c    StoM         70.00    3716.3    37.18                      |    70.0    3717
+c    ConvM        50.00    3739.6    35.00 [  34.92,   34.92]  |    50.0    3740
+c    VB lo        50.49    3738.4    35.00 [  35.00,   35.00]  |    51.5    3737
+c    VB hi        50.52    3738.3    35.00 [  35.00,   35.00]  |    51.5    3737
+c    CD sweep     70.00    3716.3    35.00 [  37.18,   37.18]  |     NaN     NaN
+c    CD MILP      70.00    3716.3
+e    StoM         14.83    3244.6    30.00                      |    18.5    3245
+e    ConvM        50.00    3295.7    35.00 [  25.43,   25.43]  |    50.0    3296
+e    VB lo        58.40    3303.8    30.00 [  29.98,   30.00]  |    58.5    3304
+e    VB hi        58.43    3303.8    30.00 [  30.00,   30.00]  |    58.5    3304
+e    CD sweep      8.50    3271.4    35.00 [  22.93,   22.93]  |    18.5    3272
+e    CD MILP      14.83    3271.4
+Wrote virtual_stylised.csv
+[exited with code 0]

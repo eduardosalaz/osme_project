@@ -1,0 +1,31 @@
+Set parameter Username
+Set parameter LicenseID to value 2766417
+Academic license - for non-commercial use only - expires 2027-01-15
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_gmlc_milp_long_load90.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter Threads to value 8
+  pen |     StochD      start  incumbent | status          gap  earlier | seconds | caps
+0.250 |   108924.9   109204.0   109061.8 | OPTIMAL     -0.000%   0.226% |     648 | 45.7/867.8/421.9/0.0
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_gmlc_milp_long_load90.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter Threads to value 8
+0.300 |   106253.3   106493.2   106468.6 | OPTIMAL     -0.000%   0.176% |     755 | 110.0/939.5/450.3/52.3
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_gmlc_milp_long_load90.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter Threads to value 8
+0.350 |   104152.1   104501.6   104465.8 | OPTIMAL      0.000%   0.295% |    2267 | 213.1/939.7/496.4/0.0
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_gmlc_milp_long_load90.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter Threads to value 8
+0.400 |   102577.4   103081.5   102888.1 | OPTIMAL     -0.000%   0.475% |    1956 | 225.0/939.6/501.3/0.0
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_gmlc_milp_long_load90.txt"
+Set parameter Method to value 1
+Set parameter MIPGap to value 1e-07
+Set parameter Threads to value 8
+0.450 |   101344.3   101881.9   101680.0 | OPTIMAL      0.000%   0.473% |    3346 | 228.7/939.5/505.3/0.0
+  Activating project at `C:\Users\eduardosalaz\MESIO\OSME\project\code`
+Wrote gmlc_milp_long_load90.csv

@@ -76,3 +76,23 @@ end
 "Convenience: load a case of CASES at a penetration, with its base scenario file."
 load_case(case::NamedTuple, penetration::Real; kw...) =
     load_rts24(scen_file(case); penetration, congested = case.congested, kw...)
+
+"""
+The two-bus example of Section 3.1 (Fig. 1 and Table 1). G1 and G2 and the wind farm sit
+at bus 1 with the 80 MW load, G3 at bus 2 with the 90 MW load, one 100 MW line between
+them. Only G1 is flexible: it sells balancing energy at 40 and buys back at 34. Wind is
+50 MW with probability 0.6 (high) and 10 MW with 0.4 (low), so the forecast is 34 MW.
+"""
+twobus_system() = System(;
+    nnodes = 2, ref = 1,
+    lines  = [Line(1, 2, 1 / 0.13, 100.0)],
+    blocks = [Block(1, 1, 100.0, 35.0, 40.0, 34.0),
+              Block(2, 1, 110.0, 30.0, 30.0, 30.0),
+              Block(3, 2, 50.0, 10.0, 10.0, 10.0)],
+    Rup = [20.0, 0.0, 0.0], Rdn = [40.0, 0.0, 0.0],
+    demand = [80.0, 90.0],
+    wind = [Wind(1, 50.0)],
+    W = [50.0 10.0],            # scenarios high, low
+    prob = [0.6, 0.4],
+    voll = 200.0,
+)

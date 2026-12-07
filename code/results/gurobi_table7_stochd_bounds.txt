@@ -1,0 +1,47 @@
+# Gurobi log of gurobi_table7_stochd_bounds.txt, started 2026-10-30 09:29:12
+
+# StochD at the Table 7 point
+
+# StochD LP: 39 blocks, 100 scenarios, wind capacity [473.8, 473.8] MW
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:29:17 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7_stochd_bounds.txt"
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter Method to value 1
+
+Gurobi 13.0.3 (win64) logging started Fri Oct 30 09:29:19 2026
+
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7_stochd_bounds.txt"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+Method  1
+LogToConsole  0
+
+Optimize a model with 16060 rows, 16299 columns and 57337 nonzeros (Min)
+Model fingerprint: 0x4e5cad82
+Model has 9641 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e-04, 4e+01]
+  Bounds range     [4e+00, 1e+03]
+  RHS range        [5e+00, 5e+02]
+
+Presolve removed 3527 rows and 3726 columns
+Presolve time: 0.06s
+Presolved: 12533 rows, 12573 columns, 52105 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                          0s
+    4863    1.5870720e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 4863 iterations and 0.29 seconds (0.24 work units)
+Optimal objective  1.587071956e+03
+
+User-callback calls 34, time in user-callback 0.00 sec

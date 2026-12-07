@@ -1,0 +1,23 @@
+Set parameter Username
+Set parameter LicenseID to value 2766417
+Academic license - for non-commercial use only - expires 2027-01-15
+Set parameter LogFile to value "C:\Users\eduardosalaz\MESIO\OSME\project\code\results\gurobi_table7_stochd_bounds.txt"
+Set parameter Method to value 1
+  Activating project at `C:\Users\eduardosalaz\MESIO\OSME\project\code`
+StochD LP: value 1587.071956 (model result 1587.071956), 1.14 s per solve
+
+Expected profit under StochD over all optimal duals of the two-stage LP (primal fixed):
+  unit node    solver   valid range           width   paper
+     1    1     44.60   [   44.60,    44.60]  -0.00    45.6
+     6   15     46.26   [   46.26,    46.26]  -0.00    48.4
+    11   23     94.63   [   94.63,    94.63]  -0.00    99.7
+    12   23     62.34   [   62.34,    62.34]   0.00    64.9
+
+Prices at the units' nodes over all optimal duals:
+  node lambda_D [lo, hi]          lambda_B: scenarios with width > 1e-6 $/MWh max width
+     1 [   9.281,    9.281]          0 of 100                              0.000
+    15 [   9.281,    9.281]          1 of 100                              0.000
+    23 [   9.281,    9.281]          0 of 100                              0.000
+
+Largest profit range width over the four units: 0.000 $
+Wrote table7_stochd_bounds.csv

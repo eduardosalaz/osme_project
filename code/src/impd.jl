@@ -8,11 +8,20 @@ impd_milp). After the MILP, `impd` re-clears the market with the chosen cap and
 evaluates it, so the reported cost never depends on the MILP's tolerances.
 =#
 
+"Value of a variable or affine expression at the MIP start, or nothing if a start is missing."
+function expression_start(x)
+    try
+        return Float64(value(start_value, x))
+    catch
+        return nothing
+    end
+end
+
 """
 Complementarity 0 <= x  ⟂  y >= 0, with x <= xub and y <= yub known bounds.
-  :indicator (default)  binary + two Gurobi indicator constraints, no big-M; this is
+  :indicator            binary + two Gurobi indicator constraints, no big-M; this is
                         what AMPL's `complements` becomes for Gurobi via MP
-  :sos1                 SOS1 set on (x, y): Gurobi branches on "one of them is zero",
+  :sos1 (default)       SOS1 set on (x, y): Gurobi branches on "one of them is zero",
                         no binaries and no big-M
   :bigM                 Fortuny-Amat and McCarl (1981), the form used in the paper
 """
@@ -23,6 +32,14 @@ function complementarity!(model::Model, x, y, xub::Real, yub::Real, mode::Symbol
         @constraint(model, slack_x == x)
         @constraint(model, slack_y == y)
         @constraint(model, [slack_x, slack_y] in SOS1())
+        # With a MIP start on the variables of x and y, start the slacks too, with the
+        # smaller of the two set to exactly zero, so that the start is complete and
+        # satisfies the SOS1 set without relying on the solver to repair it.
+        start_x, start_y = expression_start(x), expression_start(y)
+        if start_x !== nothing && start_y !== nothing
+            set_start_value(slack_x, start_x <= start_y ? 0.0 : max(start_x, 0.0))
+            set_start_value(slack_y, start_x <= start_y ? max(start_y, 0.0) : 0.0)
+        end
         return nothing
     end
     z = @variable(model, binary = true)          # z = 1: x may be positive, y = 0
@@ -47,12 +64,15 @@ Formulation (compl), as tested on the 24-bus case against a re-clear of the mark
   :indicator        leaks: Gurobi turns indicators into big-M using the dual bounds, and a
                     binary at 1 - IntFeasTol then lets complementarity be violated by about
                     Md * IntFeasTol (0.05 \$/MWh). Gaps of up to 59 \$ and wrong caps.
-  :bigM             the paper's form; same leak
+  :bigM             the paper's form; same leak with default settings. With the Gurobi
+                    parameter IntegralityFocus = 1 (pass params = Dict("IntegralityFocus" => 1))
+                    it matches :sos1 exactly at the three worst points, at similar times.
   :strongduality    correct (matches :sos1) but the bound closes very slowly
-Gurobi's default tolerances are used on purpose: IntFeasTol = FeasibilityTol = 1e-9 made
-it stop at a wrong "optimal" solution on the 24-bus case (Fig. 3, 32.5%: 3552 vs true
-3235). With SOS1 no big-M multiplies the tolerances, and the tie-break offsets (1e-4)
-are well above 1e-6.
+Gurobi's default tolerances are used. IntFeasTol = FeasibilityTol = 1e-9 also closes the
+leak of :bigM and :indicator at the three points where they leak, and all three
+formulations find the optimum with it at Fig. 3, 32.5%, where an earlier version of the
+code stopped at a wrong solution (scripts/tight_tolerances.jl). With SOS1 no big-M
+multiplies the tolerances, and the tie-break offsets (1e-4) are well above 1e-6.
 
 Md bounds the lower-level duals. With :sos1 it is not needed and defaults to Inf, so
 the default formulation has no hand-picked constant: nothing can be cut off (verified
@@ -63,7 +83,8 @@ unavoidable there; the re-clear in `impd` and the `maxdual` warning are the guar
 """
 function impd_milp(sys::System; compl::Symbol = :sos1, Md::Real = (compl == :sos1 ? Inf : 5e3),
                    gap::Real = 1e-7, silent::Bool = true, time_limit::Real = Inf,
-                   log_file::AbstractString = "")
+                   log_file::AbstractString = "", params::AbstractDict = Dict{String, Any}(),
+                   start_caps::Union{Nothing, AbstractVector{<:Real}} = nothing)
     n_blocks, n_wind, n_nodes, n_lines = length(sys.blocks), length(sys.wind), sys.nnodes, length(sys.lines)
     n_scen = nscen(sys)
     log_note("ImpD MILP ($compl): $n_blocks blocks, $n_scen scenarios, wind capacity " *
@@ -74,6 +95,11 @@ function impd_milp(sys::System; compl::Symbol = :sos1, Md::Real = (compl == :sos
     # Keep SOS1 sets as SOS1: converting them to big-M (Gurobi's default when bounds
     # allow) brings back the tolerance leak that broke the indicator formulation.
     compl == :sos1 && set_attribute(model, "PreSOS1BigM", 0)
+    # Extra Gurobi parameters, e.g. Dict("IntegralityFocus" => 1) to test whether Gurobi's
+    # own remedy for trickle flow through big-M closes the leak of :bigM / :indicator.
+    for (name, value) in params
+        set_attribute(model, name, value)
+    end
     if !isempty(log_file)
         set_attribute(model, "LogFile", log_file)
         set_attribute(model, "LogToConsole", silent ? 0 : 1)
@@ -105,6 +131,32 @@ function impd_milp(sys::System; compl::Symbol = :sos1, Md::Real = (compl == :sos
             stationarity += orientation * line.b * (λ[line.from] - λ[line.to] + μhi[l] - μlo[l])
         end
         @constraint(model, stationarity == 0)
+    end
+
+    if start_caps !== nothing
+        # MIP start: the auction cleared at the given caps, with its own duals. It satisfies
+        # the KKT system, so the solver starts with a feasible point (the balancing variables
+        # are left for it to complete). Needed on the 73-bus case, where the search finds no
+        # feasible point on its own.
+        start_caps = clamp.(start_caps, 0.0, installed)      # e.g. caps read back from a rounded file
+        auction = clear_dayahead(sys, start_caps)
+        set_start_value.(pmax, start_caps)
+        set_start_value.(clearing.p, auction.p)
+        set_start_value.(clearing.pw, auction.pw)
+        set_start_value.(clearing.θ, auction.θ)
+        set_start_value.(λ, auction.λ)
+        set_start_value.(μhi, auction.μhi)
+        set_start_value.(μlo, auction.μlo)
+        # multipliers of the capacity limits: the positive part of price minus offer, and
+        # zero for anything not at its limit (complementarity must hold exactly in a start)
+        for k in 1:n_blocks
+            full = auction.p[k] >= sys.blocks[k].size - 1e-7
+            set_start_value(μup[k], full ? max(auction.λ[sys.blocks[k].node] - sys.blocks[k].price, 0.0) : 0.0)
+        end
+        for j in 1:n_wind
+            at_cap = auction.pw[j] >= start_caps[j] - 1e-7
+            set_start_value(ρ[j], at_cap ? max(auction.λ[sys.wind[j].node] - sys.wind[j].price, 0.0) : 0.0)
+        end
     end
 
     if compl == :strongduality
@@ -145,18 +197,21 @@ function impd_milp(sys::System; compl::Symbol = :sos1, Md::Real = (compl == :sos
                    for scen in 1:n_scen))
     optimize!(model)
     status = termination_status(model)
-    if status == TIME_LIMIT && primal_status(model) == FEASIBLE_POINT
-        @warn "ImpD ($compl): time limit reached; returning best solution, bound " *
+    if status == OPTIMAL
+        # proven optimal
+    elseif result_count(model) > 0
+        @warn "ImpD ($compl): stopped with $status; returning best solution, bound " *
               "$(objective_bound(model)), incumbent $(objective_value(model))"
     else
-        assert_optimal(model)
+        error("ImpD ($compl): stopped with $status without a feasible point, bound $(objective_bound(model))")
     end
 
     dual_values = vcat(abs.(value.(λ)), value.(μup), value.(ρ), value.(μhi), value.(μlo))
     maxdual = maximum(dual_values; init = 0.0)
     maxdual > 0.9Md && @warn "ImpD: a dual is at $(round(maxdual)) of big-M $Md; increase Md and re-solve"
     return (; pmax = value.(pmax), pw = value.(clearing.pw), p = value.(clearing.p),
-            obj = objective_value(model), maxdual, status = termination_status(model))
+            obj = objective_value(model), maxdual, status = termination_status(model),
+            bound = objective_bound(model))
 end
 
 """

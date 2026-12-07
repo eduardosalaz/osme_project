@@ -1,0 +1,1 @@
+# Gurobi log of gurobi_virtual_congested_curve_part2.txt, started 2026-11-26 13:06:45

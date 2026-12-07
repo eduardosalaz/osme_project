@@ -14,7 +14,7 @@ function clear_dayahead(sys::System, pmax::AbstractVector{<:Real})
     # Interval constraint duals (minimization): <= 0 when the upper limit binds, >= 0 when the lower does.
     μline = dual.(clearing.flim)
     return (; p = dispatch, pw = value.(clearing.pw), λ = dual.(clearing.bal), cost = value(clearing.cost),
-            flow = value.(clearing.f), μhi = max.(-μline, 0.0), μlo = max.(μline, 0.0))
+            flow = value.(clearing.f), μhi = max.(-μline, 0.0), μlo = max.(μline, 0.0), θ = value.(clearing.θ))
 end
 
 "Solve problem (2) for every scenario with the day-ahead dispatch fixed."
@@ -98,8 +98,15 @@ function stochd(sys::System)
     regulation_per_block = hcat([value.(balancing_by_scen[scen].rup) .- value.(balancing_by_scen[scen].rdn)
                                  for scen in 1:n_scen]...)
     spill = hcat([value.(balancing_by_scen[scen].spill) for scen in 1:n_scen]...)
+    shed = hcat([value.(balancing_by_scen[scen].shed) for scen in 1:n_scen]...)
+    # Net regulation per unit from the same balancing actions, so every stored field
+    # (netreg, rblk, spill, shed, λB) describes one solution of the degenerate LPs.
+    netreg = zeros(ngen(sys), n_scen)
+    for (k, block) in enumerate(sys.blocks)
+        netreg[block.gen, :] .+= regulation_per_block[k, :]
+    end
     result = merge(make_result(sys, value(clearing.cost), dispatch, value.(clearing.pw), λD, balancing_eval),
-                   (; λB, λB_posthoc = balancing_eval.λB, rblk = regulation_per_block, spill))
+                   (; λB, λB_posthoc = balancing_eval.λB, rblk = regulation_per_block, spill, shed, netreg))
     abs(result.offer_total - objective_value(model)) <= 1e-6 * max(1.0, abs(result.offer_total)) ||
         @warn "StochD: re-evaluated cost $(result.offer_total) differs from LP objective $(objective_value(model))"
     return result
